@@ -1023,3 +1023,260 @@ svg.sprite.dim {
 .part-groups ul {
   margin-bottom: 6px;
 }
+
+/* ---------- Theme: Star Trek (LCARS-inspired) ---------- */
+
+[data-theme="trek"] body {
+  background: #000;
+}
+
+[data-theme="trek"] body::after {
+  display: none;
+}
+
+[data-theme="trek"] h1,
+[data-theme="trek"] h2,
+[data-theme="trek"] h3,
+[data-theme="trek"] button,
+[data-theme="trek"] select,
+[data-theme="trek"] .topbar .title,
+[data-theme="trek"] .chip,
+[data-theme="trek"] .empire-name {
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+[data-theme="trek"] h1 {
+  font-size: 40px;
+  color: #ff9c00;
+  text-shadow: none;
+}
+
+[data-theme="trek"] button,
+[data-theme="trek"] select,
+[data-theme="trek"] input {
+  border: none;
+  border-radius: 999px;
+  background: #cc99cc;
+  color: #000;
+  box-shadow: none;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+[data-theme="trek"] input {
+  background: #1a1a2a;
+  color: var(--text);
+  box-shadow: inset 0 0 0 2px #9999ff;
+}
+
+[data-theme="trek"] select {
+  background: #9999ff;
+}
+
+[data-theme="trek"] button:active {
+  background: #ffcc99;
+  box-shadow: none;
+}
+
+[data-theme="trek"] button.primary {
+  background: #ff9c00;
+  color: #000;
+}
+
+[data-theme="trek"] button.attention {
+  background: #ffcc66;
+  color: #000;
+}
+
+[data-theme="trek"] button.danger {
+  background: #cc4444;
+  color: #000;
+}
+
+[data-theme="trek"] .sheet,
+[data-theme="trek"] .menu,
+[data-theme="trek"] .sheet.panel {
+  background: #000000f2;
+  border: none;
+  border-left: 16px solid #ff9c00;
+  border-top: 8px solid #ff9c00;
+  border-radius: 32px 0 0 0;
+  box-shadow: none;
+}
+
+[data-theme="trek"] .sheet h2 {
+  color: #ff9c00;
+  font-size: 20px;
+}
+
+[data-theme="trek"] .sheet h3 {
+  color: #9999ff;
+}
+
+[data-theme="trek"] .sheet li {
+  border-bottom-color: #cc99cc33;
+}
+
+[data-theme="trek"] .resources .chip {
+  border: none;
+  border-radius: 999px;
+  background: #1a1a2a;
+  box-shadow: inset 6px 0 0 #cc99cc;
+}
+
+[data-theme="trek"] .bar {
+  border: none;
+  border-radius: 999px;
+  background: #222;
+}
+
+[data-theme="trek"] .bar-fill {
+  background: #ff9c00;
+  border-radius: 999px;
+}
+
+[data-theme="trek"] .lane {
+  stroke: #4a3a5a;
+}
+
+[data-theme="trek"] .empire-card {
+  border-radius: 24px 6px 6px 24px;
+  background: #1a1a2a;
+  color: var(--text);
+  box-shadow: inset 10px 0 0 #9999ff;
+  padding-left: 20px;
+}
+
+[data-theme="trek"] .empire-card.on {
+  box-shadow: inset 10px 0 0 #ff9c00, 0 0 0 2px #ff9c00;
+}
+
+[data-theme="trek"] .designer-preview {
+  background: radial-gradient(circle, #1a1a3a 0%, transparent 70%);
+}
+
+/* ---------- Theme: Star Wars ---------- */
+
+[data-theme="starwars"] body {
+  background: radial-gradient(ellipse at 50% 20%, #10131f 0%, transparent 70%), #02030a;
+}
+
+[data-theme="starwars"] body::after {
+  display: none;
+}
+
+[data-theme="starwars"] h1,
+[data-theme="starwars"] h2,
+[data-theme="starwars"] h3,
+[data-theme="starwars"] button,
+[data-theme="starwars"] select,
+[data-theme="starwars"] .topbar .title,
+[data-theme="starwars"] .chip,
+[data-theme="starwars"] .empire-name {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+[data-theme="starwars"] h1 {
+  font-size: 28px;
+  color: #ffe81f;
+  text-shadow: 0 0 12px #ffe81f55;
+}
+
+[data-theme="starwars"] button,
+[data-theme="starwars"] select,
+[data-theme="starwars"] input {
+  border: 1px solid #5b6272;
+  border-radius: 0;
+  background: #121520;
+  color: #e8e8e8;
+  box-shadow: none;
+  font-size: 12px;
+  clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+}
+
+[data-theme="starwars"] input {
+  clip-path: none;
+}
+
+[data-theme="starwars"] button:active {
+  background: #262b3a;
+  box-shadow: none;
+}
+
+[data-theme="starwars"] button.primary {
+  background: #ffe81f;
+  border-color: #ffe81f;
+  color: #000;
+}
+
+[data-theme="starwars"] button.attention {
+  background: #3a2f00;
+  border-color: #ffb020;
+  color: #ffe81f;
+}
+
+[data-theme="starwars"] button.danger {
+  background: #3a0d0b;
+  border-color: #e2312b;
+}
+
+[data-theme="starwars"] .sheet,
+[data-theme="starwars"] .menu,
+[data-theme="starwars"] .sheet.panel {
+  background: #0b0d14f2;
+  border: 1px solid #5b6272;
+  border-radius: 0;
+  box-shadow: inset 0 2px 0 #ffe81f44, 0 8px 24px #000c;
+  clip-path: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px);
+}
+
+[data-theme="starwars"] .sheet h2 {
+  color: #ffe81f;
+  font-size: 15px;
+}
+
+[data-theme="starwars"] .sheet h3 {
+  color: #9aa3b5;
+}
+
+[data-theme="starwars"] .resources .chip {
+  border-radius: 0;
+  border-color: #5b6272;
+  background: #121520;
+}
+
+[data-theme="starwars"] .bar {
+  border-radius: 0;
+  border: 1px solid #5b6272;
+}
+
+[data-theme="starwars"] .bar-fill {
+  background: #ffe81f;
+}
+
+[data-theme="starwars"] .lane {
+  stroke: #2a3040;
+}
+
+[data-theme="starwars"] .empire-card {
+  background: #121520;
+  color: var(--text);
+}
+
+[data-theme="starwars"] .empire-card.on {
+  border-color: #ffe81f;
+  box-shadow: inset 0 0 0 1px #ffe81f;
+}
+
+[data-theme="starwars"] .designer-preview {
+  background: radial-gradient(circle, #1a1f30 0%, transparent 70%);
+}
+
+/* Theme empire cards: the name in the display style, the rest in plain text. */
+[data-theme="trek"] .empire-card,
+[data-theme="starwars"] .empire-card {
+  text-transform: none;
+  letter-spacing: normal;
+}

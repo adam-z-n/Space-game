@@ -40,7 +40,7 @@ import {
   type GameSettings,
   type SystemId,
 } from "../core";
-import { DEFAULT_THEME, themedPack, themes } from "../content/themes";
+import { DEFAULT_THEME, term, themedPack, themes } from "../content/themes";
 import { onAppBackground } from "../platform/lifecycle";
 import { LocalSaveStore } from "../platform/storage";
 import { GalaxyMap, type MapTarget, type RoutePreview } from "./map";
@@ -220,7 +220,7 @@ async function showSetup(message?: string): Promise<void> {
       ARCHIVE
         ? h("p", { className: "archive-note" }, "This is an archived version with its own saves. ", h("a", { href: "../", textContent: "Play the latest version" }))
         : null,
-      h("p", { textContent: "A turn-based space empire game." }),
+      h("p", { textContent: term(themeId, "tagline", "A turn-based space empire game.") }),
       saved ? button("Continue", () => loadAndStart(saved), { className: "primary" }) : null,
       h("h3", { textContent: "Choose your empire" }),
       empires,

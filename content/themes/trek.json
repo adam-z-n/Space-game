@@ -1,7 +1,7 @@
 {
   "id": "trek",
   "name": "Star Trek",
-  "description": "The Next Generation and Deep Space Nine: the Federation, Klingons, Romulans, Cardassians and the Dominion.",
+  "description": "The Next Generation and Deep Space Nine: the Federation, Klingons, Romulans, Cardassians, the Dominion and the Borg.",
   "presentation": {
     "displayFont": "Antonio",
     "style": "trek",
@@ -13,7 +13,7 @@
       "muted": "#c9a0dc",
       "accent": "#ffcc66",
       "warn": "#ff9966",
-      "danger": "#cc4444"
+      "danger": "#e0433a"
     },
     "surveyColors": {
       "unexplored": "#8a93a6",
@@ -21,7 +21,1508 @@
       "hostile": "#ffcf4a",
       "barren": "#2f5fb3"
     },
-    "hullSprites": {}
+    "hullSprites": {
+      "corvette": {
+        "rows": [
+          ".kkkk.....",
+          "kbbbbrk...",
+          ".kk@@@kkk.",
+          ".k@llll@@k",
+          "kd@llllw@k",
+          ".k@llll@@k",
+          ".kk@@@kkk.",
+          "kbbbbrk...",
+          ".kkkk....."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4d5566",
+          "l": "#dfe5ee",
+          "w": "#8fe3ff",
+          "r": "#ff4a3a",
+          "b": "#4fa8ff"
+        }
+      },
+      "frigate": {
+        "rows": [
+          "..........kkkk...",
+          ".........k@@@@k..",
+          "kbbbbbr.k@llll@k.",
+          ".kk...kk@llllll@k",
+          "....kddd@llwlll@k",
+          ".kk...kk@llllll@k",
+          "kbbbbbr.k@llll@k.",
+          ".........k@@@@k..",
+          "..........kkkk..."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4d5566",
+          "l": "#dfe5ee",
+          "w": "#8fe3ff",
+          "r": "#ff4a3a",
+          "b": "#4fa8ff"
+        }
+      },
+      "transport": {
+        "rows": [
+          "kkkkkkkk..",
+          "k@dddd@@k.",
+          "kb@llll@wk",
+          "k@dddd@@k.",
+          "kkkkkkkk.."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4d5566",
+          "l": "#dfe5ee",
+          "w": "#8fe3ff",
+          "r": "#ff4a3a",
+          "b": "#4fa8ff"
+        }
+      },
+      "cruiser": {
+        "rows": [
+          "....................kkkkk...",
+          "kbbbbbbbbr.........k@@@@@k..",
+          ".kkk....kk........k@lllll@k.",
+          "....kk...kkddddddk@llllll@@k",
+          ".......kddddddddd@lllwllll@k",
+          "....kk...kkddddddk@llllll@@k",
+          ".kkk....kk........k@lllll@k.",
+          "kbbbbbbbbr.........k@@@@@k..",
+          "....................kkkkk..."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4d5566",
+          "l": "#dfe5ee",
+          "w": "#8fe3ff",
+          "r": "#ff4a3a",
+          "b": "#4fa8ff"
+        }
+      },
+      "battleship": {
+        "rows": [
+          ".......................kkkkkk....",
+          "......................k@@@@@@kk..",
+          "kbbbbbbbbbbr.........k@llllll@@k.",
+          ".kkk.......kk.......k@llllllll@@k",
+          "....kk......kkddddkk@lllllllll@@k",
+          ".......kdddddddddddd@llllwlllll@k",
+          "....kk......kkddddkk@lllllllll@@k",
+          ".kkk.......kk.......k@llllllll@@k",
+          "kbbbbbbbbbbr.........k@llllll@@k.",
+          "......................k@@@@@@kk..",
+          ".......................kkkkkk...."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4d5566",
+          "l": "#dfe5ee",
+          "w": "#8fe3ff",
+          "r": "#ff4a3a",
+          "b": "#4fa8ff"
+        }
+      },
+      "dreadnought": {
+        "rows": [
+          "kbbbbbbbbbbbbr................................",
+          ".kk..........kk.......................kkkk....",
+          "...kk.........kkkk...........kkkkkkkkk@@@@kk..",
+          ".....kkddddddddddddddddkkkkkk@@@@@lllllllll@k.",
+          ".....kd@@@@@@@@@@@@@@@@@@@@@@lllllwlllllllll@k",
+          ".....kkddddddddddddddddkkkkkk@@@@@lllllllll@k.",
+          "...kk.........kkkk...........kkkkkkkkk@@@@kk..",
+          ".kk..........kk.......................kkkk....",
+          "kbbbbbbbbbbbbr................................"
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4d5566",
+          "l": "#dfe5ee",
+          "w": "#8fe3ff",
+          "r": "#ff4a3a",
+          "b": "#4fa8ff"
+        }
+      }
+    }
   },
-  "terms": {}
+  "names": {
+    "researchFields": {
+      "growth": {
+        "name": "Medical & Biology"
+      },
+      "engineering": {
+        "name": "Engineering"
+      },
+      "science": {
+        "name": "Computers"
+      },
+      "propulsion": {
+        "name": "Warp Propulsion"
+      },
+      "sensors": {
+        "name": "Sensors"
+      },
+      "logistics": {
+        "name": "Logistics & Commerce"
+      },
+      "weapons": {
+        "name": "Tactical"
+      },
+      "defense": {
+        "name": "Defense"
+      }
+    },
+    "researchSchools": {
+      "genetic_engineering": {
+        "name": "Genetic Engineering",
+        "description": "Augmented, hardier, smarter populations."
+      },
+      "gaia_ecology": {
+        "name": "Planetary Ecology",
+        "description": "Food, terraforming and paradise worlds."
+      },
+      "cybernetics": {
+        "name": "Cybernetics",
+        "description": "Implants for scientists, soldiers and crews."
+      },
+      "heavy_industry": {
+        "name": "Fleet Yards",
+        "description": "Industry and cheaper starships."
+      },
+      "ship_architecture": {
+        "name": "Starship Design",
+        "description": "Structural integrity, miniaturized systems and damage control."
+      },
+      "carrier_doctrine": {
+        "name": "Fighter Wings",
+        "description": "Attack fighters and Peregrine squadrons."
+      },
+      "artificial_intelligence": {
+        "name": "Positronics",
+        "description": "Thinking machines for research and industry."
+      },
+      "command_control": {
+        "name": "Tactical Command",
+        "description": "Fleet command uplinks."
+      },
+      "cyber_school": {
+        "name": "Computer Warfare",
+        "description": "Invasive programs against enemy ships, lockouts for your own, stolen secrets."
+      },
+      "fast_attack": {
+        "name": "Fast Attack",
+        "description": "Agility, hit-and-run and raw speed."
+      },
+      "deep_space": {
+        "name": "Deep Space Exploration",
+        "description": "Range: more supply and travel without spending it."
+      },
+      "gravitics": {
+        "name": "Subspace Mechanics",
+        "description": "Tractor beams, subspace fields and transwarp."
+      },
+      "stealth": {
+        "name": "Cloaking",
+        "description": "Cloaks for any ship, and decoys."
+      },
+      "surveillance": {
+        "name": "Intelligence",
+        "description": "See cloaked ships, spy, chart the galaxy."
+      },
+      "countermeasures": {
+        "name": "Countermeasures",
+        "description": "Jamming and sensor ghosts to make your fleets hard to hit and hard to read."
+      },
+      "supply_chain": {
+        "name": "Starfleet Logistics",
+        "description": "Supply ships, forward bases and mobile repair docks."
+      },
+      "mining": {
+        "name": "Mining Operations",
+        "description": "Dilithium mines and their income."
+      },
+      "mercantile": {
+        "name": "Commerce",
+        "description": "Latinum, trade and cheaper buying."
+      },
+      "beams": {
+        "name": "Phasers",
+        "description": "Accurate medium-range energy weapons."
+      },
+      "missiles": {
+        "name": "Torpedoes",
+        "description": "Long-range photon, quantum and transphasic torpedoes."
+      },
+      "kinetics": {
+        "name": "Disruptors",
+        "description": "Short-range, shield-piercing guns and the spinal phaser lance."
+      },
+      "fortress": {
+        "name": "Starbase Defense",
+        "description": "Planetary shields, spacedocks, fortress worlds."
+      },
+      "armor": {
+        "name": "Hull Armor",
+        "description": "Ablative armor and regenerative hulls."
+      },
+      "shields_assault": {
+        "name": "Shields & Assault",
+        "description": "Strong shields, boarding parties and hazard teams."
+      }
+    },
+    "species": {
+      "terran": {
+        "name": "Humans",
+        "description": "Explorers and diplomats at the heart of the Federation."
+      },
+      "saurak": {
+        "name": "Jem'Hadar",
+        "description": "Bred in Dominion birthing chambers, endlessly."
+      },
+      "felari": {
+        "name": "Romulans",
+        "description": "Proud and cunning; their warbirds strike hard."
+      },
+      "kraal": {
+        "name": "Cardassians",
+        "description": "Disciplined and tireless; their yards turn out ships cheaply."
+      },
+      "ursoni": {
+        "name": "Klingons",
+        "description": "Warriors who live for glory in battle."
+      },
+      "aviari": {
+        "name": "Ferengi",
+        "description": "Profit above all; their ships are quick."
+      },
+      "mekkan": {
+        "name": "Borg",
+        "description": "The Collective: machine minds that adapt and endure."
+      },
+      "psyrrh": {
+        "name": "Vulcans",
+        "description": "Logic and science above all else."
+      },
+      "lithari": {
+        "name": "Tholians",
+        "description": "Crystalline beings at home on searing, hostile worlds."
+      }
+    },
+    "planetTypes": {
+      "terran": {
+        "name": "Class M"
+      },
+      "ocean": {
+        "name": "Class O"
+      },
+      "arid": {
+        "name": "Class H"
+      },
+      "tundra": {
+        "name": "Class P"
+      },
+      "jungle": {
+        "name": "Class L"
+      },
+      "barren": {
+        "name": "Class D"
+      },
+      "toxic": {
+        "name": "Class N"
+      },
+      "volcanic": {
+        "name": "Class Y"
+      }
+    },
+    "starTypes": {
+      "yellow": {
+        "name": "G-type Star"
+      },
+      "orange": {
+        "name": "K-type Star"
+      },
+      "red": {
+        "name": "M-type Red Dwarf"
+      },
+      "white": {
+        "name": "F-type White Star"
+      },
+      "blue": {
+        "name": "B-type Blue Giant"
+      }
+    },
+    "hulls": {
+      "corvette": {
+        "name": "Defiant Escort",
+        "description": "Small hull: fast, nimble and hard to hit."
+      },
+      "frigate": {
+        "name": "Miranda Frigate",
+        "description": "Medium hull: the workhorse warship."
+      },
+      "transport": {
+        "name": "Transport",
+        "description": "Roomy cargo hull: slow, clumsy and unarmored."
+      },
+      "cruiser": {
+        "name": "Excelsior Cruiser",
+        "description": "Large hull: a balanced line warship. Can carry fighters and bombs."
+      },
+      "battleship": {
+        "name": "Galaxy Explorer",
+        "description": "Huge hull: heavy capital ship."
+      },
+      "dreadnought": {
+        "name": "Sovereign Battleship",
+        "description": "Colossal hull: the pride of the fleet, but slow to turn."
+      }
+    },
+    "startingDesigns": {
+      "scout": {
+        "name": "Runabout"
+      },
+      "frigate": {
+        "name": "Frigate"
+      },
+      "colony_ship": {
+        "name": "Colony Transport"
+      },
+      "habitat_ship": {
+        "name": "Habitat Transport"
+      },
+      "tanker": {
+        "name": "Fuel Tender"
+      },
+      "troop_transport": {
+        "name": "Troop Transport"
+      },
+      "minelayer": {
+        "name": "Minelayer"
+      },
+      "outpost_ship": {
+        "name": "Outpost Tender"
+      },
+      "infiltrator": {
+        "name": "Covert Scout"
+      },
+      "supply_ship": {
+        "name": "Supply Ship"
+      }
+    },
+    "outposts": {
+      "combat": {
+        "name": "Defense Outpost",
+        "description": "Guns and sensors on an asteroid field or gas giant: fires on enemy ships, stops ships passing through, extends sensor coverage."
+      },
+      "mining": {
+        "name": "Dilithium Mine",
+        "description": "Mines an asteroid field for latinums. It has no defenses: any armed enemy fleet in the system destroys it."
+      },
+      "depot": {
+        "name": "Forward Supply Base",
+        "description": "A defense outpost upgraded to resupply and repair your fleets there, like a colony."
+      }
+    },
+    "components": {
+      "laser": {
+        "name": "Phaser Bank",
+        "description": "3 damage, 75% accuracy, medium range."
+      },
+      "mass_driver": {
+        "name": "Particle Cannon",
+        "description": "5 damage, 55% accuracy, short range."
+      },
+      "heavy_laser": {
+        "name": "Phaser Array",
+        "description": "6 damage, 75% accuracy, medium range."
+      },
+      "torpedo": {
+        "name": "Photon Torpedo",
+        "description": "12 damage, 50% accuracy, long range. Missile: point defense can shoot it down. 3 salvos, then it must rearm at a colony or depot."
+      },
+      "armor_plating": {
+        "name": "Tritanium Plating",
+        "description": "+8 hit points."
+      },
+      "composite_armor": {
+        "name": "Duranium Armor",
+        "description": "+18 hit points."
+      },
+      "deflector": {
+        "name": "Deflector Shield",
+        "description": "Blocks 1 damage per hit."
+      },
+      "hardened_shield": {
+        "name": "Regenerative Shield",
+        "description": "Blocks 3 damage per hit."
+      },
+      "afterburner": {
+        "name": "Impulse Booster",
+        "description": "+25 speed."
+      },
+      "sensor_array": {
+        "name": "Sensor Pallet",
+        "description": "+120 sensor range."
+      },
+      "colony_module": {
+        "name": "Colony Module",
+        "description": "Founds a colony; the ship is used up."
+      },
+      "habitat_module": {
+        "name": "Gas Giant Habitat",
+        "description": "Founds a floating colony on a gas giant (up to 5 people, no farming); the ship is used up."
+      },
+      "fuel_tank": {
+        "name": "Deuterium Tank",
+        "description": "+4 turns of supply for the whole fleet."
+      },
+      "troop_bay": {
+        "name": "Assault Team Bay",
+        "description": "Carries 5 ground troops for invasions."
+      },
+      "mine_layer": {
+        "name": "Mine Dispenser",
+        "description": "Lays 10 mine strength per turn where the fleet waits."
+      },
+      "gauss_cannon": {
+        "name": "Disruptor",
+        "description": "9 damage, 65% accuracy, short range. Pierces shields."
+      },
+      "hellfire_missile": {
+        "name": "Quantum Torpedo",
+        "description": "16 damage, 60% accuracy, long range. Missile. 3 salvos, then it must rearm at a colony or depot."
+      },
+      "plasma_lance": {
+        "name": "Plasma Cannon",
+        "description": "11 damage, 75% accuracy, medium range."
+      },
+      "starburst_torpedo": {
+        "name": "Transphasic Torpedo",
+        "description": "26 damage, 55% accuracy, long range. Missile. 2 salvos, then it must rearm at a colony or depot."
+      },
+      "disruptor": {
+        "name": "Heavy Disruptor",
+        "description": "16 damage, 70% accuracy, short range. Pierces shields."
+      },
+      "fighter_bay": {
+        "name": "Attack Fighter Bay",
+        "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Cruiser or larger."
+      },
+      "drone_bay": {
+        "name": "Peregrine Fighter Bay",
+        "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Explorer or larger."
+      },
+      "point_defense": {
+        "name": "Point-Defense Phasers",
+        "description": "Each mount gives a 15% chance to shoot down every missile or fighter aimed at its fleet (up to 60%)."
+      },
+      "targeting_computer": {
+        "name": "Targeting Scanners",
+        "description": "+15% accuracy for this ship's weapons."
+      },
+      "ecm_jammer": {
+        "name": "Sensor Scrambler",
+        "description": "Torpedoes and fighters aimed at this ship are 25% less likely to hit."
+      },
+      "cyber_suite": {
+        "name": "Invasive Program Suite",
+        "description": "Each round, a 15% chance per suite in the fleet to shut down each enemy ship's weapons for the round (up to 40%)."
+      },
+      "firewall": {
+        "name": "Command Lockout",
+        "description": "Cuts the enemy's cyber attack chance against this fleet by 15%."
+      },
+      "combat_thrusters": {
+        "name": "Maneuvering Thrusters",
+        "description": "+1 maneuver: helps the fleet set the battle range, +3% evasion."
+      },
+      "crystalline_armor": {
+        "name": "Ablative Armor",
+        "description": "+32 hit points."
+      },
+      "deflector_v": {
+        "name": "Metaphasic Shield",
+        "description": "Blocks 5 damage per hit."
+      },
+      "bomb_bay": {
+        "name": "Bombardment Torpedoes",
+        "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Cruiser or larger."
+      },
+      "plague_bomb": {
+        "name": "Biogenic Weapon",
+        "description": "Bombards a colony whose orbital defenses are down, killing three times the people a bomb bay does. A colony it wipes out leaves its planet blighted for 100 turns. Cruiser or larger."
+      },
+      "planet_cracker": {
+        "name": "Trilithium Device",
+        "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; battleships only."
+      },
+      "flak_battery": {
+        "name": "Spread Phasers",
+        "description": "2 damage, 70% accuracy, short range; also counts as 2 point defense mounts against missiles and fighters."
+      },
+      "ion_cannon": {
+        "name": "Tetryon Cannon",
+        "description": "No hull damage: each hit cuts the target's shields by 5 for the rest of the battle. 75% accuracy, medium range."
+      },
+      "emp_torpedo": {
+        "name": "Subspace Pulse Torpedo",
+        "description": "3 damage, 60% accuracy, long range; every hit knocks out one of the target's parts until repaired. 3 salvos, then it must rearm."
+      },
+      "graviton_lance": {
+        "name": "Tactical Tractor Beam",
+        "description": "8 damage, 70% accuracy, medium range; a hit holds the target's fleet in the battle, unable to withdraw."
+      },
+      "nanite_swarm": {
+        "name": "Nanoprobe Injector",
+        "description": "4 damage, 75% accuracy, medium range, through shields; the nanites do it again for three more rounds."
+      },
+      "phase_torpedo": {
+        "name": "Chroniton Torpedo",
+        "description": "14 damage, 60% accuracy, long range; hunts support ships past screens, and point defense can't stop it. 3 salvos, then it must rearm."
+      },
+      "singularity_charge": {
+        "name": "Isolytic Burst",
+        "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; explorer or larger."
+      },
+      "outpost_kit": {
+        "name": "Outpost Module",
+        "description": "Builds an outpost on an asteroid field or gas giant; the ship is used up."
+      },
+      "commando_team": {
+        "name": "Away Team",
+        "description": "Special forces for sabotage: hit a rival colony's defenses, garrison or buildings."
+      },
+      "cloaking_device": {
+        "name": "Cloaking Device",
+        "description": "A fleet made only of cloaked ships is seen only at a third of normal sensor range, slips past blockades and avoids battle unless it attacks. Hulls of 3 slots or fewer."
+      },
+      "supply_hold": {
+        "name": "Supply Cargo Bay",
+        "description": "Carries 20 ship-turns of stores. In the field the fleet draws a turn of supply from them each turn (one ship-turn per ship), and they reload spent missile launchers (one per ship). With Field Repair the crew also mends every ship. Refilled at colonies and depots."
+      },
+      "command_network": {
+        "name": "Fleet Command Uplink",
+        "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Explorer or larger."
+      },
+      "particle_beam": {
+        "name": "Type-X Phaser Array",
+        "description": "14 damage, 80% accuracy, medium range."
+      },
+      "phase_cannon": {
+        "name": "Pulse Phaser Cannon",
+        "description": "20 damage, 80% accuracy, medium range."
+      },
+      "swarm_missile": {
+        "name": "Micro-Torpedo Launcher",
+        "description": "Three 7-damage missiles a round, 70% accuracy, long range. Torpedoes. 3 salvos, then it must rearm at a colony or depot."
+      },
+      "spinal_mass_driver": {
+        "name": "Spinal Phaser Lance",
+        "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Explorer or larger."
+      },
+      "reactive_armor": {
+        "name": "Ablative Armor Generator",
+        "description": "+50 hit points."
+      }
+    },
+    "buildings": {
+      "capitol": {
+        "name": "Seat of Government",
+        "description": "Seat of government."
+      },
+      "factory": {
+        "name": "Industrial Replicator",
+        "description": "+2 industry."
+      },
+      "research_lab": {
+        "name": "Science Station",
+        "description": "+2 research."
+      },
+      "hydroponic_farm": {
+        "name": "Hydroponic Bay",
+        "description": "+3 food."
+      },
+      "hydroponic_complex": {
+        "name": "Food Replicator Network",
+        "description": "+6 food."
+      },
+      "habitat_dome": {
+        "name": "Habitat Dome",
+        "description": "+2 max population."
+      },
+      "automated_factory": {
+        "name": "Automated Assembly Plant",
+        "description": "+25% industry here."
+      },
+      "neural_institute": {
+        "name": "Daystrom Institute",
+        "description": "+25% research here."
+      },
+      "warp_gate": {
+        "name": "Transwarp Conduit",
+        "description": "Fleets here can jump to any of your other gated colonies in one turn (neither end blockaded)."
+      },
+      "hunter_killer_satellites": {
+        "name": "Orbital Weapon Platforms",
+        "description": "4 shots a turn (6 damage each) at enemy ships in orbit, even after the orbital defenses fall."
+      },
+      "nano_forge": {
+        "name": "Nanite Foundry",
+        "description": "+6 industry."
+      },
+      "trade_hub": {
+        "name": "Trading Post",
+        "description": "+4 latinums."
+      },
+      "defense_platform": {
+        "name": "Defense Perimeter",
+        "description": "Orbital platform: 40 hp, two 4-damage guns."
+      },
+      "ground_battery": {
+        "name": "Phaser Emplacement",
+        "description": "Surface guns: 20 hp, one 7-damage gun."
+      },
+      "shield_generator": {
+        "name": "Shield Grid",
+        "description": "Blocks 2 damage per hit on this colony's defenses."
+      },
+      "garrison": {
+        "name": "Security Garrison",
+        "description": "+8 ground troops."
+      },
+      "minefield": {
+        "name": "Self-Replicating Minefield",
+        "description": "Keeps 30 mine strength in this system."
+      },
+      "sensor_station": {
+        "name": "Listening Post",
+        "description": "+120 sensor range for this colony."
+      },
+      "orbital_fortress": {
+        "name": "Orbital Defense Station",
+        "description": "120 hp, three 8-damage guns."
+      },
+      "military_academy": {
+        "name": "Tactical Academy",
+        "description": "Ships built here start as Regulars."
+      },
+      "megafactory": {
+        "name": "Fleet Yards",
+        "description": "+10 industry."
+      },
+      "planetary_shield": {
+        "name": "Planetary Shield",
+        "description": "Blocks 5 damage per hit on this colony's defenses."
+      },
+      "star_fortress": {
+        "name": "Spacedock",
+        "description": "300 hp, four 12-damage guns."
+      }
+    },
+    "techs": {
+      "hydroponics": {
+        "name": "Hydroponic Bays",
+        "description": "Unlocks Hydroponic Bays."
+      },
+      "controlled_environments": {
+        "name": "Environmental Domes",
+        "description": "Sealed habitats: colonize Class D worlds (minimum habitability -20)."
+      },
+      "subterranean_habitats": {
+        "name": "Subterranean Colonies",
+        "description": "+20% max population on every colony. Unlocks Habitat Domes."
+      },
+      "planetary_medicine": {
+        "name": "Advanced Medicine",
+        "description": "+20% population growth and +1 max population on every colony."
+      },
+      "terraforming": {
+        "name": "Terraforming",
+        "description": "Colonize Class N and Class Y worlds (minimum habitability -15). +10% max population."
+      },
+      "cloning_centers": {
+        "name": "Cloning Facilities",
+        "description": "+50% population growth."
+      },
+      "gene_tailoring": {
+        "name": "Genetic Resequencing",
+        "description": "+15% max population."
+      },
+      "adaptive_physiology": {
+        "name": "Adaptive Physiology",
+        "description": "Colonists thrive in harsher places: minimum habitability -10, +10% growth."
+      },
+      "uplifted_workers": {
+        "name": "Augment Workforce",
+        "description": "+20% industry."
+      },
+      "advanced_hydroponics": {
+        "name": "Food Replicators",
+        "description": "Unlocks Hydroponic Complexes: +6 food on any colony, even where nothing grows."
+      },
+      "soil_enrichment": {
+        "name": "Soil Reclamation",
+        "description": "+30% food."
+      },
+      "gaia_transformation": {
+        "name": "Genesis Effect",
+        "description": "+2 max population on every colony."
+      },
+      "living_worlds": {
+        "name": "Paradise Worlds",
+        "description": "+25% max population."
+      },
+      "neural_implants": {
+        "name": "Cortical Implants",
+        "description": "+10% industry."
+      },
+      "augmented_soldiers": {
+        "name": "Combat Stimulants",
+        "description": "+30% troop strength."
+      },
+      "cyborg_crews": {
+        "name": "Cybernetic Crews",
+        "description": "Ship crews learn 50% faster from battle."
+      },
+      "automation": {
+        "name": "Automated Industry",
+        "description": "+10% industry. Unlocks Automated Assembly Plants."
+      },
+      "outpost_construction": {
+        "name": "Outpost Construction",
+        "description": "Unlocks the Outpost Module: defense outposts on asteroid fields and gas giants."
+      },
+      "cruiser_hulls": {
+        "name": "Excelsior Class",
+        "description": "Unlocks the Excelsior Cruiser hull."
+      },
+      "field_repair": {
+        "name": "Field Repair",
+        "description": "Supply ship crews repair 15% of every ship's hull each turn in the field, and get knocked-out parts working again, while their stores last."
+      },
+      "robotic_workforce": {
+        "name": "Exocomps",
+        "description": "+2 industry on every colony."
+      },
+      "capital_ships": {
+        "name": "Galaxy Class",
+        "description": "Unlocks the Galaxy Explorer hull."
+      },
+      "nano_assembly": {
+        "name": "Nanite Assembly",
+        "description": "+15% industry. Unlocks Nanite Foundries."
+      },
+      "dreadnought_hulls": {
+        "name": "Sovereign Class",
+        "description": "Unlocks the Sovereign Battleship hull."
+      },
+      "deep_core_mining": {
+        "name": "Deep Core Mining",
+        "description": "+10% industry."
+      },
+      "megafactories": {
+        "name": "Fleet Yards",
+        "description": "Unlocks the Fleet Yards."
+      },
+      "orbital_shipyards": {
+        "name": "Starship Yards",
+        "description": "Ships cost 20% less to build."
+      },
+      "reinforced_frames": {
+        "name": "Structural Integrity Fields",
+        "description": "+20% hull structure for every ship."
+      },
+      "miniaturization": {
+        "name": "Miniaturization",
+        "description": "Smaller parts: +1 slot on every hull."
+      },
+      "microfabrication": {
+        "name": "Isolinear Microfabrication",
+        "description": "+1 slot on cruisers and larger."
+      },
+      "molecular_assembly": {
+        "name": "Replicator Fabrication",
+        "description": "+1 slot on every hull."
+      },
+      "gas_giant_habitats": {
+        "name": "Gas Giant Colonies",
+        "description": "Unlocks the Gas Giant Habitat: a costly ship that founds a floating colony on a gas giant (up to 5 people, no farming)."
+      },
+      "damage_control": {
+        "name": "Damage Control",
+        "description": "Every ship repairs 10% of its hull each turn, anywhere."
+      },
+      "fighter_squadrons": {
+        "name": "Attack Fighters",
+        "description": "Unlocks the Attack Fighter Bay for cruisers and larger."
+      },
+      "flight_operations": {
+        "name": "Shuttlebay Operations",
+        "description": "Every hangar launches one more craft."
+      },
+      "strike_drones": {
+        "name": "Peregrine Fighters",
+        "description": "Unlocks the Peregrine Fighter Bay for explorers and larger."
+      },
+      "research_methods": {
+        "name": "Research Methods",
+        "description": "+10% research."
+      },
+      "battle_computers": {
+        "name": "Tactical Computers",
+        "description": "Unlocks the Targeting Scanners."
+      },
+      "neural_networks": {
+        "name": "Bio-Neural Gel Packs",
+        "description": "+15% research. Unlocks Daystrom Institutes."
+      },
+      "planetary_databanks": {
+        "name": "Memory Alpha",
+        "description": "+2 latinums on every colony."
+      },
+      "quantum_computing": {
+        "name": "Isolinear Targeting",
+        "description": "+5% accuracy for every ship weapon."
+      },
+      "expert_systems": {
+        "name": "Expert Systems",
+        "description": "+15% research."
+      },
+      "autonomous_factories": {
+        "name": "Autonomous Fabricators",
+        "description": "+15% industry."
+      },
+      "sentient_computers": {
+        "name": "Positronic Brains",
+        "description": "+25% research."
+      },
+      "fleet_command": {
+        "name": "Fleet Command",
+        "description": "Unlocks the Fleet Command Uplink for explorers and battleships."
+      },
+      "tactical_datalinks": {
+        "name": "Tactical Datalinks",
+        "description": "Command networks give +5% more accuracy."
+      },
+      "battle_coordination": {
+        "name": "Tactical Coordination",
+        "description": "Command networks give +5% more accuracy; +1 maneuver for every ship."
+      },
+      "cyber_warfare": {
+        "name": "Invasive Programs",
+        "description": "Unlocks the Invasive Program Suite."
+      },
+      "hardened_firewalls": {
+        "name": "Security Lockouts",
+        "description": "Unlocks the Command Lockout."
+      },
+      "data_theft": {
+        "name": "Data Theft",
+        "description": "+25% chance to capture a tech when taking a colony; +10% sabotage odds."
+      },
+      "ion_drives": {
+        "name": "Impulse Drives",
+        "description": "+20 speed for every ship."
+      },
+      "combat_thrusters": {
+        "name": "Maneuvering Thrusters",
+        "description": "Unlocks Maneuvering Thrusters (+1 maneuver)."
+      },
+      "fusion_drives": {
+        "name": "Warp Drive",
+        "description": "+30 speed for every ship."
+      },
+      "inertial_dampers": {
+        "name": "Inertial Dampers",
+        "description": "+1 maneuver for every ship."
+      },
+      "antimatter_drives": {
+        "name": "Improved Warp Cores",
+        "description": "+30 speed for every ship."
+      },
+      "warp_gates": {
+        "name": "Transwarp Conduits",
+        "description": "Unlocks the Transwarp Conduit: a fleet at a colony with one can jump to any other of your gated colonies in a single turn."
+      },
+      "interceptor_tuning": {
+        "name": "Evasive Patterns",
+        "description": "+1 maneuver for every ship."
+      },
+      "hit_and_run": {
+        "name": "Hit-and-Run Tactics",
+        "description": "+5% evasion; retreating fleets take no parting shots."
+      },
+      "overdrive_engines": {
+        "name": "Emergency Warp",
+        "description": "+40 speed for every ship."
+      },
+      "long_range_tanks": {
+        "name": "Deuterium Reserves",
+        "description": "+3 turns of supply for every ship."
+      },
+      "solar_sails": {
+        "name": "Bussard Collectors",
+        "description": "Fleets use no supply while travelling between systems."
+      },
+      "hyperspace_jump": {
+        "name": "Quantum Slipstream",
+        "description": "+50 speed for every ship."
+      },
+      "tractor_beams": {
+        "name": "Pursuit Tractors",
+        "description": "Enemies fleeing your fleets take a full round of parting shots."
+      },
+      "gravity_wells": {
+        "name": "Subspace Field Generators",
+        "description": "+20% colony defenses."
+      },
+      "inertialess_drive": {
+        "name": "Transwarp Drive",
+        "description": "+30 speed and +1 maneuver for every ship."
+      },
+      "improved_scanners": {
+        "name": "Long-Range Sensors",
+        "description": "+50 sensor range for ships and colonies."
+      },
+      "point_defense": {
+        "name": "Point-Defense Phasers",
+        "description": "Unlocks Point-Defense Phasers against missiles and fighters."
+      },
+      "electronic_warfare": {
+        "name": "Sensor Countermeasures",
+        "description": "Unlocks the Sensor Scrambler against missiles and fighters."
+      },
+      "deep_space_arrays": {
+        "name": "Subspace Sensor Arrays",
+        "description": "+80 sensor range for ships and colonies."
+      },
+      "long_range_probes": {
+        "name": "Class 8 Probes",
+        "description": "+60 sensor range for ships and colonies."
+      },
+      "cloaking": {
+        "name": "Cloaking Devices",
+        "description": "Unlocks the Cloaking Device for small ships."
+      },
+      "stealth_hulls": {
+        "name": "Phase Cloak",
+        "description": "Cloaking Devices fit hulls of any size."
+      },
+      "holographic_decoys": {
+        "name": "Holographic Decoys",
+        "description": "+5% evasion for every ship; enemies aiming at your flagships pick the wrong ship half the time."
+      },
+      "tachyon_scanners": {
+        "name": "Tachyon Detection Grid",
+        "description": "See cloaked fleets at full sensor range."
+      },
+      "spy_networks": {
+        "name": "Intelligence Networks",
+        "description": "+20% sabotage odds."
+      },
+      "galactic_survey": {
+        "name": "Stellar Cartography",
+        "description": "Charts every system in the galaxy."
+      },
+      "sensor_jamming": {
+        "name": "Sensor Jamming",
+        "description": "+5% evasion for every ship."
+      },
+      "sensor_spoofing": {
+        "name": "Sensor Ghosts",
+        "description": "Rivals see your fleets at half their real strength."
+      },
+      "signal_masking": {
+        "name": "Warp Signature Masking",
+        "description": "+5% evasion for every ship."
+      },
+      "colonial_administration": {
+        "name": "Colonial Administration",
+        "description": "+1 latinum from every colony."
+      },
+      "extended_tanks": {
+        "name": "Extended Supply",
+        "description": "+3 turns of supply for every ship. Unlocks the Supply Cargo Bay for supply ships."
+      },
+      "mine_warfare": {
+        "name": "Mine Warfare",
+        "description": "Unlocks Self-Replicating Minefields and the Mine Dispenser."
+      },
+      "supply_lines": {
+        "name": "Supply Convoys",
+        "description": "+2 turns of supply for every ship."
+      },
+      "trade_networks": {
+        "name": "Trade Agreements",
+        "description": "+20% latinums. Unlocks Trading Posts."
+      },
+      "fleet_replenishment": {
+        "name": "Fleet Replenishment",
+        "description": "Supply Cargo Bays carry 50% more stores."
+      },
+      "forward_depots": {
+        "name": "Forward Supply Bases",
+        "description": "Upgrade defense outposts to forward supply bases that resupply and repair your fleets."
+      },
+      "mobile_shipyards": {
+        "name": "Mobile Repair Docks",
+        "description": "Ships cost 10% less; every ship repairs 5% a turn anywhere."
+      },
+      "asteroid_mining": {
+        "name": "Dilithium Mining",
+        "description": "Dilithium mines on asteroid fields: income, but no defenses."
+      },
+      "gas_giant_harvesting": {
+        "name": "Deuterium Harvesting",
+        "description": "Dilithium mines can also be built on gas giants."
+      },
+      "deep_space_habitats": {
+        "name": "Mining Colonies",
+        "description": "Dilithium mines earn twice as much."
+      },
+      "interstellar_banking": {
+        "name": "Latinum Exchange",
+        "description": "+15% latinums."
+      },
+      "free_trade_zones": {
+        "name": "Free Trade Zones",
+        "description": "+2 latinums from every colony."
+      },
+      "corporate_charters": {
+        "name": "Rules of Acquisition",
+        "description": "Buying builds costs 30% less."
+      },
+      "heavy_lasers": {
+        "name": "Phaser Arrays",
+        "description": "Unlocks the Phaser Array."
+      },
+      "ground_forces": {
+        "name": "Ground Assault Training",
+        "description": "+25% troop strength, attacking and defending."
+      },
+      "special_operations": {
+        "name": "Covert Operations",
+        "description": "Unlocks Away Teams for sabotage missions."
+      },
+      "guided_torpedoes": {
+        "name": "Photon Torpedoes",
+        "description": "Unlocks the Photon Torpedo."
+      },
+      "orbital_bombardment": {
+        "name": "Orbital Bombardment",
+        "description": "Unlocks the Bombardment Torpedoes for cruisers and larger."
+      },
+      "bioweapons": {
+        "name": "Biogenic Weapons",
+        "description": "Unlocks the Biogenic Weapon for cruisers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+      },
+      "planetary_restoration": {
+        "name": "Planetary Decontamination",
+        "description": "Cleanses plague-blighted worlds: you can settle a blighted planet, which cures it."
+      },
+      "planet_cracker": {
+        "name": "Trilithium Weapons",
+        "description": "Unlocks the Trilithium Device: a battleship weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+      },
+      "flak_batteries": {
+        "name": "Spread Phasers",
+        "description": "Unlocks the Spread Phasers: a short-range gun that doubles as point defense."
+      },
+      "ion_cannons": {
+        "name": "Tetryon Weapons",
+        "description": "Unlocks the Tetryon Cannon, which wears down enemy shields for the rest of a battle."
+      },
+      "emp_torpedoes": {
+        "name": "Subspace Pulse Weapons",
+        "description": "Unlocks the Subspace Pulse Torpedo: light damage, but every hit knocks out a part of the target."
+      },
+      "graviton_weapons": {
+        "name": "Tractor Beam Weapons",
+        "description": "Unlocks the Tactical Tractor Beam: its hits hold the enemy fleet in the battle, unable to withdraw."
+      },
+      "nanite_weapons": {
+        "name": "Nanoprobes",
+        "description": "Unlocks the Nanoprobe Injector: nanites keep eating a ship they hit for three more rounds, through its shields."
+      },
+      "phase_torpedoes": {
+        "name": "Chroniton Torpedoes",
+        "description": "Unlocks the Chroniton Torpedo, which slips past point defense and screens to strike support ships."
+      },
+      "singularity_charges": {
+        "name": "Isolytic Weapons",
+        "description": "Unlocks the Isolytic Burst for explorers and larger: a hit strikes every ship in the target's fleet."
+      },
+      "mass_accelerator_mines": {
+        "name": "Cloaked Self-Replicating Mines",
+        "description": "Your mines hit twice as hard, each hit knocks out a part, and a fleet they hit can't withdraw from a battle that turn."
+      },
+      "hunter_killer_satellites": {
+        "name": "Orbital Weapon Platforms",
+        "description": "Unlocks Orbital Weapon Platforms: a colony's swarm keeps firing on enemy ships in orbit even after its main defenses fall."
+      },
+      "weapon_calibration": {
+        "name": "Weapon Calibration",
+        "description": "+15% weapon damage."
+      },
+      "plasma_lances": {
+        "name": "Plasma Weapons",
+        "description": "Unlocks the Plasma Cannon."
+      },
+      "particle_beams": {
+        "name": "Type-X Phasers",
+        "description": "Unlocks the Type-X Phaser Array."
+      },
+      "phase_cannons": {
+        "name": "Pulse Phasers",
+        "description": "Unlocks the Pulse Phaser Cannon. +10% weapon damage."
+      },
+      "hellfire_missiles": {
+        "name": "Quantum Torpedoes",
+        "description": "Unlocks the Quantum Torpedo."
+      },
+      "swarm_missiles": {
+        "name": "Micro-Torpedoes",
+        "description": "Unlocks Swarm Missile racks: three small missiles a salvo."
+      },
+      "starburst_torpedoes": {
+        "name": "Transphasic Torpedoes",
+        "description": "Unlocks the Transphasic Torpedo. +10% weapon damage."
+      },
+      "gauss_cannons": {
+        "name": "Disruptors",
+        "description": "Unlocks the Disruptor: short-range, shield-piercing."
+      },
+      "spinal_mass_driver": {
+        "name": "Spinal Phaser Lance",
+        "description": "Unlocks the Spinal Phaser Lance for explorers and larger."
+      },
+      "disruptors": {
+        "name": "Heavy Disruptors",
+        "description": "Unlocks the Heavy Disruptor. +10% weapon damage."
+      },
+      "composite_armor": {
+        "name": "Duranium Armor",
+        "description": "Unlocks Duranium Armor."
+      },
+      "planetary_defense": {
+        "name": "Planetary Defense",
+        "description": "+15% colony defenses. Unlocks Phaser Emplacements."
+      },
+      "deflector_shields": {
+        "name": "Deflector Shields",
+        "description": "Unlocks the Deflector Shield and Shield Grids."
+      },
+      "powered_armor": {
+        "name": "Phaser Rifles",
+        "description": "+35% troop strength."
+      },
+      "hardened_shields": {
+        "name": "Regenerative Shields",
+        "description": "Unlocks the Regenerative Shield."
+      },
+      "orbital_fortresses": {
+        "name": "Orbital Defense Stations",
+        "description": "+15% colony defenses. Unlocks the Orbital Defense Stations."
+      },
+      "planetary_shields": {
+        "name": "Planetary Shields",
+        "description": "Unlocks the Planetary Shield."
+      },
+      "star_fortresses": {
+        "name": "Spacedocks",
+        "description": "Unlocks the Spacedocks."
+      },
+      "citadel_worlds": {
+        "name": "Fortress Worlds",
+        "description": "+30% colony defenses."
+      },
+      "crystalline_armor": {
+        "name": "Ablative Armor",
+        "description": "Unlocks Ablative Armor."
+      },
+      "reactive_armor": {
+        "name": "Ablative Armor Generators",
+        "description": "Unlocks Ablative Armor Generator."
+      },
+      "self_repairing_hulls": {
+        "name": "Regenerative Hulls",
+        "description": "Every ship repairs 10% of its hull each turn, anywhere."
+      },
+      "assault_doctrine": {
+        "name": "Boarding Parties",
+        "description": "+25% troop strength."
+      },
+      "deflector_v": {
+        "name": "Metaphasic Shields",
+        "description": "Unlocks the Metaphasic Shield."
+      },
+      "elite_commandos": {
+        "name": "Hazard Teams",
+        "description": "+25% sabotage odds."
+      },
+      "naval_staff_college": {
+        "name": "Command College",
+        "description": "+4 points for every naval command."
+      },
+      "officer_academy": {
+        "name": "Starfleet Academy",
+        "description": "+1 officer for every naval command: one more fleet each."
+      },
+      "command_ship_analysis": {
+        "name": "Tactical Analysis",
+        "description": "Unlocks the Flagship target priority: fleets can aim at enemy flagships."
+      },
+      "subspace_command": {
+        "name": "Subspace Communications",
+        "description": "Fleets can change course in flight and take any order anywhere."
+      },
+      "fleet_admiralty": {
+        "name": "Starfleet Command",
+        "description": "+8 points for every naval command."
+      },
+      "combined_fleet_doctrine": {
+        "name": "Combined Fleet Operations",
+        "description": "+1 officer for every naval command: one more fleet each."
+      },
+      "chain_of_command": {
+        "name": "Chain of Command",
+        "description": "A fleet that loses its flagship holds together: the toughest ship left takes over."
+      }
+    }
+  },
+  "empires": [
+    {
+      "name": "United Federation of Planets",
+      "color": "#4fa3ff"
+    },
+    {
+      "name": "The Dominion",
+      "color": "#9b59b6"
+    },
+    {
+      "name": "Romulan Star Empire",
+      "color": "#27ae60"
+    },
+    {
+      "name": "Cardassian Union",
+      "color": "#a1887f"
+    },
+    {
+      "name": "Klingon Empire",
+      "color": "#e53935"
+    },
+    {
+      "name": "Ferengi Alliance",
+      "color": "#ff9800"
+    },
+    {
+      "name": "Borg Collective",
+      "color": "#b0bec5"
+    },
+    {
+      "name": "Confederacy of Vulcan",
+      "color": "#ffd54f"
+    },
+    {
+      "name": "Tholian Assembly",
+      "color": "#ff6fb5"
+    }
+  ],
+  "systemNames": [
+    "Sol",
+    "Vulcan",
+    "Andoria",
+    "Tellar",
+    "Betazed",
+    "Bajor",
+    "Cardassia",
+    "Qo'noS",
+    "Romulus",
+    "Remus",
+    "Ferenginar",
+    "Risa",
+    "Deneva",
+    "Rigel",
+    "Vega",
+    "Wolf 359",
+    "Khitomer",
+    "Nimbus",
+    "Ceti Alpha",
+    "Talos",
+    "Janus",
+    "Trill",
+    "Bolarus",
+    "Benzar",
+    "Ardana",
+    "Argelius",
+    "Altair",
+    "Antares",
+    "Archanis",
+    "Ajilon",
+    "Barzan",
+    "Bynaus",
+    "Capella",
+    "Cestus",
+    "Chin'toka",
+    "Coridan",
+    "Dorvan",
+    "Elas",
+    "Eminiar",
+    "Galorndon",
+    "Haven",
+    "Ivor",
+    "Kaelon",
+    "Kessik",
+    "Kobheria",
+    "Ligon",
+    "Malcor",
+    "Mariposa",
+    "Meridian",
+    "Minos Korva",
+    "Moab",
+    "Narendra",
+    "Nausicaa",
+    "Nervala",
+    "Omicron Theta",
+    "Organia",
+    "Orion",
+    "Pacifica",
+    "Parada",
+    "Quadra Sigma",
+    "Rakhar",
+    "Ramatis",
+    "Regulus",
+    "Rura Penthe",
+    "Sarpeidon",
+    "Septimus",
+    "Setlik",
+    "Sigma Draconis",
+    "Solarion",
+    "Tagra",
+    "Tarsus",
+    "Tau Ceti",
+    "Tarchannen",
+    "Tholia",
+    "Torona",
+    "Turkana",
+    "Tyrus",
+    "Valo",
+    "Vandros",
+    "Velara",
+    "Ventax",
+    "Volchok",
+    "Yadera",
+    "Zeta Gelis",
+    "Zalkon",
+    "Kurl",
+    "Celtris",
+    "Dessica",
+    "Empok Nor",
+    "Derna",
+    "Gemaris",
+    "Kalandra",
+    "Indri",
+    "Hekaras",
+    "Ohniaka",
+    "Mab-Bu",
+    "Cygnet",
+    "Draylax",
+    "Dytallix",
+    "Elba",
+    "Epsilon Indi",
+    "Gault",
+    "Gemulon",
+    "Penthara",
+    "Peliar Zel",
+    "Rana",
+    "Thalos",
+    "Tantalus",
+    "Theta Cygni",
+    "Iconia",
+    "Arigulon",
+    "Beta Renna",
+    "Stromgren",
+    "Boreth",
+    "Deneb",
+    "Detria",
+    "Kressari",
+    "Lyshan",
+    "Mempa",
+    "Narva",
+    "Prakal",
+    "Sherman",
+    "Xepolite"
+  ],
+  "officerNames": [
+    "Shelby",
+    "Jellico",
+    "Hanson",
+    "Nechayev",
+    "Leyton",
+    "Ross",
+    "Benteen",
+    "Garrett",
+    "Satie",
+    "Haftel",
+    "Maxwell",
+    "Quinn",
+    "Keogh",
+    "Solok",
+    "Kurn",
+    "Kor",
+    "Koloth",
+    "Kang",
+    "Tomalak",
+    "Toreth",
+    "Sela",
+    "Evek",
+    "Madred",
+    "Ocett",
+    "Telok",
+    "Taris",
+    "Lovok",
+    "K'mpec",
+    "Larg",
+    "Kargan",
+    "Klaa",
+    "Morka",
+    "Pressman",
+    "Jameson",
+    "Kirsch",
+    "Bennett",
+    "Tolliver",
+    "DeSoto",
+    "Logan",
+    "Rixx"
+  ],
+  "officerRanks": [
+    "Lieutenant Commander",
+    "Commander",
+    "Captain",
+    "Admiral"
+  ],
+  "aiDesignNames": {
+    "line": "Akira Mk #",
+    "raider": "Defiant Mk #",
+    "fortress": "Nebula Mk #",
+    "guard": "# Escort",
+    "siege": "Bombardment Ship Mk #",
+    "blight": "Biogenic Ship Mk #",
+    "shade": "Bird-of-Prey Mk #",
+    "cracker": "Trilithium Ship Mk #"
+  },
+  "terms": {
+    "credits": "latinum",
+    "Credits": "Latinum",
+    "tagline": "Space: the final frontier."
+  }
 }
