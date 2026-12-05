@@ -1,3 +1,4 @@
+import { say } from "./words";
 import {
   FOCUSES,
   availableTechs,
@@ -74,7 +75,7 @@ export function resourceBar(ctx: PanelContext): HTMLElement {
   res.append(h("span", { className: "glyph", textContent: "⚛" }), research ? `${eco.research} · ${researchTurns}t` : `${eco.research} · pick`);
   const food = chip("food", "Food", `${empire.food}`, ctx.openEmpire, eco.netFood < 0);
   food.append(h("span", { className: "glyph", textContent: "☘" }), `${empire.food} ${signed(eco.netFood)}`);
-  const cr = chip("cr", "Credits", `${empire.credits}`, ctx.openEmpire, empire.credits < 0);
+  const cr = chip("cr", say("Credits"), `${empire.credits}`, ctx.openEmpire, empire.credits < 0);
   cr.append(h("span", { className: "glyph", textContent: "¢" }), `${empire.credits} ${signed(eco.netCredits)}`);
   return h("div", { className: "resources" }, ind, res, food, cr);
 }
@@ -105,7 +106,7 @@ export function empirePanel(ctx: PanelContext): HTMLElement {
   const reserve = h(
     "li",
     {},
-    h("span", { className: "grow" }, h("div", { textContent: `Food reserve: keep ${empire.foodReserve}` }), h("div", { className: "muted small", textContent: `Food above this is sold for ${pack.economy.foodSalePercent / 100} credit each.` })),
+    h("span", { className: "grow" }, h("div", { textContent: `Food reserve: keep ${empire.foodReserve}` }), h("div", { className: "muted small", textContent: say(`Food above this is sold for ${pack.economy.foodSalePercent / 100} credit each.`) })),
     h("span", { className: "row-actions" }, button("−10", () => setReserve(empire.foodReserve - 10)), button("+10", () => setReserve(empire.foodReserve + 10))),
   );
   list.append(
@@ -114,7 +115,7 @@ export function empirePanel(ctx: PanelContext): HTMLElement {
     row("Food", `${eco.foodProduced} grown, ${eco.foodEaten} eaten · stock ${empire.food}/${cap}`),
     reserve,
     h("li", { className: "section" }, h("span", { textContent: "Finances" })),
-    h("li", { className: "column-item" }, h("div", { className: "muted small", textContent: `Taxes: ${tax.description}` }), taxes),
+    h("li", { className: "column-item" }, h("div", { className: "muted small", textContent: say(`Taxes: ${tax.description}`) }), taxes),
     row("Taxes", `+${eco.income}`),
     row("Idle industry sold", `+${eco.idleCredits}`),
     row(`Food sold (${eco.foodSold})`, `+${eco.foodSales}`),
@@ -349,7 +350,7 @@ export function colonyPanel(ctx: PanelContext, colonyId: ColonyId): HTMLElement 
     stat("Industry", `${out.industry}`, `${out.workers.industry} workers`),
     stat("Research", `${out.research}`, `${out.workers.research} workers`),
     stat("Food", `${signed(out.food - out.foodEaten)}`, `${out.workers.farmers} farmers`),
-    stat("Credits", `${signed(out.credits - out.upkeep)}`, `upkeep ${out.upkeep}`),
+    stat(say("Credits"), `${signed(out.credits - out.upkeep)}`, `upkeep ${out.upkeep}`),
   );
 
   // Queue with forecasts.
@@ -369,7 +370,7 @@ export function colonyPanel(ctx: PanelContext, colonyId: ColonyId): HTMLElement 
   });
   if (colony.queue.length === 0) {
     const idle = Math.floor((out.industry * pack.economy.idleIndustryCreditsPercent) / 100);
-    queue.append(h("li", {}, h("span", { className: "muted", textContent: `Nothing queued: industry is sold for ${idle} credits a turn.` })));
+    queue.append(h("li", {}, h("span", { className: "muted", textContent: say(`Nothing queued: industry is sold for ${idle} credits a turn.`) })));
   }
 
   const cost = buyCost(pack, empire, colony);
@@ -378,7 +379,7 @@ export function colonyPanel(ctx: PanelContext, colonyId: ColonyId): HTMLElement 
       ? null
       : button(`Buy now for ${cost} ¢`, () => ctx.issue({ type: "buyBuild", empireId: game.playerId, colonyId }), {
           disabled: empire.credits < cost,
-          title: empire.credits < cost ? "Not enough credits" : "Finishes at end of turn",
+          title: empire.credits < cost ? say("Not enough credits") : "Finishes at end of turn",
         });
 
   // What can be added.
@@ -428,7 +429,7 @@ export function colonyPanel(ctx: PanelContext, colonyId: ColonyId): HTMLElement 
     const refund = Math.floor((building.cost * pack.economy.scrapRefundPercent) / 100);
     const scrap = building.buildable
       ? button(`Scrap +${refund} ¢`, () => {
-          if (confirm(`Scrap the ${building.name}? You get ${refund} credits back and its upkeep (${building.upkeep}) stops.`)) {
+          if (confirm(say(`Scrap the ${building.name}? You get ${refund} credits back and its upkeep (${building.upkeep}) stops.`))) {
             ctx.issue({ type: "scrapBuilding", empireId: game.playerId, colonyId, buildingId: id });
           }
         }, { className: "small-button" })

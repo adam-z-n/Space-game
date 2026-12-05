@@ -14,6 +14,8 @@ marks; design in `docs/FLEET_COMMAND.md`) and sorted the ship designer's parts b
   unarmed ships 1). Escorts look underpriced on raw slots and hit points, but larger ships have advantages that
   don't show in those numbers: they can raise their defenses while spending a smaller share of their slots on
   armor and shields, and key weapons are limited to the larger classes.
+- **Themes with franchise names are web only** (decided in 1.8): Star Trek and Star Wars use the real names, so
+  they stay out of any app-store build. Store builds ship Classic, or look-alike versions written for them.
 - **Naval command homes stay put** (decided in 1.6): a command moves only after losing its home, for players and
   the AI alike. AI campaigns hold at a captured colony and bring troops there instead.
 

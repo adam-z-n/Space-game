@@ -58,6 +58,13 @@ state, all changes through commands); the rules data lives in `content/default/p
   campaign cohesion, design switch margin, research lean, buy reserve, banked-credit runway (`runwayThreshold`,
   `runwayCredits`), `busyQueues`, `playerTargetPercent` and `strategic` play (`strategicTarget`, `targetCost` in
   `strategy.ts`). Hard uses the same block plus its bonuses. Normal play is unchanged (state hashes checked).
+- **1.8 contents (in progress, branch `claude/v1.8`):** themes (design `docs/THEMES.md`): Classic, Star Trek, Star
+  Wars. A theme is a skin (`src/content/skin.ts`: `SkinSchema`, `applySkin`) over the classic pack, keyed by content
+  ids; `themedPack(id)` in `src/content/themes.ts`. Theme JSON is generated: edit `scripts/themes/<id>.py`, run
+  `python3 scripts/themes/build.py scripts/themes/*.py` (descriptions are derived from classic ones by name swaps;
+  `extraSwaps` fixes wording). CSS per theme under `[data-theme="<style>"]` in `style.css`; fixed UI words through
+  `say()` in `src/web/words.ts`. The choice lives in localStorage `space4x:theme`. Real franchise names: web only.
+  AI designs are recognised by role, never by name (`inWarshipLine` in `designs.ts`).
 - **Next ideas** (`docs/ROADMAP.md`): diplomacy, espionage, trade, pass-and-play multiplayer; combat terrain,
   ambush, admirals, boarding.
 

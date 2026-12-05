@@ -1,6 +1,6 @@
 # Themes: Star Trek and Star Wars skins
 
-Revision 1, for the owner's approval. Nothing here is built yet.
+Revision 1, approved: real names, web only, Classic the default. Built in 1.8.
 
 ## 1. The idea
 

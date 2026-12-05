@@ -76,3 +76,15 @@ describe("themes", () => {
     expect(() => loadSkin(classic, bad)).toThrow(/no such techs id/);
   });
 });
+
+describe("theme words", () => {
+  it("swaps credits for the theme's currency and leaves other themes alone", async () => {
+    const { say, useThemeWords } = await import("../src/web/words");
+    useThemeWords("trek");
+    expect(say("You get 5 credits back. Credits: 3. 1 credit each.")).toBe("You get 5 latinum back. Latinum: 3. 1 latinum each.");
+    useThemeWords("starwars");
+    expect(say("5 credits")).toBe("5 credits");
+    useThemeWords("classic");
+    expect(say("Credits")).toBe("Credits");
+  });
+});

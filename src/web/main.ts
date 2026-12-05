@@ -50,6 +50,7 @@ import { button, h, turnsText } from "./dom";
 import { colonyPanel, empirePanel, gameOverPanel, planetsPanel, queueEverywhere, researchPanel, resourceBar, type PanelContext } from "./economyPanels";
 import { planetPlans, plannerLabels, plannerPanel, techTreePanel } from "./planningPanels";
 import { Coach, coachCard, helpPanel } from "./help";
+import { say, useThemeWords } from "./words";
 import { battlePanel, designerPanel, designsPanel, fleetDetail, startDraft, type ShipContext } from "./shipPanels";
 import { commandLine, commandSites, commandsList, fleetCommandSection, markLabel, outpostHp, outpostMarkControl, placingText, type CommandContext } from "./commandPanels";
 
@@ -69,6 +70,7 @@ const readStored = (storage: () => Storage, key: string): string | null => {
 const themeId = themes().some((t) => t.id === readStored(() => localStorage, THEME_KEY)) ? readStored(() => localStorage, THEME_KEY)! : DEFAULT_THEME;
 const pack = themedPack(themeId);
 applyTheme(pack);
+useThemeWords(themeId);
 // Archived releases (served at /vX.Y/) keep their own saves, so playing an old
 // version never upgrades or overwrites the save of the current one.
 const store = new LocalSaveStore(ARCHIVE ? `space4x:v${ARCHIVE}:save:` : undefined);
@@ -956,7 +958,7 @@ function startGame(game: Game): void {
       actions.append(
         button("Disband", () => {
           const refund = scrapValue(game.state, pack, findFleet(game.state, fleet.id)!);
-          const refundText = refund > 0 ? `You get ${refund} credits back for the parts.` : "Outside supply, nothing can be salvaged.";
+          const refundText = refund > 0 ? say(`You get ${refund} credits back for the parts.`) : "Outside supply, nothing can be salvaged.";
           if (confirm(`Scrap ${fleet.name}? Its upkeep stops. ${refundText}`)) {
             ctx.issue({ type: "disbandFleet", empireId: game.playerId, fleetId: fleet.id });
             selectTarget(null);
