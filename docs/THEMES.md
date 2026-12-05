@@ -142,3 +142,76 @@ music, or images: everything is drawn or written fresh.
 2. Star Trek: names and descriptions for everything, star and officer names, sprites, LCARS style. Screenshots.
 3. Star Wars: the same. Screenshots.
 4. Help screen and first-game tips wording, changelog, roadmap.
+
+## 8. Revision 2 (proposal): every faction its own
+
+Each faction in a theme gets its own home, ships and voice. Still skin only: no rule or number changes, and the
+galaxy's layout is the same (only names move).
+
+### 8.1 Homeworlds
+
+The capital's star system takes the faction's home system name (if that name was dealt to another star, the two
+swap) and the capital colony takes the homeworld's name.
+
+| Star Trek | System · capital | Star Wars | System · capital |
+|---|---|---|---|
+| Federation | Sol · Earth | Galactic Empire | Coruscant · Imperial Center |
+| Dominion | Omarion Nebula · Founders' Homeworld | Kaminoan Cloners | Kamino · Tipoca City |
+| Romulans | Romulus · Romulus | Mandalorians | Mandalore · Sundari |
+| Cardassians | Cardassia · Cardassia Prime | Geonosians | Geonosis · Stalgasin Hive |
+| Klingons | Qo'noS · First City | Wookiees | Kashyyyk · Rwookrrorro |
+| Ferengi | Ferenginar · Ferenginar | Hutts | Nal Hutta · Bilbousa |
+| Borg | Unicomplex · Unimatrix 01 | Separatists | Raxus · Raxus Prime |
+| Vulcans | Vulcan · ShiKahr | Chiss | Csilla · Csaplar |
+| Tholians | Tholia · Tholia | Rebels | Yavin · Great Temple (Yavin 4) |
+
+### 8.2 Ships: class names and sprites per faction
+
+Every faction gets its own name for each of the six hulls, its own pixel sprites for them (drawn fresh, 6 per
+faction), and its own names for starting designs and AI designs. Each ship is drawn and named by the faction that owns
+it, so a Klingon fleet on your map looks Klingon in your battle reports too.
+
+| Hull | Federation | Klingon | Romulan | Cardassian | Dominion | Borg | Ferengi | Vulcan | Tholian |
+|---|---|---|---|---|---|---|---|---|---|
+| Escort | Defiant | B'rel Bird-of-Prey | Talon Scout | Hideki | Jem'Hadar Attack Ship | Borg Probe | Ferengi Shuttle Raider | Suurok | Tholian Web Spinner |
+| Frigate | Miranda | K'vort Bird-of-Prey | Shrike Warbird | Hutet | Jem'Hadar Strike Ship | Borg Sphere | D'Kora Raider | Sh'Rath | Tholian Frigate |
+| Transport | Transport | Toron Transport | Romulan Freighter | Groumall Freighter | Dominion Transport | Borg Assimilator | Ferengi Trader | Vulcan Transport | Tholian Hauler |
+| Cruiser | Excelsior | K't'inga | Mogai Warbird | Galor | Jem'Hadar Battle Cruiser | Borg Diamond | D'Kora Marauder | D'Kyr | Tholian Cruiser |
+| Battleship | Galaxy | Vor'cha | D'deridex Warbird | Keldon | Jem'Hadar Battleship | Borg Cube | Ferengi Marauder Flagship | Vulcan Battle Cruiser | Tholian Tower Ship |
+| Dreadnought | Sovereign | Negh'Var | Scimitar | Hutet Dreadnought | Dominion Dreadnought | Borg Tactical Cube | Nagus Flagship | Vulcan Defense Cruiser | Tholian Dreadnought |
+
+| Hull | Empire | Rebels | Separatists | Kaminoans (Republic) | Mandalorians | Hutts | Chiss | Wookiees | Geonosians |
+|---|---|---|---|---|---|---|---|---|---|
+| Escort | Raider Corvette | CR90 Corvette | Hyena Bomber Wing | Pelta Frigate | Kom'rk Fighter | Hutt Corvette | Clawcraft Wing | Wookiee Gunship | Nantex Wing |
+| Frigate | Arquitens Cruiser | Nebulon-B Frigate | Munificent Frigate | Arquitens Frigate | Fang Cruiser | Szajin Cruiser | Chaf Destroyer | Kashyyyk Frigate | Hive Frigate |
+| Transport | Gozanti Cruiser | GR-75 Transport | C-9979 Lander | LAAT Carrier | Mandalorian Transport | Hutt Freighter | Chiss Transport | Wookiee Freighter | Core Ship |
+| Cruiser | Victory Star Destroyer | MC75 Cruiser | Recusant Destroyer | Acclamator | Kandosii Dreadnaught | Kaloth Battlecruiser | Chiss Cruiser | Kashyyyk Cruiser | Hive Cruiser |
+| Battleship | Imperial Star Destroyer | MC80 Star Cruiser | Providence Carrier | Venator Star Destroyer | Keldabe Battleship | Hutt Dreadnaught | Chiss Heavy Cruiser | Wookiee Warship | Hive Carrier |
+| Dreadnought | Executor | MC85 Star Cruiser | Lucrehulk Battleship | Mandator Dreadnought | Mandalorian Supercruiser | Hutt Flagship | Chiss Star Destroyer | Wookiee Flagship | Droid Control Ship |
+
+(Hull class names only. Techs, parts and buildings stay shared across a theme.)
+
+### 8.3 Other easy touches (pick any)
+
+1. **Faction officers and ranks.** Each faction's officers get names from its own culture (Martok, Kurn for Klingons;
+   Thrawn-style Chiss names) and its own ranks (Klingon: Lieutenant, Commander, Captain, General; Rebel: Lieutenant,
+   Commander, Captain, General; Imperial: Lieutenant, Commander, Captain, Grand Admiral).
+2. **Leader title.** The empire screen and start card name your ruler: Federation President, Chancellor, Praetor,
+   Legate, Grand Nagus, Emperor, Chancellor of the Confederacy, Mand'alor, Syndic.
+3. **A greeting.** A one-line message on turn 1 and on victory or defeat in the faction's voice ("Today is a good
+   day to die." / "The Rule of Acquisition you live by...").
+4. **Your colour drives the screen accents.** Headings and highlights use your faction's colour (Klingon red, Romulan
+   green) inside the theme's style.
+5. **Neighbourhood names.** Stars near each capital are named from that faction's region (Andoria, Tellar near Earth;
+   Kessel and Corellia near Coruscant). A little more work: names are dealt by distance from each home after the map
+   is made.
+6. **Classic too.** Give the nine classic species their own homeworlds and ship families in the same way.
+
+### 8.4 How it is built
+
+- Skin files gain `factions.<speciesId>`: `homeworld { system, colony }`, `hulls`, `sprites`, `startingDesigns`,
+  `aiDesignNames`, and the extras chosen above.
+- A display helper picks names and sprites by the owning empire's species, falling back to the theme's defaults.
+- Homeworld names are applied when a game is set up (saved with the game, like all names). Existing games keep their
+  names.
+- Tests: rules unchanged; every faction override checked against content ids; sprites validated.
