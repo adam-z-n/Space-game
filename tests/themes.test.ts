@@ -1,0 +1,125 @@
+import { describe, expect, it } from "vitest";
+import { Game, type ContentPack, type GameSettings } from "../src/core";
+import { defaultPack } from "../src/content/defaultPack";
+import { themedPack, themes } from "../src/content/themes";
+import { loadSkin } from "../src/content/skin";
+import trekRaw from "../content/themes/trek.json";
+
+const classic = defaultPack();
+const others = themes().filter((t) => t.id !== "classic");
+
+/** The pack with everything a theme may change taken out: what is left are the rules. */
+function rules(pack: ContentPack): unknown {
+  const copy = JSON.parse(JSON.stringify(pack)) as Record<string, unknown> & ContentPack;
+  const strip = (list: { name?: string; description?: string }[]) => list.forEach((x) => (delete x.name, delete x.description));
+  for (const key of ["techs", "components", "buildings", "hulls", "startingDesigns", "species", "researchFields", "researchSchools", "planetTypes", "starTypes", "aiPersonalities"] as const) {
+    strip(copy[key] as { name?: string; description?: string }[]);
+  }
+  for (const kind of ["combat", "mining", "depot"] as const) strip([copy.outposts[kind]]);
+  copy.empires.forEach((e) => (delete (e as Partial<typeof e>).name, delete (e as Partial<typeof e>).color));
+  copy.combat.command.officerRanks.forEach((r) => delete (r as Partial<typeof r>).name);
+  delete (copy as Partial<ContentPack>).systemNames;
+  delete (copy.combat.command as Partial<typeof copy.combat.command>).officerNames;
+  delete (copy as Partial<ContentPack>).aiDesignNames;
+  delete (copy as Partial<ContentPack>).presentation;
+  delete (copy as Partial<ContentPack>).factions;
+  return copy;
+}
+
+const numbers = (text: string) => (text.match(/\d+/g) ?? []).sort().join(",");
+
+describe("themes", () => {
+  it("are Classic (the default), Star Trek and Star Wars", () => {
+    expect(themes().map((t) => t.id)).toEqual(["classic", "trek", "starwars"]);
+    expect(themedPack("classic")).toBe(classic);
+    expect(themedPack("no-such-theme")).toBe(classic);
+  });
+
+  for (const theme of others) {
+    describe(theme.name, () => {
+      const pack = themedPack(theme.id);
+
+      it("change names and looks, never rules", () => {
+        expect(rules(pack)).toEqual(rules(classic));
+        expect(pack.presentation.style).toBe(theme.id);
+      });
+
+      it("keep the numbers in every description", () => {
+        const lists = ["techs", "components", "buildings", "species", "researchSchools", "aiPersonalities"] as const;
+        for (const list of lists) {
+          for (const item of pack[list] as { id: string; description?: string }[]) {
+            const base = (classic[list] as { id: string; description?: string }[]).find((x) => x.id === item.id)!;
+            if (base.description && item.description) expect(numbers(item.description), `${list}.${item.id}`).toBe(numbers(base.description));
+          }
+        }
+      });
+
+      it("play the same game: a themed all-AI game matches Classic's turn for turn", () => {
+        const settings = { seed: `theme-${theme.id}`, galaxySize: "small", aiCount: 3, allAI: true, turnLimit: 40 } as GameSettings;
+        const a = Game.create(settings, classic);
+        const b = Game.create(settings, pack);
+        while (!a.state.outcome) a.endTurn();
+        while (!b.state.outcome) b.endTurn();
+        const shape = (g: Game) => ({
+          systems: g.state.galaxy.systems.map((x) => [x.x, x.y, x.starType]),
+          colonies: g.state.colonies.map((c) => [c.empireId, c.systemId, c.population]),
+          fleets: g.state.fleets.map((f) => [f.empireId, f.systemId, f.ships.length]),
+          techs: g.state.empires.map((e) => e.techs.length),
+          credits: g.state.empires.map((e) => e.credits),
+        });
+        expect(shape(b)).toEqual(shape(a));
+      }, 30_000);
+    });
+  }
+
+  it("refuse names for things the game doesn't have", () => {
+    const bad = { ...trekRaw, names: { techs: { warp_drive_xyz: { name: "Nope" } } } };
+    expect(() => loadSkin(classic, bad)).toThrow(/no such techs id/);
+  });
+});
+
+describe("theme words", () => {
+  it("swaps credits for the theme's currency and leaves other themes alone", async () => {
+    const { say, useThemeWords } = await import("../src/web/words");
+    useThemeWords("trek");
+    expect(say("You get 5 credits back. Credits: 3. 1 credit each.")).toBe("You get 5 latinum back. Latinum: 3. 1 latinum each.");
+    useThemeWords("starwars");
+    expect(say("5 credits")).toBe("5 credits");
+    useThemeWords("classic");
+    expect(say("Credits")).toBe("Credits");
+  });
+});
+
+describe("factions", () => {
+  it("start each empire at its faction's homeworld, with its own design and officer names", () => {
+    for (const id of ["classic", "trek", "starwars"]) {
+      const pack = themedPack(id);
+      const state = Game.create({ seed: "factions", galaxySize: "small", aiCount: 3, playerEmpire: 4 } as GameSettings, pack).state;
+      for (const empire of state.empires) {
+        const f = pack.factions[empire.species]!;
+        expect(f.homeworld, `${id} ${empire.species}`).toBeDefined();
+        expect(state.galaxy.systems[empire.homeSystemId]!.name).toBe(f.homeworld!.system);
+        expect(state.colonies.find((c) => c.empireId === empire.id && c.capital)!.name).toBe(f.homeworld!.colony);
+        if (f.startingDesigns.frigate) expect(empire.designs.find((d) => d.id === "frigate")!.name).toBe(f.startingDesigns.frigate);
+        const officer = state.fleets.find((x) => x.empireId === empire.id && x.command)?.command?.officer;
+        if (officer && f.officerNames) expect(f.officerNames).toContain(officer.name);
+      }
+      const names = state.galaxy.systems.map((s) => s.name);
+      expect(new Set(names).size).toBe(names.length);
+    }
+  });
+
+  it("every species has a faction in every theme, with valid sprites", () => {
+    for (const id of ["classic", "trek", "starwars"]) {
+      const pack = themedPack(id);
+      for (const s of pack.species) {
+        const f = pack.factions[s.id]!;
+        expect(f, `${id} ${s.id}`).toBeDefined();
+        expect(Object.keys(f.hulls).sort()).toEqual(pack.hulls.map((h) => h.id).sort());
+        expect(f.leaderTitle).toBeTruthy();
+        expect(f.greetings.start && f.greetings.victory && f.greetings.defeat).toBeTruthy();
+      }
+    }
+  });
+
+});

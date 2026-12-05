@@ -4,6 +4,7 @@ export * from "./graph";
 export * from "./galaxy";
 export * from "./commands";
 export * from "./setup";
+export * from "./factions";
 export * from "./ai";
 export * from "./game";
 export * from "./save";

@@ -96,6 +96,7 @@ export interface EmpireSummary {
   id: EmpireId;
   name: string;
   color: string;
+  species: string;
   /** The viewer has seen one of this empire's fleets or explored its home. */
   met: boolean;
 }
@@ -237,7 +238,7 @@ export function empireView(state: GameState, pack: ContentPack, viewerId: Empire
     systems,
     lanes: knownLanes(state.galaxy.lanes, charted),
     fleets,
-    empires: state.empires.map((e) => ({ id: e.id, name: e.name, color: e.color, met: met.has(e.id) })),
+    empires: state.empires.map((e) => ({ id: e.id, name: e.name, color: e.color, species: e.species, met: met.has(e.id) })),
     sensors: sources,
     supplied: [...suppliedSystems(state, pack, viewerId)].sort((a, b) => a - b),
     battles: state.lastBattles.filter((b) => b.empires.includes(viewerId)),

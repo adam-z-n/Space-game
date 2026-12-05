@@ -1,3 +1,4 @@
+import { hullName } from "../core";
 import {
   colonizeBlocker,
   colonyOnBody,
@@ -47,10 +48,10 @@ function techDepth(pack: ContentPack, id: string, memo = new Map<string, number>
 }
 
 /** Everything a tech unlocks, by name. */
-export function unlockText(pack: ContentPack, techId: string): string {
+export function unlockText(pack: ContentPack, techId: string, species?: string): string {
   const u = techUnlocks(pack, techId);
   const names = [
-    ...u.hulls.map((id) => `${pack.hulls.find((x) => x.id === id)!.name} hull`),
+    ...u.hulls.map((id) => `${species ? hullName(pack, species, id) : pack.hulls.find((x) => x.id === id)!.name} hull`),
     ...u.components.map((id) => pack.components.find((x) => x.id === id)!.name),
     ...u.buildings.map((id) => pack.buildings.find((x) => x.id === id)!.name),
   ];
@@ -72,7 +73,7 @@ export function techTreePanel(ctx: PanelContext): HTMLElement {
     const state = done.has(tech.id) ? "done" : current ? "current" : available ? "available" : "locked";
     const label = { done: "✓ Researched", current: "Researching", available: "Available", locked: closed ? "Closed" : "Locked" }[state];
     const missing = tech.requires.filter((r) => !done.has(r)).map((r) => getTech(pack, r).name);
-    const unlocks = unlockText(pack, tech.id);
+    const unlocks = unlockText(pack, tech.id, empire.species);
     const cost = techCost(pack, empire, tech);
     const turns = eco.research > 0 ? Math.ceil(cost / eco.research) : Infinity;
     const li = h(

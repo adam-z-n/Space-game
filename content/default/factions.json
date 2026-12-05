@@ -1,0 +1,1374 @@
+{
+  "terran": {
+    "homeworld": {
+      "system": "Sol",
+      "colony": "Earth"
+    },
+    "hulls": {
+      "corvette": "Escort",
+      "frigate": "Destroyer",
+      "transport": "Freighter",
+      "cruiser": "Cruiser",
+      "battleship": "Battleship",
+      "dreadnought": "Dreadnought"
+    },
+    "startingDesigns": {},
+    "aiDesignNames": {},
+    "officerNames": [
+      "Voss",
+      "Hale",
+      "Okafor",
+      "Reyes",
+      "Lindqvist",
+      "Tanaka",
+      "Moreau",
+      "Castillo",
+      "Brandt",
+      "Novak",
+      "Achebe",
+      "Sato",
+      "Kowalski",
+      "Ferreira",
+      "Haddad",
+      "Mbeki"
+    ],
+    "leaderTitle": "First Consul",
+    "greetings": {
+      "start": "From the cradle of Earth, the Federation reaches for the stars.",
+      "victory": "Humanity's banner flies over the galaxy.",
+      "defeat": "Earth has fallen silent. The Federation is no more."
+    }
+  },
+  "saurak": {
+    "homeworld": {
+      "system": "Ssarith",
+      "colony": "Ssarith Prime"
+    },
+    "hulls": {
+      "corvette": "Fang",
+      "frigate": "Talon",
+      "transport": "Brood Hauler",
+      "cruiser": "Razorback",
+      "battleship": "Leviathan",
+      "dreadnought": "Tyrant"
+    },
+    "sprites": {
+      "corvette": {
+        "rows": [
+          ".kkk.......",
+          "k@ggkkkkkk.",
+          ".kddddddw@k",
+          "k@ggkkkkkk.",
+          ".kkk......."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "w": "#8fe8ff",
+          "g": "#5fe36b"
+        }
+      },
+      "frigate": {
+        "rows": [
+          ".kkkk.........",
+          "k@@ggkkk......",
+          ".k@@@@@@kkkkk.",
+          "..kddddddddw@k",
+          ".k@@@@@@kkkkk.",
+          "k@@ggkkk......",
+          ".kkkk........."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "w": "#8fe8ff",
+          "g": "#5fe36b"
+        }
+      },
+      "transport": {
+        "rows": [
+          ".kkkkkk......",
+          "k@@ggggkkkkk.",
+          ".kkdddddddw@k",
+          "k@@ggggkkkkk.",
+          ".kkkkkk......"
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "w": "#8fe8ff",
+          "g": "#5fe36b"
+        }
+      },
+      "cruiser": {
+        "rows": [
+          ".k...k...k........",
+          "k@kkkgk.kgk.......",
+          ".k@@gg@kggkk......",
+          "..k@@@@@@@@@kkkkk.",
+          "...kdddddddddddw@k",
+          "..k@@@@@@@@@kkkkk.",
+          ".k@@gg@kggkk......",
+          "k@kkkgk.kgk.......",
+          ".k...k...k........"
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "w": "#8fe8ff",
+          "g": "#5fe36b"
+        }
+      },
+      "battleship": {
+        "rows": [
+          ".....kk....k....k.....",
+          ".kkkkggk..kgk..kgk....",
+          "k@@@gggkkkggk.kgggk...",
+          ".k@@@@@@@@kkkkkkkk....",
+          "..k@@@@@@@@@@@@kkkkkk.",
+          "...kdddddddddddddd@w@k",
+          "..k@@@@@@@@@@@@kkkkkk.",
+          ".k@@@@@@@@kkkkkkkk....",
+          "k@@@gggkkkggk.kgggk...",
+          ".kkkkggk..kgk..kgk....",
+          ".....kk....k....k....."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "w": "#8fe8ff",
+          "g": "#5fe36b"
+        }
+      },
+      "dreadnought": {
+        "rows": [
+          "........k......k......k......",
+          ".kkkk..kgk....kgk....kgk.....",
+          "k@@@@kkgggk..kgggk.kkggk.....",
+          ".kk@@@gggg@kkggggkkgggggk....",
+          "...k@@@@@@@@@@@@kkkkkkkk.....",
+          "....k@@dddddddddddddddddkkkk.",
+          ".....k@ddddddddddddddddd@w@@k",
+          "....k@@dddddddddddddddddkkkk.",
+          "...k@@@@@@@@@@@@kkkkkkkk.....",
+          ".kk@@@gggg@kkggggkkgggggk....",
+          "k@@@@kkgggk..kgggk.kkggk.....",
+          ".kkkk..kgk....kgk....kgk.....",
+          "........k......k......k......"
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "w": "#8fe8ff",
+          "g": "#5fe36b"
+        }
+      }
+    },
+    "startingDesigns": {
+      "scout": "Fang Scout",
+      "frigate": "Talon"
+    },
+    "aiDesignNames": {
+      "line": "Razorback Mk #",
+      "raider": "Fang Mk #",
+      "fortress": "Leviathan Mk #"
+    },
+    "officerNames": [
+      "Ssarek",
+      "Kthiss",
+      "Vhassa",
+      "Zharr",
+      "Issik",
+      "Thessra",
+      "Kraxis",
+      "Sslith",
+      "Vorrhass",
+      "Zessk",
+      "Hissa",
+      "Tharsk"
+    ],
+    "officerRanks": [
+      "Hatchling",
+      "Clawleader",
+      "Broodmaster",
+      "Elder"
+    ],
+    "leaderTitle": "Brood Mother",
+    "greetings": {
+      "start": "The brood multiplies. The stars will be ours by sheer numbers.",
+      "victory": "Every world now hatches Saurak young.",
+      "defeat": "The broods are broken. Ssarith's nests lie cold."
+    }
+  },
+  "felari": {
+    "homeworld": {
+      "system": "Felis Major",
+      "colony": "Prrath"
+    },
+    "hulls": {
+      "corvette": "Whisker",
+      "frigate": "Prowler",
+      "transport": "Den Hauler",
+      "cruiser": "Clawship",
+      "battleship": "Huntmaster",
+      "dreadnought": "Pride Lord"
+    },
+    "sprites": {
+      "corvette": {
+        "rows": [
+          ".....kkk..",
+          ".kkkk@@@k.",
+          "keelllllwk",
+          ".kkkk@@@k.",
+          ".....kkk.."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff",
+          "e": "#ff9a3c"
+        }
+      },
+      "frigate": {
+        "rows": [
+          ".....kkkk...",
+          "....k@@@@k..",
+          ".kkkkkk@@@k.",
+          "kellllllllwk",
+          ".kkkkkk@@@k.",
+          "....k@@@@k..",
+          ".....kkkk..."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff",
+          "e": "#ff9a3c"
+        }
+      },
+      "transport": {
+        "rows": [
+          "......kkk..",
+          ".kkkkk@@@k.",
+          "kelllllllwk",
+          ".kkkkk@@@k.",
+          "......kkk.."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff",
+          "e": "#ff9a3c"
+        }
+      },
+      "cruiser": {
+        "rows": [
+          ".....kkkkkk....",
+          "....k@@@@@@kk..",
+          ".k...kkk@@@@@k.",
+          "kekkkkkkk@@@@k.",
+          "kelllllllllllwk",
+          "kekkkkkkk@@@@k.",
+          ".k...kkk@@@@@k.",
+          "....k@@@@@@kk..",
+          ".....kkkkkk...."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff",
+          "e": "#ff9a3c"
+        }
+      },
+      "battleship": {
+        "rows": [
+          "..kkkkkkkkkkkk.....",
+          ".k@@@@@@@@@@@@kk...",
+          "..kkkkkkk@@@@@@@k..",
+          ".kkkkkkkkkk@@@@@@k.",
+          "keellllllllllllllk.",
+          "keelllllllllllllw@k",
+          "keellllllllllllllk.",
+          ".kkkkkkkkkk@@@@@@k.",
+          "..kkkkkkk@@@@@@@k..",
+          ".k@@@@@@@@@@@@kk...",
+          "..kkkkkkkkkkkk....."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff",
+          "e": "#ff9a3c"
+        }
+      },
+      "dreadnought": {
+        "rows": [
+          "...kkkkkkkkkkkkk.......",
+          "..k@@@@@@@@@@@@@kk.....",
+          "...kkkkkk@@@@@@@@@kk...",
+          ".........kkk@@@@@@@@k..",
+          ".kkkkkkkkkkkkk@@@@@@@k.",
+          "keellllllllllllllllllk.",
+          "keelllllllllllllllllw@k",
+          "keellllllllllllllllllk.",
+          ".kkkkkkkkkkkkk@@@@@@@k.",
+          ".........kkk@@@@@@@@k..",
+          "...kkkkkk@@@@@@@@@kk...",
+          "..k@@@@@@@@@@@@@kk.....",
+          "...kkkkkkkkkkkkk......."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff",
+          "e": "#ff9a3c"
+        }
+      }
+    },
+    "startingDesigns": {
+      "scout": "Whisker Scout",
+      "frigate": "Prowler"
+    },
+    "aiDesignNames": {
+      "line": "Clawship Mk #",
+      "raider": "Prowler Mk #",
+      "fortress": "Huntmaster Mk #"
+    },
+    "officerNames": [
+      "Rrisha",
+      "Mrrow",
+      "Tavarr",
+      "Shirra",
+      "Kaasha",
+      "Purrin",
+      "Ferro",
+      "Lyrra",
+      "Tharra",
+      "Miskra",
+      "Rrawn",
+      "Sefa"
+    ],
+    "officerRanks": [
+      "Cub",
+      "Hunter",
+      "Pridestalker",
+      "Pride Lord"
+    ],
+    "leaderTitle": "Pride Lord",
+    "greetings": {
+      "start": "The hunt begins. Our claws are sharp and our pilots sharper.",
+      "victory": "The Pride rules every hunting ground in the galaxy.",
+      "defeat": "The Pride is scattered. Prrath falls quiet."
+    }
+  },
+  "kraal": {
+    "homeworld": {
+      "system": "Kraa'gh",
+      "colony": "The Great Hive"
+    },
+    "hulls": {
+      "corvette": "Drone",
+      "frigate": "Worker Pod",
+      "transport": "Larva Barge",
+      "cruiser": "Hive Cruiser",
+      "battleship": "Hive Mother",
+      "dreadnought": "Queen's Ark"
+    },
+    "sprites": {
+      "corvette": {
+        "rows": [
+          ".kkkk..kkkk.",
+          "k@@@@kk@@@@k",
+          "@@dddddddy@@",
+          "k@@@@kk@@@@k",
+          ".kkkk..kkkk."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "y": "#ffc94a"
+        }
+      },
+      "frigate": {
+        "rows": [
+          "..kkk..........",
+          "kk@@@kk..kkkkkk",
+          "@@@@@@@kk@@@@@@",
+          "@@ddddddddddy@@",
+          "@@@@@@@kk@@@@@@",
+          "kk@@@kk..kkkkkk",
+          "..kkk.........."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "y": "#ffc94a"
+        }
+      },
+      "transport": {
+        "rows": [
+          "..kkk.kk.kkk..",
+          ".k@@@k@@k@@@k.",
+          "k@dddddddddy@k",
+          ".k@@@k@@k@@@k.",
+          "..kkk.kk.kkk.."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "y": "#ffc94a"
+        }
+      },
+      "cruiser": {
+        "rows": [
+          "..kkkk.kkkkk.kkkk..",
+          ".k@@@@k@@@@@k@@@@k.",
+          "k@@@@@@@@@@@@@@y@@k",
+          "k@@ddddddddddddyy@k",
+          "k@@@@@@@@@@@@@@y@@k",
+          ".k@@@@k@@@@@k@@@@k.",
+          "..kkkk.kkkkk.kkkk.."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "y": "#ffc94a"
+        }
+      },
+      "battleship": {
+        "rows": [
+          "..kkkk.kkk..kkk..kkk..",
+          ".k@@@@k@@@kk@@@kk@@@k.",
+          "k@@@@@@@@@@@@@@@@@@@@k",
+          "k@@@@@@@@@@@@@@@@yyyyk",
+          "k@ddddddddddddddddyyyk",
+          "k@@@@@@@@@@@@@@@@yyyyk",
+          "k@@@@@@@@@@@@@@@@@@@@k",
+          ".k@@@@k@@@kk@@@kk@@@k.",
+          "..kkkk.kkk..kkk..kkk.."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "y": "#ffc94a"
+        }
+      },
+      "dreadnought": {
+        "rows": [
+          "....kkk.........kkkk.........",
+          "...k@@@kkkkkkk.k@@@@k.kkkkk..",
+          "..k@@@@@@@@@@@k@@@@@@k@@@@@k.",
+          ".k@@@@@@@@@@@@@@@@@@@@@@@@@@k",
+          ".k@@ddddddddddddddddddddyyyyk",
+          "k@@@ddddddddddddddddddddyyyyk",
+          ".k@@ddddddddddddddddddddyyyyk",
+          ".k@@@@@@@@@@@@@@@@@@@@@@@@@@k",
+          "..k@@@@@@@@@@@k@@@@@@k@@@@@k.",
+          "...k@@@kkkkkkk.k@@@@k.kkkkk..",
+          "....kkk.........kkkk........."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "y": "#ffc94a"
+        }
+      }
+    },
+    "startingDesigns": {
+      "scout": "Drone Scout",
+      "frigate": "Worker Pod"
+    },
+    "aiDesignNames": {
+      "line": "Hive Cruiser Mk #",
+      "raider": "Drone Mk #",
+      "fortress": "Hive Mother Mk #"
+    },
+    "officerNames": [
+      "K'tak",
+      "Zzurr",
+      "Tchk",
+      "Krrik",
+      "Vrrz",
+      "Kaz'k",
+      "Tzik",
+      "Mrrk",
+      "Chk'zz",
+      "Xakk",
+      "Zrrt",
+      "Klikk"
+    ],
+    "officerRanks": [
+      "Drone",
+      "Warrior",
+      "Brood Lord",
+      "Hive Lord"
+    ],
+    "leaderTitle": "Hive Queen",
+    "greetings": {
+      "start": "The Hive works without rest. Every world is a new chamber.",
+      "victory": "The galaxy is one Hive now.",
+      "defeat": "The Great Hive is broken; the Queen is gone."
+    }
+  },
+  "ursoni": {
+    "homeworld": {
+      "system": "Grumhal",
+      "colony": "Den of Ursa"
+    },
+    "hulls": {
+      "corvette": "Cub",
+      "frigate": "Mauler",
+      "transport": "Clan Hauler",
+      "cruiser": "Ironhide",
+      "battleship": "Warbear",
+      "dreadnought": "Great Bear"
+    },
+    "sprites": {
+      "corvette": {
+        "rows": [
+          "...kk......",
+          ".kkllkkkk..",
+          "k@dllddd@k.",
+          "k@dddddd@wk",
+          "k@dllddd@k.",
+          ".kkllkkkk..",
+          "...kk......"
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff"
+        }
+      },
+      "frigate": {
+        "rows": [
+          "...kkk........",
+          ".kklllkkkkk...",
+          "k@@lll@@@@@kk.",
+          "k@dddddddd@@@k",
+          "k@dddddddd@@wk",
+          "k@dddddddd@@@k",
+          "k@@lll@@@@@kk.",
+          ".kklllkkkkk...",
+          "...kkk........"
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff"
+        }
+      },
+      "transport": {
+        "rows": [
+          "...kkk.......",
+          ".kklllkkkkk..",
+          "k@dllldddd@k.",
+          "k@dddddddd@wk",
+          "k@dllldddd@k.",
+          ".kklllkkkkk..",
+          "...kkk......."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff"
+        }
+      },
+      "cruiser": {
+        "rows": [
+          "....kkk.kkk.......",
+          ".kkklllklllkkk....",
+          "k@@@lll@lll@@@kk..",
+          "k@@@@@@@@@@@@@@@k.",
+          "k@@dddddddddd@@@@k",
+          "k@@dddddddddd@@@wk",
+          "k@@dddddddddd@@@@k",
+          "k@@@@@@@@@@@@@@@k.",
+          "k@@@lll@lll@@@kk..",
+          ".kkklllklllkkk....",
+          "....kkk.kkk......."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff"
+        }
+      },
+      "battleship": {
+        "rows": [
+          ".....kkkk.kkkk.........",
+          ".kkkkllllkllllkkkk.....",
+          "k@@@@llll@llll@@@@k....",
+          "k@@@@@@@@@@@@@@@@@@kk..",
+          "k@@dddddddddddddd@@@@k.",
+          "k@@dddddddddddddd@@@@@k",
+          "k@@dddddddddddddd@@@w@k",
+          "k@@dddddddddddddd@@@@@k",
+          "k@@dddddddddddddd@@@@k.",
+          "k@@@@@@@@@@@@@@@@@@kk..",
+          "k@@@@llll@llll@@@@k....",
+          ".kkkkllllkllllkkkk.....",
+          ".....kkkk.kkkk........."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff"
+        }
+      },
+      "dreadnought": {
+        "rows": [
+          "......kkkkk..kkkk............",
+          ".....klllllkkllllk...........",
+          ".kkkkklllllkkllllkkkkk.......",
+          "k@@@@@lllll@@llll@@@@@kkk....",
+          "k@@@@@@@@@@@@@@@@@@@@@@@@kkk.",
+          "k@@@ddddddddddddddddd@@@@@@@k",
+          "k@@@ddddddddddddddddd@@@@@@@k",
+          "k@@@ddddddddddddddddd@@@@@w@k",
+          "k@@@ddddddddddddddddd@@@@@@@k",
+          "k@@@ddddddddddddddddd@@@@@@@k",
+          "k@@@@@@@@@@@@@@@@@@@@@@@@kkk.",
+          "k@@@@@lllll@@llll@@@@@kkk....",
+          ".kkkkklllllkkllllkkkkk.......",
+          ".....klllllkkllllk...........",
+          "......kkkkk..kkkk............"
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff"
+        }
+      }
+    },
+    "startingDesigns": {
+      "scout": "Cub Scout",
+      "frigate": "Mauler"
+    },
+    "aiDesignNames": {
+      "line": "Ironhide Mk #",
+      "raider": "Mauler Mk #",
+      "fortress": "Warbear Mk #"
+    },
+    "officerNames": [
+      "Brakka",
+      "Ulgar",
+      "Thorna",
+      "Grummet",
+      "Bjarn",
+      "Orsa",
+      "Hrolf",
+      "Kodda",
+      "Brunna",
+      "Gorm",
+      "Ursk",
+      "Halvard"
+    ],
+    "officerRanks": [
+      "Warrior",
+      "Shieldbearer",
+      "Clan Champion",
+      "War Chief"
+    ],
+    "leaderTitle": "High Chieftain",
+    "greetings": {
+      "start": "The clans march to war! Let our foes feel the weight of the Ursoni.",
+      "victory": "The clans feast; every world bends the knee.",
+      "defeat": "The clans are broken. Grumhal mourns."
+    }
+  },
+  "aviari": {
+    "homeworld": {
+      "system": "Aerie",
+      "colony": "Skyspire"
+    },
+    "hulls": {
+      "corvette": "Swift",
+      "frigate": "Kestrel",
+      "transport": "Sky Barge",
+      "cruiser": "Falcon",
+      "battleship": "Stormwing",
+      "dreadnought": "Roc"
+    },
+    "sprites": {
+      "corvette": {
+        "rows": [
+          ".kk.......",
+          "k@@kkkkkk.",
+          ".kkllllwlk",
+          "k@@kkkkkk.",
+          ".kk......."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff"
+        }
+      },
+      "frigate": {
+        "rows": [
+          ".kk..........",
+          "k@@kkk.......",
+          ".k@@@@kkkkkk.",
+          "..kkllllllwlk",
+          ".k@@@@kkkkkk.",
+          "k@@kkk.......",
+          ".kk.........."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff"
+        }
+      },
+      "transport": {
+        "rows": [
+          ".kkk........",
+          "k@@@kkkkkkk.",
+          ".kk@lllllwlk",
+          "k@@@kkkkkkk.",
+          ".kkk........"
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff"
+        }
+      },
+      "cruiser": {
+        "rows": [
+          ".kk..............",
+          "k@@kkk...........",
+          ".k@y@@kkk........",
+          "..kk@@@@@kkkkkkk.",
+          "....k@lllllllwllk",
+          "..kk@@@@@kkkkkkk.",
+          ".k@y@@kkk........",
+          "k@@kkk...........",
+          ".kk.............."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff",
+          "y": "#ffd23f"
+        }
+      },
+      "battleship": {
+        "rows": [
+          ".kk...................",
+          "k@@kkk................",
+          ".k@@y@kkkk............",
+          "..kk@yy@@@kkk.........",
+          "....k@@@@@@@@kkkkkkkk.",
+          ".....kk@llllllllllwllk",
+          "....k@@@@@@@@kkkkkkkk.",
+          "..kk@yy@@@kkk.........",
+          ".k@@y@kkkk............",
+          "k@@kkk................",
+          ".kk..................."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff",
+          "y": "#ffd23f"
+        }
+      },
+      "dreadnought": {
+        "rows": [
+          ".kk.........................",
+          "k@@kkkk.....................",
+          ".kk@y@@kkkk.................",
+          "...k@@yy@@@kkk..............",
+          "....kk@yy@@@@@kkkk..........",
+          "......k@@@lll@@@@@kkkkkkkkk.",
+          ".......kk@lllllllllllllwlllk",
+          "......k@@@lll@@@@@kkkkkkkkk.",
+          "....kk@yy@@@@@kkkk..........",
+          "...k@@yy@@@kkk..............",
+          ".kk@y@@kkkk.................",
+          "k@@kkkk.....................",
+          ".kk........................."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff",
+          "y": "#ffd23f"
+        }
+      }
+    },
+    "startingDesigns": {
+      "scout": "Swift Scout",
+      "frigate": "Kestrel"
+    },
+    "aiDesignNames": {
+      "line": "Falcon Mk #",
+      "raider": "Swift Mk #",
+      "fortress": "Stormwing Mk #"
+    },
+    "officerNames": [
+      "Kree",
+      "Aralyn",
+      "Skarra",
+      "Tiriel",
+      "Wynn",
+      "Ceela",
+      "Rhee",
+      "Talon",
+      "Vireo",
+      "Sorra",
+      "Kestra",
+      "Aeris"
+    ],
+    "officerRanks": [
+      "Fledgling",
+      "Wingleader",
+      "Skymaster",
+      "Sky Lord"
+    ],
+    "leaderTitle": "Sky Lord",
+    "greetings": {
+      "start": "The winds of trade carry us to every star.",
+      "victory": "Every sky in the galaxy belongs to the Aviari.",
+      "defeat": "The Skylords are grounded. Skyspire has fallen."
+    }
+  },
+  "mekkan": {
+    "homeworld": {
+      "system": "Mekhanis",
+      "colony": "Core Prime"
+    },
+    "hulls": {
+      "corvette": "Unit",
+      "frigate": "Construct",
+      "transport": "Cargo Frame",
+      "cruiser": "Engine of War",
+      "battleship": "Siegeframe",
+      "dreadnought": "Colossus"
+    },
+    "sprites": {
+      "corvette": {
+        "rows": [
+          "...k........",
+          ".kklkkkkkkk.",
+          "kd@l@@@@@@dk",
+          "kd@@@@@@@@wk",
+          "kd@l@@@@@@dk",
+          ".kklkkkkkkk.",
+          "...k........"
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff"
+        }
+      },
+      "frigate": {
+        "rows": [
+          ".kkkkkkkkkkkkk.",
+          "kddlldddddddddk",
+          "kd@@@@@@@@@@@dk",
+          "kd@@@@@@@@@@wwk",
+          "kd@@@@@@@@@@@dk",
+          "kddlldddddddddk",
+          ".kkkkkkkkkkkkk."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff"
+        }
+      },
+      "transport": {
+        "rows": [
+          "...k..........",
+          ".kklkkkkkkkkk.",
+          "kd@l@@@@@@@@dk",
+          "kd@@@@@@@@@wwk",
+          "kd@l@@@@@@@@dk",
+          ".kklkkkkkkkkk.",
+          "...k.........."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff"
+        }
+      },
+      "cruiser": {
+        "rows": [
+          "...kkk..kkk........",
+          ".kklllkklllkkkkkkk.",
+          "kdddddddddddddddddk",
+          "kdd@@@@@@@@@@@@@wwk",
+          "kdd@@@@@@@@@@@@@wwk",
+          "kdd@@@@@@@@@@@@@wwk",
+          "kdddddddddddddddddk",
+          ".kklllkklllkkkkkkk.",
+          "...kkk..kkk........"
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff"
+        }
+      },
+      "battleship": {
+        "rows": [
+          "....kkk...kkkk...kkk....",
+          ".kkklllkkkllllkkklllkkk.",
+          "kddddllddddllddddllddddk",
+          "kdd@@@@@@@@@@@@@@@@@@ddk",
+          "kdd@@@@@@@@@@@@@@@@@@wwk",
+          "kdd@@@@@@@@@@@@@@@@@@wwk",
+          "kdd@@@@@@@@@@@@@@@@@@wwk",
+          "kdd@@@@@@@@@@@@@@@@@@ddk",
+          "kddddllddddllddddllddddk",
+          ".kkklllkkkllllkkklllkkk.",
+          "....kkk...kkkk...kkk...."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff"
+        }
+      },
+      "dreadnought": {
+        "rows": [
+          ".....kkkk....kkkk....kkkk.....",
+          ".kkkkllllkkkkllllkkkkllllkkkk.",
+          "kddddllllddddllllddddllllddddk",
+          "kddddddddddddddddddddddddddddk",
+          "kddd@@@@@@@@@@@@@@@@@@@@@@dddk",
+          "kddd@@@@@@@@@@@@@@@@@@@@@@dwwk",
+          "kddd@@@@@@@@@@@@@@@@@@@@@@dwwk",
+          "kddd@@@@@@@@@@@@@@@@@@@@@@dwwk",
+          "kddd@@@@@@@@@@@@@@@@@@@@@@dddk",
+          "kddddddddddddddddddddddddddddk",
+          "kddddllllddddllllddddllllddddk",
+          ".kkkkllllkkkkllllkkkkllllkkkk.",
+          ".....kkkk....kkkk....kkkk....."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff"
+        }
+      }
+    },
+    "startingDesigns": {
+      "scout": "Probe Unit",
+      "frigate": "Construct"
+    },
+    "aiDesignNames": {
+      "line": "Engine Mk #",
+      "raider": "Unit Mk #",
+      "fortress": "Colossus Mk #"
+    },
+    "officerNames": [
+      "Unit 7",
+      "Unit 12",
+      "Axiom",
+      "Vector",
+      "Cog-3",
+      "Servo",
+      "Index",
+      "Kernel",
+      "Unit 41",
+      "Cipher",
+      "Lattice",
+      "Unit 99"
+    ],
+    "officerRanks": [
+      "Subroutine",
+      "Process",
+      "Overseer",
+      "Prime Directive"
+    ],
+    "leaderTitle": "Prime Core",
+    "greetings": {
+      "start": "Directive received: expand, build, endure.",
+      "victory": "Optimization complete. The galaxy runs on Mekkan code.",
+      "defeat": "System failure. The Collective shuts down."
+    }
+  },
+  "psyrrh": {
+    "homeworld": {
+      "system": "Psyrrhos",
+      "colony": "The Conclave"
+    },
+    "hulls": {
+      "corvette": "Thought",
+      "frigate": "Insight",
+      "transport": "Vessel of Lore",
+      "cruiser": "Paradigm",
+      "battleship": "Epiphany",
+      "dreadnought": "Transcendence"
+    },
+    "sprites": {
+      "corvette": {
+        "rows": [
+          ".....kkkk..",
+          ".kkkk@@@@k.",
+          "kddddwwww@k",
+          ".kkkk@@@@k.",
+          ".....kkkk.."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "w": "#8fe8ff"
+        }
+      },
+      "frigate": {
+        "rows": [
+          ".......kkk....",
+          ".....kk@@@kk..",
+          ".kkkk@@@@@@@k.",
+          "kddddd@wwww@@k",
+          ".kkkk@@@@@@@k.",
+          ".....kk@@@kk..",
+          ".......kkk...."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "w": "#8fe8ff"
+        }
+      },
+      "transport": {
+        "rows": [
+          ".....kkkkkk..",
+          ".kkkk@@@@@@k.",
+          "kdddd@wwww@@k",
+          ".kkkk@@@@@@k.",
+          ".....kkkkkk.."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "w": "#8fe8ff"
+        }
+      },
+      "cruiser": {
+        "rows": [
+          ".....kk........kk..",
+          "...kkllkkkkkkkkllkk",
+          "..kllkk@@@@@@@@kkkl",
+          ".klkkk@@@@www@@@k.k",
+          "kdddddd@wwwwww@@@k.",
+          ".klkkk@@@@www@@@k.k",
+          "..kllkk@@@@@@@@kkkl",
+          "...kkllkkkkkkkkllkk",
+          ".....kk........kk.."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff"
+        }
+      },
+      "battleship": {
+        "rows": [
+          ".......kkk........kkkk..",
+          "....kkklllkkkkkkkkllllkk",
+          "...klllkkk@@@@@@@@kkkkll",
+          "..kllkkk@@@@@@@@@@@@k.kk",
+          ".kllkkk@@@@wwwwww@@@@k..",
+          "kddddddd@@wwwwwwww@@@k..",
+          ".kllkkk@@@@wwwwww@@@@k..",
+          "..kllkkk@@@@@@@@@@@@k.kk",
+          "...klllkkk@@@@@@@@kkkkll",
+          "....kkklllkkkkkkkkllllkk",
+          ".......kkk........kkkk.."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff"
+        }
+      },
+      "dreadnought": {
+        "rows": [
+          ".........kkkkkk.....kkkkkkk...",
+          "......kkkllllllkkkkklllllllkkk",
+          "....kklllkkkkkk@@@@@@kkkkkllll",
+          "..kklllkkkk@@@@@@@@@@@@@kkkkkl",
+          ".klllkk.k@@@@@@@@@@@@@@@@@k..k",
+          ".kllkkkkk@@@@@wwwwwwww@@@@@k..",
+          "kddddddddd@@@wwwwwwwwww@@@@k..",
+          ".kllkkkkk@@@@@wwwwwwww@@@@@k..",
+          ".klllkk.k@@@@@@@@@@@@@@@@@k..k",
+          "..kklllkkkk@@@@@@@@@@@@@kkkkkl",
+          "....kklllkkkkkk@@@@@@kkkkkllll",
+          "......kkkllllllkkkkklllllllkkk",
+          ".........kkkkkk.....kkkkkkk..."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "l": "#d3d9e4",
+          "w": "#8fe8ff"
+        }
+      }
+    },
+    "startingDesigns": {
+      "scout": "Thought Scout",
+      "frigate": "Insight"
+    },
+    "aiDesignNames": {
+      "line": "Paradigm Mk #",
+      "raider": "Insight Mk #",
+      "fortress": "Epiphany Mk #"
+    },
+    "officerNames": [
+      "Ilyth",
+      "Sorenne",
+      "Vaelis",
+      "Thyra",
+      "Oriel",
+      "Quessa",
+      "Myrrin",
+      "Lucan",
+      "Ysolde",
+      "Eshar",
+      "Caelith",
+      "Naveen"
+    ],
+    "officerRanks": [
+      "Acolyte",
+      "Adept",
+      "Sage",
+      "Archon"
+    ],
+    "leaderTitle": "First Mind of the Conclave",
+    "greetings": {
+      "start": "Knowledge is the only true weapon. Let us learn.",
+      "victory": "The galaxy has been understood, and therefore ruled.",
+      "defeat": "The Conclave's light fades."
+    }
+  },
+  "lithari": {
+    "homeworld": {
+      "system": "Lith",
+      "colony": "Stoneheart"
+    },
+    "hulls": {
+      "corvette": "Shard",
+      "frigate": "Flint",
+      "transport": "Rock Barge",
+      "cruiser": "Monolith",
+      "battleship": "Mountain",
+      "dreadnought": "World Breaker"
+    },
+    "sprites": {
+      "corvette": {
+        "rows": [
+          ".kkkkkkkk.",
+          "kddddddddk",
+          "kdd@@@@dwk",
+          "kddddddddk",
+          ".kkkkkkkk."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "w": "#8fe8ff"
+        }
+      },
+      "frigate": {
+        "rows": [
+          ".kkkkkkkkkk..",
+          "kddddddddddk.",
+          "kddd@dddddddk",
+          ".kdd@@@@@ddwk",
+          "kddd@dddddddk",
+          "kddddddddddk.",
+          ".kkkkkkkkkk.."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "w": "#8fe8ff"
+        }
+      },
+      "transport": {
+        "rows": [
+          ".kkkkkkkkk..",
+          "kdddddydddk.",
+          ".kdd@@@@ddwk",
+          "kdddddydddk.",
+          ".kkkkkkkkk.."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "w": "#8fe8ff",
+          "y": "#ffb347"
+        }
+      },
+      "cruiser": {
+        "rows": [
+          "..kkkkkkkkkkkk...",
+          ".kddddddddddddk..",
+          "kddddddddydddddk.",
+          "kdddd@@@ddddddddk",
+          ".kddd@@@@@@@dddwk",
+          "kdddd@@@ddddddddk",
+          "kddddddddydddddk.",
+          ".kddddddddddddk..",
+          "..kkkkkkkkkkkk..."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "w": "#8fe8ff",
+          "y": "#ffb347"
+        }
+      },
+      "battleship": {
+        "rows": [
+          "....kkkkkkkk....kkk.....",
+          ".kkkddddddddkkkkdddk....",
+          "kddddddddddddyddddddk...",
+          ".kdddddddddddddddddddkk.",
+          "..kddddd@@@@dddddddddddk",
+          "...kdddd@@@@@@@@ddddwdk.",
+          "..kddddd@@@@dddddddddddk",
+          ".kdddddddddddddddddddkk.",
+          "kddddddddddddyddddddk...",
+          ".kkkddddddddkkkkdddk....",
+          "....kkkkkkkk....kkk....."
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "w": "#8fe8ff",
+          "y": "#ffb347"
+        }
+      },
+      "dreadnought": {
+        "rows": [
+          "....kkkkkkkkk........k......",
+          "..kkdddddddddkkkkkkkkdkk....",
+          ".kddddddddddddddddddddddk...",
+          "kddddddddddddddydddddddddk..",
+          ".kddddddd@ddddddddddddddddk.",
+          ".kddddddd@@@@@@ddddddddddddk",
+          "..kdddddd@@@@@@@@@@ddddddwdk",
+          ".kddddddd@@@@@@ddddddddddddk",
+          ".kddddddd@ddddddddddddddddk.",
+          "kddddddddddddddydddddddddk..",
+          ".kddddddddddddddddddddddk...",
+          "..kkdddddddddkkkkkkkkdkk....",
+          "....kkkkkkkkk........k......"
+        ],
+        "palette": {
+          "@": "empire",
+          "k": "#06080f",
+          "d": "#4a5263",
+          "w": "#8fe8ff",
+          "y": "#ffb347"
+        }
+      }
+    },
+    "startingDesigns": {
+      "scout": "Shard Scout",
+      "frigate": "Flint"
+    },
+    "aiDesignNames": {
+      "line": "Monolith Mk #",
+      "raider": "Shard Mk #",
+      "fortress": "Mountain Mk #"
+    },
+    "officerNames": [
+      "Grav",
+      "Basalt",
+      "Obsid",
+      "Quarr",
+      "Shale",
+      "Granitt",
+      "Feld",
+      "Cragg",
+      "Lode",
+      "Ore",
+      "Tuff",
+      "Mica"
+    ],
+    "officerRanks": [
+      "Pebble",
+      "Stone",
+      "Boulder",
+      "Mountain"
+    ],
+    "leaderTitle": "Eldest Stone",
+    "greetings": {
+      "start": "Patient as stone, we settle where no one else can.",
+      "victory": "The Assembly's stones stand on every world.",
+      "defeat": "The Assembly crumbles to dust."
+    }
+  }
+}

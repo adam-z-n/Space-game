@@ -1,5 +1,6 @@
 import type { ContentPack, DesignData, ShipRole, WeaponSpecial } from "../content/schema";
 import { empireEffects, hasFlag, type Totals } from "./economy";
+import { startingDesignName } from "./factions";
 import type { Body, Empire, Fleet, FleetOrders, GameState, Ship, ShipDesign } from "./state";
 
 /**
@@ -362,8 +363,8 @@ export function newFleet(state: GameState, pack: ContentPack, empire: Empire, de
   return fleet;
 }
 
-export function startingDesigns(pack: ContentPack): ShipDesign[] {
-  return pack.startingDesigns.map((d) => ({ ...d, components: [...d.components], obsolete: false }));
+export function startingDesigns(pack: ContentPack, species?: string): ShipDesign[] {
+  return pack.startingDesigns.map((d) => ({ ...d, name: species ? startingDesignName(pack, species, d.id) : d.name, components: [...d.components], obsolete: false }));
 }
 
 /** A fleet made only of cloaked ships: hard to see, slips past blockades. */

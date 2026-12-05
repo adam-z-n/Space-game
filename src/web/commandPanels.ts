@@ -1,3 +1,4 @@
+import { officerRankNames } from "../core";
 /** Screens for naval commands, fleets and outpost marks (docs/FLEET_COMMAND.md). */
 import {
   commandAt,
@@ -38,8 +39,14 @@ export interface CommandContext {
 }
 
 /** "Veteran Voss" (the lowest rank shows as "Officer"). */
-export function officerTitle(pack: ContentPack, officer: { name: string; xp: number }): string {
-  return `${officerRank(pack, officer.xp).name} ${officer.name}`;
+export function officerTitle(pack: ContentPack, officer: { name: string; xp: number }, species?: string): string {
+  const ranks = pack.combat.command.officerRanks;
+  let index = 0;
+  ranks.forEach((r, i) => {
+    if (officer.xp >= r.xp) index = i;
+  });
+  const name = species ? officerRankNames(pack, species)[index]! : officerRank(pack, officer.xp).name;
+  return `${name} ${officer.name}`;
 }
 
 /** Points and officers in use for a command, and when the next officer arrives. */
@@ -70,7 +77,7 @@ export function fleetCommandSection(ctx: CommandContext, fleetId: FleetId): HTML
     const command = findCommand(empire, fleet.command.commandId);
     const flagship = fleet.ships.find((s) => s.id === fleet.command!.flagshipId);
     const lead = leadership(pack, fleet);
-    lines.push(h("div", { className: "small", textContent: `Fleet · ${officerTitle(pack, fleet.command.officer)} · ${command?.name ?? "command lost"}` }));
+    lines.push(h("div", { className: "small", textContent: `Fleet · ${officerTitle(pack, fleet.command.officer, empire.species)} · ${command?.name ?? "command lost"}` }));
     lines.push(
       h("div", {
         className: "muted small",

@@ -1,4 +1,5 @@
 import { attentionItems, fleetHasWarships, fleetShipStats, fleetTroops, type Game } from "../core";
+import { say } from "./words";
 import { button, h } from "./dom";
 
 /**
@@ -257,7 +258,7 @@ export function coachCard(coach: Coach, game: Game, openTopic: (id: string) => v
   return h(
     "div",
     { className: "sheet coach" },
-    h("div", { className: "coach-text", textContent: tip.text }),
+    h("div", { className: "coach-text", textContent: say(tip.text) }),
     h(
       "div",
       { className: "row" },
@@ -287,7 +288,7 @@ export function helpPanel(open: string | null, onTopic: (id: string | null) => v
     row.onclick = () => onTopic(open === topic.id ? null : topic.id);
     list.append(row);
     if (open === topic.id) {
-      list.append(h("li", { className: "column-item help-body" }, ...topic.paragraphs.map((p) => h("p", { textContent: p }))));
+      list.append(h("li", { className: "column-item help-body" }, ...topic.paragraphs.map((p) => h("p", { textContent: say(p) }))));
     }
   }
   return h("div", { className: "sheet panel tall" }, h("h2", {}, "How to play", button("✕", close, { ariaLabel: "Close" })), list);

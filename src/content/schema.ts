@@ -7,7 +7,7 @@ import { z } from "zod";
 
 const id = z.string().regex(/^[a-z][a-zA-Z0-9_-]*$/, "ids are lowercase-first identifiers");
 const weight = z.number().int().nonnegative();
-const color = z.string().regex(/^#[0-9a-fA-F]{6}$/, "colors are #rrggbb");
+export const color = z.string().regex(/^#[0-9a-fA-F]{6}$/, "colors are #rrggbb");
 
 export const BODY_KINDS = ["planet", "asteroids", "gasGiant", "anomaly"] as const;
 export type BodyKind = (typeof BODY_KINDS)[number];
@@ -606,16 +606,43 @@ const EmpireTemplate = z.object({
  * Pixel-art sprite: rows of characters, one per pixel. "." is empty; other
  * characters map to colors in the palette, where "@" means the empire's color.
  */
-const Sprite = z.object({
+export const Sprite = z.object({
   rows: z.array(z.string().min(1)).min(1),
   palette: z.record(z.string().length(1), z.string()),
 });
 export type SpriteData = z.infer<typeof Sprite>;
 
+/**
+ * One species' own flavour in a theme: its homeworld, ship class names and sprites, design and officer names, ranks,
+ * leader title and greetings. Names and art only; the rules never read it except to name things.
+ */
+export const Faction = z.object({
+  /** The capital's star system and colony names. */
+  homeworld: z.object({ system: z.string().min(1), colony: z.string().min(1) }).optional(),
+  /** Hull class names by hull id. */
+  hulls: z.record(z.string(), z.string().min(1)).default({}),
+  /** Hull sprites by hull id; hulls without one use the theme's. */
+  sprites: z.record(z.string(), Sprite).default({}),
+  /** Starting design names by design id. */
+  startingDesigns: z.record(z.string(), z.string().min(1)).default({}),
+  /** AI design name templates by line ("#" is the mark number or warship name); missing lines use the pack's. */
+  aiDesignNames: z.record(z.string(), z.string().min(1)).default({}),
+  officerNames: z.array(z.string().min(1)).min(1).optional(),
+  /** Officer rank names, lowest first, one per rank in the command rules. */
+  officerRanks: z.array(z.string().min(1)).optional(),
+  /** What the empire's ruler is called. */
+  leaderTitle: z.string().min(1).optional(),
+  /** Lines in the faction's voice for the first turn, and for winning and losing. */
+  greetings: z.object({ start: z.string().optional(), victory: z.string().optional(), defeat: z.string().optional() }).default({}),
+});
+export type FactionData = z.infer<typeof Faction>;
+
 /** How the theme looks: fonts, UI colors and art. The rules engine never reads this. */
-const Presentation = z.object({
+export const Presentation = z.object({
   /** Display font for headings and labels (bundled by the web client). */
   displayFont: z.string(),
+  /** The page style the web client switches to (`data-theme` on the page): classic, trek, starwars. */
+  style: z.string().default("classic"),
   colors: z.object({
     background: color,
     panel: color,
@@ -765,6 +792,24 @@ export const ContentPackSchema = z
     species: z.array(Species).min(1),
     empires: z.array(EmpireTemplate).min(6),
     presentation: Presentation,
+    /**
+     * Names the AI gives its designs, by line ("#" is the mark number, or for a guard the warship's name).
+     * Names only: the AI recognizes its designs by what they are.
+     */
+    aiDesignNames: z
+      .object({
+        line: z.string().default("Lancer Mk #"),
+        raider: z.string().default("Striker Mk #"),
+        fortress: z.string().default("Bastion Mk #"),
+        guard: z.string().default("# Guard"),
+        siege: z.string().default("Siege Mk #"),
+        blight: z.string().default("Blight Mk #"),
+        shade: z.string().default("Shade Mk #"),
+        cracker: z.string().default("Sundering Mk #"),
+      })
+      .prefault({}),
+    /** Each species' own names and art, by species id. */
+    factions: z.record(z.string(), Faction).default({}),
     economy: Economy,
     researchFields: z.array(ResearchField).min(1),
     researchSchools: z.array(ResearchSchool).default([]),
@@ -829,6 +874,7 @@ export const ContentPackSchema = z
         if (!sprite.palette[ch]) issue(["presentation", "hullSprites", hullId], `sprite uses "${ch}" but the palette doesn't define it`);
       }
     }
+    for (const issueText of factionIssues(pack)) issue(["factions"], issueText);
     if (!pack.difficulties.some((d) => d.id === "normal")) issue(["difficulties"], `needs a "normal" difficulty`);
     if (!pack.taxLevels.some((t) => t.id === "normal")) issue(["taxLevels"], `needs a "normal" tax level`);
     pack.aiPersonalities.forEach((p, i) => {
@@ -957,4 +1003,30 @@ export function loadContentPack(raw: unknown): ContentPack {
     throw new ContentError(result.error.issues.map((issue) => `${issue.path.join(".") || "(root)"}: ${issue.message}`));
   }
   return result.data;
+}
+
+/** Problems with a pack's factions: unknown ids, bad sprites, the wrong number of rank names. */
+export function factionIssues(pack: { factions: Record<string, FactionData>; species: { id: string }[]; hulls: { id: string }[]; startingDesigns: { id: string }[]; aiDesignNames: Record<string, string>; combat: { command: { officerRanks: unknown[] } } }): string[] {
+  const out: string[] = [];
+  const species = new Set(pack.species.map((s) => s.id));
+  const hulls = new Set(pack.hulls.map((h) => h.id));
+  const designs = new Set(pack.startingDesigns.map((d) => d.id));
+  const homes = new Set<string>();
+  for (const [id, f] of Object.entries(pack.factions)) {
+    if (!species.has(id)) out.push(`unknown species "${id}"`);
+    for (const hull of [...Object.keys(f.hulls), ...Object.keys(f.sprites)]) if (!hulls.has(hull)) out.push(`${id}: unknown hull "${hull}"`);
+    for (const d of Object.keys(f.startingDesigns)) if (!designs.has(d)) out.push(`${id}: unknown starting design "${d}"`);
+    for (const line of Object.keys(f.aiDesignNames)) if (!(line in pack.aiDesignNames)) out.push(`${id}: unknown AI design line "${line}"`);
+    if (f.officerRanks && f.officerRanks.length !== pack.combat.command.officerRanks.length) out.push(`${id}: needs ${pack.combat.command.officerRanks.length} officer ranks`);
+    if (f.homeworld) {
+      if (homes.has(f.homeworld.system)) out.push(`${id}: homeworld system "${f.homeworld.system}" used twice`);
+      homes.add(f.homeworld.system);
+    }
+    for (const [hull, sprite] of Object.entries(f.sprites)) {
+      const width = sprite.rows[0]!.length;
+      if (sprite.rows.some((r) => r.length !== width)) out.push(`${id}: sprite "${hull}" rows must all be the same width`);
+      for (const ch of new Set(sprite.rows.join("").replace(/\./g, ""))) if (!sprite.palette[ch]) out.push(`${id}: sprite "${hull}" uses "${ch}" without a palette entry`);
+    }
+  }
+  return out;
 }
