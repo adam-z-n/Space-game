@@ -1,0 +1,27 @@
+{
+  "id": "trek",
+  "name": "Star Trek",
+  "description": "The Next Generation and Deep Space Nine: the Federation, Klingons, Romulans, Cardassians and the Dominion.",
+  "presentation": {
+    "displayFont": "Antonio",
+    "style": "trek",
+    "colors": {
+      "background": "#000000",
+      "panel": "#0b0b14",
+      "panelEdge": "#ff9c00",
+      "text": "#f5f0e6",
+      "muted": "#c9a0dc",
+      "accent": "#ffcc66",
+      "warn": "#ff9966",
+      "danger": "#cc4444"
+    },
+    "surveyColors": {
+      "unexplored": "#8a93a6",
+      "habitable": "#4cd964",
+      "hostile": "#ffcf4a",
+      "barren": "#2f5fb3"
+    },
+    "hullSprites": {}
+  },
+  "terms": {}
+}

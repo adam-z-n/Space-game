@@ -40,7 +40,7 @@ import {
   type GameSettings,
   type SystemId,
 } from "../core";
-import { defaultPack } from "../content/defaultPack";
+import { DEFAULT_THEME, themedPack, themes } from "../content/themes";
 import { onAppBackground } from "../platform/lifecycle";
 import { LocalSaveStore } from "../platform/storage";
 import { GalaxyMap, type MapTarget, type RoutePreview } from "./map";
@@ -54,10 +54,21 @@ import { battlePanel, designerPanel, designsPanel, fleetDetail, startDraft, type
 import { commandLine, commandSites, commandsList, fleetCommandSection, markLabel, outpostHp, outpostMarkControl, placingText, type CommandContext } from "./commandPanels";
 
 const AUTOSAVE = "autosave";
-const pack = defaultPack();
-applyTheme(pack);
 const APP_VERSION = __APP_VERSION__;
 const ARCHIVE = import.meta.env.VITE_ARCHIVE;
+// The theme (a skin over the same rules) is remembered on the device, not in the save.
+const THEME_KEY = ARCHIVE ? `space4x:v${ARCHIVE}:theme` : "space4x:theme";
+const RESUME_KEY = "space4x:resume";
+const readStored = (storage: () => Storage, key: string): string | null => {
+  try {
+    return storage().getItem(key);
+  } catch {
+    return null;
+  }
+};
+const themeId = themes().some((t) => t.id === readStored(() => localStorage, THEME_KEY)) ? readStored(() => localStorage, THEME_KEY)! : DEFAULT_THEME;
+const pack = themedPack(themeId);
+applyTheme(pack);
 // Archived releases (served at /vX.Y/) keep their own saves, so playing an old
 // version never upgrades or overwrites the save of the current one.
 const store = new LocalSaveStore(ARCHIVE ? `space4x:v${ARCHIVE}:save:` : undefined);
@@ -91,6 +102,34 @@ function pickFile(): Promise<string | null> {
   });
 }
 
+
+// ---------- themes ----------
+
+/**
+ * Switch theme: remember it, save the game in progress, and reload with the new skin, picking the game up again
+ * where it was. Rules are the same under every theme, so the save carries over unchanged.
+ */
+async function switchTheme(id: string, game?: Game): Promise<void> {
+  try {
+    localStorage.setItem(THEME_KEY, id);
+    if (game) {
+      await store.write(AUTOSAVE, serializeSave(game));
+      sessionStorage.setItem(RESUME_KEY, "1");
+    }
+  } catch {
+    // Storage unavailable: the theme lasts until the page reloads.
+  }
+  location.reload();
+}
+
+/** A theme picker, with its description underneath. */
+function themePicker(game?: Game): HTMLElement {
+  const select = h("select");
+  for (const t of themes()) select.append(h("option", { value: t.id, textContent: t.name, selected: t.id === themeId }));
+  const hint = h("div", { className: "hint", textContent: themes().find((t) => t.id === themeId)?.description ?? "" });
+  select.onchange = () => void switchTheme(select.value, game);
+  return h("label", {}, "Theme", select, hint);
+}
 
 // ---------- setup screen ----------
 
@@ -190,6 +229,7 @@ async function showSetup(message?: string): Promise<void> {
       h("label", {}, "Galaxy type", galaxyType, galaxyTypeHint),
       h("label", {}, "AI empires", ai),
       h("label", {}, "Difficulty", difficulty, difficultyHint),
+      themePicker(),
       h("label", {}, "Victory", victory, victoryHint),
       start,
       importBtn,
@@ -647,6 +687,7 @@ function startGame(game: Game): void {
       button("How to play", () => openPanel("help")),
       button("Planets", () => openPanel("planets")),
       button("Colonization planner", () => openPanel("planner")),
+      themePicker(game),
       button(coach.enabled ? "Turn tips off" : "Turn tips on (from the start)", () => {
         coach.setEnabled(!coach.enabled);
         openPanel("none");
@@ -1244,7 +1285,17 @@ function restoreScroll(root: Element, positions: { path: number[]; top: number; 
   }
 }
 
-void showSetup();
+// After a theme switch mid-game, pick the game up again; otherwise start at the setup screen.
+if (readStored(() => sessionStorage, RESUME_KEY)) {
+  try {
+    sessionStorage.removeItem(RESUME_KEY);
+  } catch {
+    // ignore
+  }
+  void store.read(AUTOSAVE).then((saved) => (saved ? loadAndStart(saved) : showSetup()));
+} else {
+  void showSetup();
+}
 
 function capitalize(text: string): string {
   return text.charAt(0).toUpperCase() + text.slice(1);

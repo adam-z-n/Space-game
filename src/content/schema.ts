@@ -7,7 +7,7 @@ import { z } from "zod";
 
 const id = z.string().regex(/^[a-z][a-zA-Z0-9_-]*$/, "ids are lowercase-first identifiers");
 const weight = z.number().int().nonnegative();
-const color = z.string().regex(/^#[0-9a-fA-F]{6}$/, "colors are #rrggbb");
+export const color = z.string().regex(/^#[0-9a-fA-F]{6}$/, "colors are #rrggbb");
 
 export const BODY_KINDS = ["planet", "asteroids", "gasGiant", "anomaly"] as const;
 export type BodyKind = (typeof BODY_KINDS)[number];
@@ -606,16 +606,18 @@ const EmpireTemplate = z.object({
  * Pixel-art sprite: rows of characters, one per pixel. "." is empty; other
  * characters map to colors in the palette, where "@" means the empire's color.
  */
-const Sprite = z.object({
+export const Sprite = z.object({
   rows: z.array(z.string().min(1)).min(1),
   palette: z.record(z.string().length(1), z.string()),
 });
 export type SpriteData = z.infer<typeof Sprite>;
 
 /** How the theme looks: fonts, UI colors and art. The rules engine never reads this. */
-const Presentation = z.object({
+export const Presentation = z.object({
   /** Display font for headings and labels (bundled by the web client). */
   displayFont: z.string(),
+  /** The page style the web client switches to (`data-theme` on the page): classic, trek, starwars. */
+  style: z.string().default("classic"),
   colors: z.object({
     background: color,
     panel: color,
