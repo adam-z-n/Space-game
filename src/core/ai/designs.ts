@@ -16,7 +16,21 @@ import type { AiContext } from "./context";
  * Weapons are chosen by `weaponValue`, which counts what specials do.
  */
 
-const PREFIX = { raider: "Striker Mk ", line: "Lancer Mk ", fortress: "Bastion Mk " } as const;
+/**
+ * The AI's own warship line: designs it made itself (not starting designs) that are armed, carry no bombs and no
+ * cloak (siege ships and cloaked raiders are separate lines). Guard twins (screen formation) belong to the line too.
+ * Recognized by what they are, not by name, so a theme's names never change how the AI plays.
+ */
+function inWarshipLine(ctx: AiContext, design: ShipDesign): boolean {
+  if (ctx.pack.startingDesigns.some((d) => d.id === design.id)) return false;
+  const s = designStats(ctx.pack, design, ctx.fx);
+  return s.armed && s.bombard === 0 && !s.stealth;
+}
+
+/** A design name from the content pack's template for an AI design line ("#" is the mark number or warship name). */
+export function aiDesignName(ctx: AiContext, line: keyof AiContext["pack"]["aiDesignNames"], fill: string | number): string {
+  return ctx.pack.aiDesignNames[line].replace("#", String(fill));
+}
 
 export interface WarshipPlan {
   design: ShipDesign | null;
@@ -152,16 +166,15 @@ export function planWarship(ctx: AiContext): WarshipPlan {
     };
     if (worth({ hull: hull.id, components }) * 100 < worth(fallback) * (100 + ctx.skill.designSwitchPercent)) return { design: fallback, create: null };
   }
-  const mark = empire.designs.filter((d) => d.name.startsWith(PREFIX[style])).length + 1;
-  return { design: fallback, create: { name: `${PREFIX[style]}${mark}`, hull: hull.id, components, formation: "front" } };
+  const mark = empire.designs.filter((d) => inWarshipLine(ctx, d)).length + 1;
+  return { design: fallback, create: { name: aiDesignName(ctx, style, mark), hull: hull.id, components, formation: "front" } };
 }
 
 /** The newest buildable warship design, or the best armed starting design. */
 export function currentWarship(ctx: AiContext): ShipDesign | null {
   const { pack, empire } = ctx;
-  const prefix = PREFIX[ctx.personality.designStyle];
   // Guard twins (screen formation) are built alongside, not as the main warship.
-  const own = empire.designs.filter((d) => d.name.startsWith(prefix) && d.formation !== "screen" && designBuildable(pack, empire, d));
+  const own = empire.designs.filter((d) => inWarshipLine(ctx, d) && d.formation !== "screen" && designBuildable(pack, empire, d));
   if (own.length > 0) return own[own.length - 1]!;
   const armed = empire.designs.filter((d) => designBuildable(pack, empire, d) && designStats(pack, d, ctx.fx).armed);
   return armed.sort((a, b) => designStats(pack, b, ctx.fx).damagePerRound - designStats(pack, a, ctx.fx).damagePerRound || a.id.localeCompare(b.id))[0] ?? null;
@@ -174,7 +187,7 @@ export function currentWarship(ctx: AiContext): ShipDesign | null {
 export function planGuard(ctx: AiContext, warship: ShipDesign | null): Extract<Command, { type: "createDesign" }>["design"] | null {
   if (!warship || !hasFlag(ctx.pack, ctx.empire, "flagshipTargeting")) return null;
   if (guardFor(ctx, warship)) return null;
-  return { name: `${warship.name} Guard`, hull: warship.hull, components: [...warship.components], formation: "screen" };
+  return { name: aiDesignName(ctx, "guard", warship.name), hull: warship.hull, components: [...warship.components], formation: "screen" };
 }
 
 export function guardFor(ctx: AiContext, warship: ShipDesign): ShipDesign | null {
@@ -207,7 +220,7 @@ export function planBomber(ctx: AiContext, plague = false): Extract<Command, { t
   const components = [...Array.from({ length: bombs }, () => bomb.id), weapon];
   if (slots - components.length >= 3) components.push(weapon);
   while (components.length < slots) components.push(armor?.id ?? weapon);
-  return { name: plague ? "Blight Mk 1" : "Siege Mk 1", hull: hull.id, components, formation: "front" };
+  return { name: aiDesignName(ctx, plague ? "blight" : "siege", 1), hull: hull.id, components, formation: "front" };
 }
 
 /** Raiders and warlike temperaments that know cloaking raid in cloaked packs. */
@@ -241,8 +254,8 @@ export function planShade(ctx: AiContext): Extract<Command, { type: "createDesig
   if (!weapon) return null;
   const slots = hullSlots(pack, empire, hull.id);
   const components = [cloak.id, ...Array.from({ length: Math.max(1, slots - cloak.size) }, () => weapon.id)];
-  const mark = empire.designs.filter((d) => d.name.startsWith("Shade Mk ")).length + 1;
-  return { name: `Shade Mk ${mark}`, hull: hull.id, components, formation: "front" };
+  const mark = empire.designs.filter((d) => !ctx.pack.startingDesigns.some((x) => x.id === d.id) && designStats(pack, d, ctx.fx).stealth && designStats(pack, d, ctx.fx).armed).length + 1;
+  return { name: aiDesignName(ctx, "shade", mark), hull: hull.id, components, formation: "front" };
 }
 
 /**
@@ -265,5 +278,5 @@ export function planCracker(ctx: AiContext): Extract<Command, { type: "createDes
   if (!weapon) return null;
   const components = [cracker.id, weapon, weapon];
   while (slotsUsed(pack, components) < slots) components.push(armor?.id ?? weapon);
-  return { name: "Sundering Mk 1", hull: hull.id, components, formation: "front" };
+  return { name: aiDesignName(ctx, "cracker", 1), hull: hull.id, components, formation: "front" };
 }

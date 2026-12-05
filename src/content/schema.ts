@@ -765,6 +765,22 @@ export const ContentPackSchema = z
     species: z.array(Species).min(1),
     empires: z.array(EmpireTemplate).min(6),
     presentation: Presentation,
+    /**
+     * Names the AI gives its designs, by line ("#" is the mark number, or for a guard the warship's name).
+     * Names only: the AI recognizes its designs by what they are.
+     */
+    aiDesignNames: z
+      .object({
+        line: z.string().default("Lancer Mk #"),
+        raider: z.string().default("Striker Mk #"),
+        fortress: z.string().default("Bastion Mk #"),
+        guard: z.string().default("# Guard"),
+        siege: z.string().default("Siege Mk #"),
+        blight: z.string().default("Blight Mk #"),
+        shade: z.string().default("Shade Mk #"),
+        cracker: z.string().default("Sundering Mk #"),
+      })
+      .prefault({}),
     economy: Economy,
     researchFields: z.array(ResearchField).min(1),
     researchSchools: z.array(ResearchSchool).default([]),
