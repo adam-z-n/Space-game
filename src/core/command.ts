@@ -6,6 +6,7 @@
  * command is based at a system, where its fleets form, and holds a pool of points its fleets share.
  */
 import type { ContentPack } from "../content/schema";
+import { officerNames } from "./factions";
 import { findPath, type Neighbor } from "./graph";
 import { empireEffects, hasFlag } from "./economy";
 import { designStats, fleetShipStats, getDesign, getHull } from "./ships";
@@ -152,7 +153,8 @@ export function takeOfficer(state: GameState, pack: ContentPack, command: NavalC
     return command.reserve.shift()!;
   }
   const id = state.nextId++;
-  const names = commandRules(pack).officerNames;
+  const owner = state.empires.find((e) => e.navalCommands.some((c) => c.id === command.id));
+  const names = owner ? officerNames(pack, owner.species) : commandRules(pack).officerNames;
   return { id, name: names[(id * 7) % names.length]!, xp: 0 };
 }
 

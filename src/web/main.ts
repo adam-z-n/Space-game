@@ -1,3 +1,4 @@
+import { faction } from "../core";
 import {
   knownHostileSystems,
   defensesDown,
@@ -136,6 +137,7 @@ function themePicker(game?: Game): HTMLElement {
 // ---------- setup screen ----------
 
 async function showSetup(message?: string): Promise<void> {
+  document.documentElement.style.removeProperty("--faction");
   root.replaceChildren();
   const saved = await store.read(AUTOSAVE);
 
@@ -176,9 +178,10 @@ async function showSetup(message?: string): Promise<void> {
           drawEmpires();
         }, { className: `empire-card${i === chosen ? " on" : ""}`, ariaPressed: String(i === chosen) });
         card.append(
-          spriteIcon(pack, "frigate", e.color, 3),
+          spriteIcon(pack, "frigate", e.color, 3, false, e.species),
           h("div", { className: "empire-name", textContent: e.name }),
           h("div", { className: "muted small", textContent: `${species.name}: ${species.description}` }),
+          ...(faction(pack, e.species).leaderTitle ? [h("div", { className: "muted small", textContent: `Led by the ${faction(pack, e.species).leaderTitle}` })] : []),
           h("div", { className: "small trait", textContent: species.traits.join(" · ") }),
           h("div", {
             className: "muted small",
@@ -302,6 +305,17 @@ function startGame(game: Game): void {
     moveBlocked: null,
   };
 
+  // The player's faction colour heads the screens, and a new game opens with the faction's greeting.
+  const playerEmpire = game.state.empires[game.playerId]!;
+  document.documentElement.style.setProperty("--faction", playerEmpire.color);
+  const greeting = faction(pack, playerEmpire.species).greetings.start;
+  if (greeting && !lastReport && game.state.turn === 1) {
+    const banner = h("div", { className: "greeting", textContent: `“${greeting}”` });
+    banner.onclick = () => banner.remove();
+    document.body.append(banner);
+    setTimeout(() => banner.remove(), 6000);
+  }
+
   const save = () => store.write(AUTOSAVE, serializeSave(game)).catch(() => {});
   stopAutosave = onAppBackground(() => void save());
   void save();
@@ -390,6 +404,7 @@ function startGame(game: Game): void {
     close: () => openPanel("none"),
     empireName: (id) => empire(id).name,
     empireColor: (id) => empire(id).color,
+    empireSpecies: (id) => empire(id).species,
     systemName: (id) => systemName(id),
     // Ships you fought were seen up close, so their hulls can be shown; defenses have no sprite.
     hullOf: (_shipId, empireId, designName) => game.state.empires[empireId]?.designs.find((d) => d.name === designName)?.hull ?? null,

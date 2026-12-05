@@ -1,3 +1,4 @@
+import { hullName } from "../core";
 import {
   FORMATIONS,
   RANGE_NAMES,
@@ -52,6 +53,7 @@ export interface ShipContext {
   /** Hull for a ship in a battle report, if its design is known to the viewer (own ships, or seen designs). */
   hullOf(shipId: number, empireId: number, designName: string): string | null;
   empireColor(id: number): string;
+  empireSpecies(id: number): string;
   systemName(id: number): string;
 }
 
@@ -98,7 +100,7 @@ export function designsPanel(ctx: ShipContext): HTMLElement {
       h(
         "li",
         {},
-        spriteIcon(pack, design.hull, empire.color, 2),
+        spriteIcon(pack, design.hull, empire.color, 2, false, empire.species),
         h("span", { className: "grow" }, h("div", { textContent: `${design.name} · ${stats.cost} ⚙ · upkeep ${stats.upkeep}` }), h("div", { className: "muted small", textContent: designSummary(pack, empire, design) })),
         h(
           "span",
@@ -196,14 +198,14 @@ export function designerPanel(ctx: ShipContext): HTMLElement {
 
   const hulls = h("div", { className: "segmented wrap" });
   for (const option of pack.hulls.filter((x) => hullAvailable(pack, empire, x.id))) {
-    const b = button(`${option.name} (${hullSlots(pack, empire, option.id)})`, () => {
+    const b = button(`${hullName(pack, empire.species, option.id)} (${hullSlots(pack, empire, option.id)})`, () => {
         d.hull = option.id;
         // Keep parts from the front while they fit the new hull.
         const room = hullSlots(pack, empire, option.id);
         while (slotsUsed(pack, d.components) > room) d.components.pop();
         ctx.rerender();
       }, { className: `hull-option${option.id === d.hull ? " on" : ""}` });
-    b.prepend(spriteIcon(pack, option.id, empire.color, 2));
+    b.prepend(spriteIcon(pack, option.id, empire.color, 2, false, empire.species));
     hulls.append(b);
   }
 
@@ -295,7 +297,7 @@ export function designerPanel(ctx: ShipContext): HTMLElement {
     "div",
     { className: "sheet panel tall" },
     h("h2", {}, "Ship designer", button("✕", () => ((draft = null), ctx.openDesigns()), { ariaLabel: "Close" })),
-    h("div", { className: "designer-preview" }, spriteIcon(pack, d.hull, empire.color, 5)),
+    h("div", { className: "designer-preview" }, spriteIcon(pack, d.hull, empire.color, 5, false, empire.species)),
     name,
     h("h3", { textContent: "Hull" }),
     hulls,
@@ -355,7 +357,7 @@ export function fleetDetail(ctx: ShipContext, fleetId: FleetId): HTMLElement | n
     const li = h(
       "li",
       { className: `tappable${on ? " on" : ""}` },
-      spriteIcon(pack, getDesign(empire, ship.designId).hull, empire.color, 2),
+      spriteIcon(pack, getDesign(empire, ship.designId).hull, empire.color, 2, false, empire.species),
       h(
         "span",
         { className: "grow" },
@@ -483,7 +485,7 @@ export function battlePanel(ctx: ShipContext, report: BattleReport, round: numbe
         h(
           "div",
           { className: `battle-ship${now <= 0 ? " dead" : ""}`, title: `${s.designName} ${now}/${s.maxHp}` },
-          hull ? spriteIcon(ctx.pack, hull, ctx.empireColor(s.empireId), 2, now <= 0) : null,
+          hull ? spriteIcon(ctx.pack, hull, ctx.empireColor(s.empireId), 2, now <= 0, ctx.empireSpecies(s.empireId)) : null,
           h("span", { className: "small", textContent: s.designName }),
           bar(now / s.maxHp),
         ),

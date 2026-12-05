@@ -1,5 +1,5 @@
 import type { ContentPack, EmpireView, FleetId, SystemId } from "../core";
-import { spriteMarkup, spriteSize } from "./sprites";
+import { hullSprite, spriteMarkup, spriteSize } from "./sprites";
 
 const SVG_NS = "http://www.w3.org/2000/svg";
 /** Screen pixels within which a tap hits a star or fleet. Keeps touch targets ~44pt. */
@@ -472,7 +472,7 @@ export class GalaxyMap {
       this.markers.push({ id: fleet.id, x: fx, y: fy, own: fleet.own });
       const selected = fleet.id === scene.selectedFleet;
       const stale = fleet.seenTurn < view.turn;
-      const sprite = this.pack.presentation.hullSprites[fleet.hull] ?? Object.values(this.pack.presentation.hullSprites)[0]!;
+      const sprite = hullSprite(this.pack, fleet.hull, view.empires[fleet.empireId]?.species);
       const { width, height } = spriteSize(sprite);
       // About 1.6 screen pixels per sprite pixel: an escort is ~16px wide, a dreadnought ~40px.
       const pixel = px(selected ? 2 : 1.6);

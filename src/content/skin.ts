@@ -5,7 +5,7 @@
  * balance, saves and replays are the same under every theme.
  */
 import { z } from "zod";
-import { Presentation, color, type ContentPack } from "./schema";
+import { Faction, Presentation, color, factionIssues, type ContentPack } from "./schema";
 
 const Named = z.object({ name: z.string().min(1), description: z.string().min(1).optional() });
 const names = z.record(z.string(), Named);
@@ -39,6 +39,8 @@ export const SkinSchema = z.object({
   /** One name per officer rank, in order. */
   officerRanks: z.array(z.string().min(1)).optional(),
   aiDesignNames: z.record(z.string(), z.string()).optional(),
+  /** Each species' own homeworld, ships, officers, title and greetings; replaces the pack's factions. */
+  factions: z.record(z.string(), Faction).optional(),
   /** Words the screens use, such as "credits". */
   terms: z.record(z.string(), z.string()).prefault({}),
 });
@@ -75,6 +77,7 @@ export function loadSkin(pack: ContentPack, raw: unknown): Skin {
   if (skin.officerRanks && skin.officerRanks.length !== pack.combat.command.officerRanks.length) problems.push(`officerRanks: needs ${pack.combat.command.officerRanks.length}`);
   for (const key of Object.keys(skin.aiDesignNames ?? {})) if (!(key in pack.aiDesignNames)) problems.push(`aiDesignNames.${key}: no such design line`);
   for (const hull of Object.keys(skin.presentation.hullSprites)) if (!has(pack.hulls, hull)) problems.push(`presentation.hullSprites.${hull}: no such hull`);
+  if (skin.factions) for (const text of factionIssues({ ...pack, factions: skin.factions })) problems.push(`factions: ${text}`);
   if (problems.length > 0) throw new SkinError(`skin ${skin.id}: ${problems.join("; ")}`);
   return skin;
 }
@@ -113,6 +116,8 @@ export function applySkin(pack: ContentPack, skin: Skin): ContentPack {
   if (skin.officerNames) out.combat.command.officerNames = [...skin.officerNames];
   if (skin.officerRanks) out.combat.command.officerRanks = out.combat.command.officerRanks.map((r, i) => ({ ...r, name: skin.officerRanks![i]! }));
   if (skin.aiDesignNames) out.aiDesignNames = { ...out.aiDesignNames, ...skin.aiDesignNames };
+  // A theme's factions replace the classic ones entirely: classic homeworlds make no sense in another setting.
+  out.factions = JSON.parse(JSON.stringify(skin.factions ?? {})) as ContentPack["factions"];
   out.presentation = { ...skin.presentation, hullSprites: { ...pack.presentation.hullSprites, ...skin.presentation.hullSprites } };
   return out;
 }

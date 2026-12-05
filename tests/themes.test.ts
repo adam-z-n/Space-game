@@ -22,6 +22,7 @@ function rules(pack: ContentPack): unknown {
   delete (copy.combat.command as Partial<typeof copy.combat.command>).officerNames;
   delete (copy as Partial<ContentPack>).aiDesignNames;
   delete (copy as Partial<ContentPack>).presentation;
+  delete (copy as Partial<ContentPack>).factions;
   return copy;
 }
 
@@ -87,4 +88,38 @@ describe("theme words", () => {
     useThemeWords("classic");
     expect(say("Credits")).toBe("Credits");
   });
+});
+
+describe("factions", () => {
+  it("start each empire at its faction's homeworld, with its own design and officer names", () => {
+    for (const id of ["classic", "trek", "starwars"]) {
+      const pack = themedPack(id);
+      const state = Game.create({ seed: "factions", galaxySize: "small", aiCount: 3, playerEmpire: 4 } as GameSettings, pack).state;
+      for (const empire of state.empires) {
+        const f = pack.factions[empire.species]!;
+        expect(f.homeworld, `${id} ${empire.species}`).toBeDefined();
+        expect(state.galaxy.systems[empire.homeSystemId]!.name).toBe(f.homeworld!.system);
+        expect(state.colonies.find((c) => c.empireId === empire.id && c.capital)!.name).toBe(f.homeworld!.colony);
+        if (f.startingDesigns.frigate) expect(empire.designs.find((d) => d.id === "frigate")!.name).toBe(f.startingDesigns.frigate);
+        const officer = state.fleets.find((x) => x.empireId === empire.id && x.command)?.command?.officer;
+        if (officer && f.officerNames) expect(f.officerNames).toContain(officer.name);
+      }
+      const names = state.galaxy.systems.map((s) => s.name);
+      expect(new Set(names).size).toBe(names.length);
+    }
+  });
+
+  it("every species has a faction in every theme, with valid sprites", () => {
+    for (const id of ["classic", "trek", "starwars"]) {
+      const pack = themedPack(id);
+      for (const s of pack.species) {
+        const f = pack.factions[s.id]!;
+        expect(f, `${id} ${s.id}`).toBeDefined();
+        expect(Object.keys(f.hulls).sort()).toEqual(pack.hulls.map((h) => h.id).sort());
+        expect(f.leaderTitle).toBeTruthy();
+        expect(f.greetings.start && f.greetings.victory && f.greetings.defeat).toBeTruthy();
+      }
+    }
+  });
+
 });

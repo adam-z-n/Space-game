@@ -1,3 +1,4 @@
+import { faction } from "../core";
 import { say } from "./words";
 import {
   FOCUSES,
@@ -179,7 +180,9 @@ export function empirePanel(ctx: PanelContext): HTMLElement {
     const out = colonyOutput(game.state, pack, colony);
     list.append(row(`${colony.capital ? "★ " : ""}${colony.name}`, `pop ${colony.population}/${out.maxPop} · ⚙${out.industry} ⚛${out.research}`, () => ctx.openColony(colony.id)));
   }
-  return h("div", { className: "sheet panel" }, h("h2", {}, "Empire", closeButton(ctx)), list);
+  const leader = faction(pack, empire.species).leaderTitle;
+  const ruler = leader ? h("div", { className: "sub", textContent: `${empire.name}, led by the ${leader}` }) : h("div", { className: "sub", textContent: empire.name });
+  return h("div", { className: "sheet panel" }, h("h2", {}, "Empire", closeButton(ctx)), ruler, list);
 }
 
 const JOBS = ["farmers", "industry", "research"] as const;
@@ -569,6 +572,7 @@ export function gameOverPanel(ctx: PanelContext): HTMLElement | null {
     { className: "sheet panel tall" },
     h("h2", {}, won ? "Victory!" : "Game over", button("✕", ctx.close, { ariaLabel: "Close" })),
     h("div", { className: "sub", textContent: `${won ? "You win" : `${winner.name} wins`} ${reason}, turn ${outcome.turn}.` }),
+    ...greetingLine(faction(pack, game.state.empires[game.playerId]!.species).greetings[won ? "victory" : "defeat"]),
     list,
     button("New game", () => ctx.newGame(), { className: "primary" }),
   );
@@ -602,4 +606,8 @@ export function queueEverywhere(ctx: PanelContext, techId: string): HTMLElement[
       }),
     ];
   });
+}
+
+function greetingLine(text: string | undefined): HTMLElement[] {
+  return text ? [h("p", { className: "greeting-line", textContent: `“${text}”` })] : [];
 }

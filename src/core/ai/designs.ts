@@ -1,3 +1,4 @@
+import { aiDesignTemplate } from "../factions";
 import type { Command } from "../commands";
 import { componentAvailable, componentFits, designBuildable, designStats, hullAvailable, hullSlots, slotsUsed } from "../ships";
 import type { ContentPack } from "../../content/schema";
@@ -29,7 +30,7 @@ function inWarshipLine(ctx: AiContext, design: ShipDesign): boolean {
 
 /** A design name from the content pack's template for an AI design line ("#" is the mark number or warship name). */
 export function aiDesignName(ctx: AiContext, line: keyof AiContext["pack"]["aiDesignNames"], fill: string | number): string {
-  return ctx.pack.aiDesignNames[line].replace("#", String(fill));
+  return aiDesignTemplate(ctx.pack, ctx.empire.species, line).replace("#", String(fill));
 }
 
 export interface WarshipPlan {

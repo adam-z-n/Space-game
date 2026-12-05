@@ -1,7 +1,10 @@
 """Builds content/themes/<id>.json from hand-written names (scripts/themes/<id>.py): descriptions come from the
 classic ones with names swapped, so every number stays right. Run: python3 scripts/themes/build.py scripts/themes/*.py
 (build.py skips itself)."""
-import json, re, sys
+import json, os, re, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import shapes  # noqa: E402
 
 pack = json.load(open("content/default/pack.json"))
 
@@ -11,7 +14,39 @@ def pad(rows):
     return [r.ljust(w, ".") for r in rows]
 
 
+def build_factions(spec):
+    """Faction entries for a skin or the classic pack: names as written, sprites from the shape families."""
+    out = {}
+    for species, f in spec.items():
+        entry = {}
+        if "homeworld" in f:
+            entry["homeworld"] = {"system": f["homeworld"][0], "colony": f["homeworld"][1]}
+        entry["hulls"] = dict(zip(shapes.HULLS, f["hulls"]))
+        if f.get("family"):
+            entry["sprites"] = shapes.sprites(f["family"], f.get("palette"), f.get("familyHulls", shapes.HULLS))
+        entry["startingDesigns"] = f.get("designs", {})
+        entry["aiDesignNames"] = f.get("ai", {})
+        if f.get("officers"):
+            entry["officerNames"] = f["officers"]
+        if f.get("ranks"):
+            entry["officerRanks"] = f["ranks"]
+        if f.get("leader"):
+            entry["leaderTitle"] = f["leader"]
+        g = f.get("greetings")
+        entry["greetings"] = {"start": g[0], "victory": g[1], "defeat": g[2]} if g else {}
+        out[species] = entry
+    missing = [s["id"] for s in pack["species"] if s["id"] not in spec]
+    if missing:
+        print("  factions missing:", missing)
+    return out
+
+
 def build(theme):
+    if theme["id"] == "classic":
+        factions = build_factions(theme["factions"])
+        open("content/default/factions.json", "w").write(json.dumps(factions, indent=2, ensure_ascii=False) + "\n")
+        print("classic factions", len(factions))
+        return
     names = theme["names"]
     # Classic name -> themed name, for every renamed thing, longest first so "Deflector III" wins over "Deflector I".
     swaps = {}
@@ -74,6 +109,8 @@ def build(theme):
         "aiDesignNames": theme["aiDesignNames"],
         "terms": theme["terms"],
     }
+    if "factions" in theme:
+        skin["factions"] = build_factions(theme["factions"])
     open(f"content/themes/{theme['id']}.json", "w").write(json.dumps(skin, indent=2, ensure_ascii=False) + "\n")
     missing = {k: [i["id"] for i in pack[k] if i["id"] not in names.get(k, {})] for k in ("techs", "components", "buildings", "hulls", "startingDesigns", "species", "researchFields", "researchSchools", "planetTypes", "starTypes")}
     print(theme["id"], "systems", len(skin["systemNames"]), "officers", len(skin["officerNames"]), "missing", {k: v for k, v in missing.items() if v})
@@ -81,7 +118,7 @@ def build(theme):
 
 if __name__ == "__main__":
     import importlib.util
-    for path in sys.argv[1:]:
+    for path in [p for p in sys.argv[1:] if not p.endswith(("build.py", "shapes.py"))]:
         if path.endswith("build.py"):
             continue
         spec = importlib.util.spec_from_file_location("theme", path)

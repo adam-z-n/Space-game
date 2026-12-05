@@ -1,3 +1,4 @@
+import { faction } from "./factions";
 import { commandCapacity, fleetPoints, freeOfficers, newCommand, suggestedFlagship, takeOfficer } from "./command";
 import type { ContentPack } from "../content/schema";
 import { generateGalaxy, installHomeworld, pickHomeSystems } from "./galaxy";
@@ -81,7 +82,7 @@ export function createInitialState(settings: GameSettings, pack: ContentPack): G
       schools: [],
       research: { current: null, progress: 0 },
       shipsBuilt: {},
-      designs: startingDesigns(pack),
+      designs: startingDesigns(pack, templates[i]!.species),
       navalCommands: [],
       eliminated: false,
     });
@@ -106,8 +107,11 @@ export function createInitialState(settings: GameSettings, pack: ContentPack): G
     outposts: [],
   };
 
+  for (const empire of empires) nameHomeworld(state, pack, empire);
   for (const empire of empires) {
     const capital = newColony(state, empire, empire.homeSystemId, homeworldIds[empire.id]!, pack.economy.capitalPopulation, true);
+    const home = faction(pack, empire.species).homeworld;
+    if (home) capital.name = home.colony;
     capital.buildings = [...pack.start.capitalBuildings];
     const defense = colonyDefense(pack, empire, capital);
     capital.defenseHp = defense.maxHp;
@@ -126,4 +130,17 @@ export function createInitialState(settings: GameSettings, pack: ContentPack): G
   }
   updateSightings(state, pack, null, state.turn);
   return state;
+}
+
+/**
+ * The capital's star system takes the faction's home system name. If that name was dealt to another star, the two
+ * swap, so names stay unique. Names only: the layout, the rng and the rules are untouched.
+ */
+function nameHomeworld(state: GameState, pack: ContentPack, empire: Empire): void {
+  const home = faction(pack, empire.species).homeworld;
+  if (!home) return;
+  const capital = state.galaxy.systems[empire.homeSystemId]!;
+  const other = state.galaxy.systems.find((s) => s.name === home.system && s.id !== capital.id);
+  if (other) other.name = capital.name;
+  capital.name = home.system;
 }

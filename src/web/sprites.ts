@@ -31,9 +31,14 @@ export function spriteSize(sprite: Sprite): { width: number; height: number } {
   return { width: sprite.rows[0]!.length, height: sprite.rows.length };
 }
 
-/** A standalone <svg> icon for HTML panels. */
-export function spriteIcon(pack: ContentPack, hullId: string, color: string, pixel = 2, dim = false): SVGSVGElement {
-  const sprite = pack.presentation.hullSprites[hullId] ?? Object.values(pack.presentation.hullSprites)[0]!;
+/** A hull's sprite as the species builds it: the faction's own, else the theme's. */
+export function hullSprite(pack: ContentPack, hullId: string, species?: string): Sprite {
+  return (species ? pack.factions[species]?.sprites[hullId] : undefined) ?? pack.presentation.hullSprites[hullId] ?? Object.values(pack.presentation.hullSprites)[0]!;
+}
+
+/** A standalone <svg> icon for HTML panels, drawn as the given species builds the hull. */
+export function spriteIcon(pack: ContentPack, hullId: string, color: string, pixel = 2, dim = false, species?: string): SVGSVGElement {
+  const sprite = hullSprite(pack, hullId, species);
   const { width, height } = spriteSize(sprite);
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
   svg.setAttribute("width", String(width * pixel));

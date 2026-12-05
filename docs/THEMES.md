@@ -143,7 +143,7 @@ music, or images: everything is drawn or written fresh.
 3. Star Wars: the same. Screenshots.
 4. Help screen and first-game tips wording, changelog, roadmap.
 
-## 8. Revision 2 (proposal): every faction its own
+## 8. Revision 2: every faction its own (approved with touches 1 to 4 and 6; built in 1.8)
 
 Each faction in a theme gets its own home, ships and voice. Still skin only: no rule or number changes, and the
 galaxy's layout is the same (only names move).

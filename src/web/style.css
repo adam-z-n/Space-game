@@ -695,7 +695,7 @@ button.attention {
 
 .sheet h2 {
   font-size: 16px;
-  color: var(--accent);
+  color: var(--faction, var(--accent));
 }
 
 .sheet h3 {
@@ -1106,7 +1106,7 @@ svg.sprite.dim {
 }
 
 [data-theme="trek"] .sheet h2 {
-  color: #ff9c00;
+  color: var(--faction, #ff9c00);
   font-size: 20px;
 }
 
@@ -1233,7 +1233,7 @@ svg.sprite.dim {
 }
 
 [data-theme="starwars"] .sheet h2 {
-  color: #ffe81f;
+  color: var(--faction, #ffe81f);
   font-size: 15px;
 }
 
@@ -1279,4 +1279,32 @@ svg.sprite.dim {
 [data-theme="starwars"] .empire-card {
   text-transform: none;
   letter-spacing: normal;
+}
+
+/* A faction's greeting when a new game opens. */
+.greeting {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  top: 40%;
+  z-index: 50;
+  padding: 16px;
+  text-align: center;
+  font-family: var(--display-font);
+  font-size: 18px;
+  color: var(--faction, var(--accent));
+  background: var(--panel-solid);
+  border: 2px solid var(--faction, var(--accent));
+  box-shadow: 0 8px 32px #000c;
+  animation: greeting-fade 6s forwards;
+}
+
+@keyframes greeting-fade {
+  0%, 80% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+.greeting-line {
+  font-style: italic;
+  color: var(--faction, var(--accent));
 }
