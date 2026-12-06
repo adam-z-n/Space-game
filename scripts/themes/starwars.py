@@ -7,7 +7,7 @@ THEME = {
     "presentation": {
         "displayFont": "Orbitron",
         "style": "starwars",
-        "colors": {"background": "#02030a", "panel": "#0d0f16", "panelEdge": "#5b6272", "text": "#f2f2f2", "muted": "#9aa3b5", "accent": "#ffe81f", "warn": "#ffb020", "danger": "#e2312b"},
+        "colors": {"background": "#050403", "panel": "#120d07", "panelEdge": "#5a636e", "text": "#ffd890", "muted": "#c8862e", "accent": "#ffb347", "warn": "#ff8a3c", "danger": "#ff3b2f"},
     },
     "terms": {"tagline": "A long time ago in a galaxy far, far away…"},
     "officerRanks": ["Lieutenant", "Commander", "Captain", "Admiral"],
