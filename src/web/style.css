@@ -1321,3 +1321,34 @@ svg.sprite.dim {
 .ship-art .sa-glow-green { fill: #5fff7a; }
 .ship-art .sa-glow-orange { fill: #ffb060; }
 .sprite.art { overflow: visible; }
+
+/* ---------- Theme maps ---------- */
+
+/* Star Trek: LCARS stellar cartography. */
+[data-theme="trek"] .sector-grid line { stroke: #9999ff; stroke-opacity: 0.13; stroke-width: 1px; vector-effect: non-scaling-stroke; }
+[data-theme="trek"] .sector-numbers { fill: #9999ff; fill-opacity: 0.4; font-family: var(--display-font); }
+[data-theme="trek"] .territory circle { opacity: 0.11; }
+[data-theme="trek"] .lane { stroke: #9999ff; stroke-opacity: 0.55; }
+[data-theme="trek"] .star-label { font-family: var(--display-font); text-transform: uppercase; letter-spacing: 0.08em; fill: #cc99cc; }
+[data-theme="trek"] .star-label.own { fill: #ff9c00; }
+[data-theme="trek"] .star-label.foe { fill: #e6d6f0; }
+[data-theme="trek"] .sensors { fill: #9999ff; opacity: 0.05; }
+.lcars-frame { position: absolute; left: var(--safe-left); right: 0; top: calc(var(--safe-top) + 98px); bottom: 0; pointer-events: none; }
+.lcars-frame .elbow { position: absolute; left: 0; top: 0; width: 110px; height: 26px; background: #ff9c00; border-radius: 24px 0 0 0; }
+.lcars-frame .elbow::after { content: ""; position: absolute; left: 20px; top: 14px; width: 90px; height: 12px; background: #000; border-radius: 12px 0 0 0; }
+.lcars-frame .bar-top { position: absolute; left: 114px; right: 0; top: 0; height: 14px; background: #ff9c00; text-align: right; padding-right: 12px; }
+.lcars-frame .bar-top span { background: #000; color: #ff9c00; font-family: var(--display-font); font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; padding: 0 8px; line-height: 14px; display: inline-block; }
+.lcars-frame .bar-side { position: absolute; left: 0; top: 30px; bottom: 0; width: 20px; display: flex; flex-direction: column; gap: 4px; }
+.lcars-frame .bar-side i { flex: 1; background: #ff9c00; font-style: normal; font-family: var(--display-font); font-size: 10px; color: #000; text-align: right; padding: 2px 2px 0 0; }
+.lcars-frame .bar-side i.l { background: #cc99cc; flex: 2; }
+.lcars-frame .bar-side i.b { background: #9999ff; flex: 3; }
+
+/* Star Wars: Imperial navicomputer. */
+[data-theme="starwars"] .hex-grid { fill: none; stroke: #ffae2e; stroke-opacity: 0.09; stroke-width: 1px; vector-effect: non-scaling-stroke; }
+[data-theme="starwars"] .lane { stroke: #ffae2e; stroke-opacity: 0.7; }
+[data-theme="starwars"] .star-label { font-family: ui-monospace, Menlo, Consolas, monospace; letter-spacing: 0.04em; text-transform: uppercase; fill: #ffae2e; }
+[data-theme="starwars"] .star-label.own { fill: #f2eadb; }
+[data-theme="starwars"] .star-label.foe { fill: #ff6a5a; }
+[data-theme="starwars"] .star-label .nav-code { fill-opacity: 0.55; }
+[data-theme="starwars"] .sensors { fill: #ffae2e; opacity: 0.04; }
+.navi-readout { position: absolute; right: calc(12px + var(--safe-right)); top: calc(var(--safe-top) + 100px); font: 10px ui-monospace, Menlo, monospace; letter-spacing: 0.12em; color: #ffae2e; opacity: 0.75; pointer-events: none; }
