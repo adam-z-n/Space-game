@@ -1,5 +1,5 @@
 import type { ContentPack, EmpireView, FleetId, SystemId } from "../core";
-import { hullSprite, spriteMarkup, spriteSize } from "./sprites";
+import { ART_BOX, artMarkup, artWidth, hullSprite, shipArt, spriteMarkup, spriteSize } from "./sprites";
 
 const SVG_NS = "http://www.w3.org/2000/svg";
 /** Screen pixels within which a tap hits a star or fleet. Keeps touch targets ~44pt. */
@@ -472,13 +472,28 @@ export class GalaxyMap {
       this.markers.push({ id: fleet.id, x: fx, y: fy, own: fleet.own });
       const selected = fleet.id === scene.selectedFleet;
       const stale = fleet.seenTurn < view.turn;
-      const sprite = hullSprite(this.pack, fleet.hull, view.empires[fleet.empireId]?.species);
-      const { width, height } = spriteSize(sprite);
+      const species = view.empires[fleet.empireId]?.species;
+      const art = shipArt(this.pack, fleet.hull, species);
       // About 1.6 screen pixels per sprite pixel: an escort is ~16px wide, a dreadnought ~40px.
       const pixel = px(selected ? 2 : 1.6);
-      const size = (height * pixel) / 2;
-      if (selected) parts.push(`<circle class="selected-ring" cx="${fx}" cy="${fy}" r="${(width * pixel) / 2 + px(6)}" stroke-width="${px(1.5)}" stroke-dasharray="${px(3)} ${px(3)}"/>`);
-      parts.push(spriteMarkup(sprite, color(fleet.empireId), fx - (width * pixel) / 2, fy - size, pixel, stale ? ' opacity="0.45"' : ""));
+      const fade = stale ? ' opacity="0.45"' : "";
+      let width: number;
+      let size: number;
+      if (art) {
+        // Vector ships: the same footprint as the pixel ships, drawn from the faction's art.
+        width = artWidth(fleet.hull) * pixel * 1.6;
+        const k = width / ART_BOX.w;
+        size = (ART_BOX.h * k) / 2;
+        if (selected) parts.push(`<circle class="selected-ring" cx="${fx}" cy="${fy}" r="${width / 2 + px(6)}" stroke-width="${px(1.5)}" stroke-dasharray="${px(3)} ${px(3)}"/>`);
+        parts.push(artMarkup(art, color(fleet.empireId), `translate(${fx - width / 2 - ART_BOX.x * k} ${fy - size - ART_BOX.y * k}) scale(${k})`, fade));
+      } else {
+        const sprite = hullSprite(this.pack, fleet.hull, species);
+        const dims = spriteSize(sprite);
+        width = dims.width * pixel;
+        size = (dims.height * pixel) / 2;
+        if (selected) parts.push(`<circle class="selected-ring" cx="${fx}" cy="${fy}" r="${width / 2 + px(6)}" stroke-width="${px(1.5)}" stroke-dasharray="${px(3)} ${px(3)}"/>`);
+        parts.push(spriteMarkup(sprite, color(fleet.empireId), fx - width / 2, fy - size, pixel, fade));
+      }
       // Formed fleets (in a naval command) fly a small pennant; groups don't.
       if (fleet.formed) {
         const top = fy - size - px(3);

@@ -1563,6 +1563,550 @@
         "start": "The Empire's will is law. The Rebellion will be crushed.",
         "victory": "The last remnants of the Old Republic have been swept away.",
         "defeat": "The Empire has fallen. The Emperor's reign is over."
+      },
+      "art": {
+        "corvette": {
+          "center": [
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "20,30 226,60 20,90"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "14",
+                "y": "40",
+                "width": "50",
+                "height": "40",
+                "rx": "3"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "12",
+                "cy": "52",
+                "r": "4"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "12",
+                "cy": "68",
+                "r": "4"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M30,60 L210,60"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "accentline",
+              "a": {
+                "d": "M20,30 L226,60"
+              }
+            }
+          ]
+        },
+        "frigate": {
+          "center": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M20,40 L170,40 L230,60 L170,80 L20,80z"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "30",
+                "y": "48",
+                "width": "110",
+                "height": "24",
+                "rx": "3"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "10",
+                "cy": "60",
+                "r": "6"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M30,60 L220,60"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "circle",
+              "c": "hull2",
+              "a": {
+                "cx": "60",
+                "cy": "40",
+                "r": "6"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "hull2",
+              "a": {
+                "cx": "120",
+                "cy": "40",
+                "r": "6"
+              }
+            },
+            {
+              "t": "path",
+              "c": "accentline",
+              "a": {
+                "d": "M20,40 L170,40"
+              }
+            }
+          ]
+        },
+        "transport": {
+          "center": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M20,46 L190,46 Q226,48 230,60"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "60",
+                "y": "40",
+                "width": "90",
+                "height": "40",
+                "rx": "6"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "14",
+                "cy": "60",
+                "r": "5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "214",
+                "cy": "60",
+                "r": "2.5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "70",
+                "y": "24",
+                "width": "70",
+                "height": "14",
+                "rx": "3"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "14",
+                "cy": "50",
+                "r": "4"
+              }
+            }
+          ]
+        },
+        "cruiser": {
+          "center": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M16,14 L120,32 L130,26 L234,60 L16,106z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull2",
+              "a": {
+                "d": "M24,36 L180,58 L180,62 L24,84z"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "20",
+                "y": "46",
+                "width": "34",
+                "height": "28",
+                "rx": "2"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "22",
+                "y": "40",
+                "width": "9",
+                "height": "40",
+                "rx": "2"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "10",
+                "cy": "60",
+                "r": "6"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M20,60 L226,60"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "accentline",
+              "a": {
+                "d": "M16,14 L120,32"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "10",
+                "cy": "46",
+                "r": "4.5"
+              }
+            }
+          ]
+        },
+        "battleship": {
+          "center": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M14,8 L232,60 L14,112 L8,100 L8,20z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull2",
+              "a": {
+                "d": "M22,30 L184,58 L184,62 L22,90z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M20,60 L226,60"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "22",
+                "y": "44",
+                "width": "44",
+                "height": "32",
+                "rx": "2"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "27",
+                "y": "50",
+                "width": "32",
+                "height": "20"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M27,55 h32 M27,60 h32 M27,65 h32"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "24",
+                "y": "38",
+                "width": "11",
+                "height": "44",
+                "rx": "2"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "9",
+                "cy": "60",
+                "r": "6"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "31",
+                "cy": "60",
+                "r": "1.6"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M14,8 L232,60"
+              }
+            },
+            {
+              "t": "path",
+              "c": "accentline",
+              "a": {
+                "d": "M16,12 L226,60"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M40,26 L200,57 M70,30 L160,52"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "hull2",
+              "a": {
+                "cx": "30",
+                "cy": "35",
+                "r": "4.5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "9",
+                "cy": "47",
+                "r": "5"
+              }
+            }
+          ]
+        },
+        "dreadnought": {
+          "center": [
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "6,38 238,60 6,82"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "10",
+                "y": "54",
+                "width": "160",
+                "height": "12",
+                "rx": "2"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "20",
+                "y": "48",
+                "width": "12",
+                "height": "24",
+                "rx": "1"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "38",
+                "y": "48",
+                "width": "12",
+                "height": "24",
+                "rx": "1"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "56",
+                "y": "48",
+                "width": "12",
+                "height": "24",
+                "rx": "1"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "74",
+                "y": "48",
+                "width": "12",
+                "height": "24",
+                "rx": "1"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "92",
+                "y": "48",
+                "width": "12",
+                "height": "24",
+                "rx": "1"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "110",
+                "y": "48",
+                "width": "12",
+                "height": "24",
+                "rx": "1"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "128",
+                "y": "48",
+                "width": "12",
+                "height": "24",
+                "rx": "1"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "12",
+                "y": "40",
+                "width": "16",
+                "height": "40",
+                "rx": "2"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M12,60 L232,60"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "7",
+                "cy": "41",
+                "r": "2.4"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "7",
+                "cy": "46",
+                "r": "2.4"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "7",
+                "cy": "51",
+                "r": "2.4"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "7",
+                "cy": "56",
+                "r": "2.4"
+              }
+            },
+            {
+              "t": "path",
+              "c": "accentline",
+              "a": {
+                "d": "M6,38 L238,60"
+              }
+            }
+          ]
+        }
       }
     },
     "saurak": {
@@ -1577,126 +2121,6 @@
         "cruiser": "Acclamator",
         "battleship": "Venator Star Destroyer",
         "dreadnought": "Mandator Dreadnought"
-      },
-      "sprites": {
-        "corvette": {
-          "rows": [
-            ".k..........",
-            "kekkkk......",
-            "kellllkkkkk.",
-            "kerrrrrrrllk",
-            "kellllkkkkk.",
-            "kekkkk......",
-            ".k.........."
-          ],
-          "palette": {
-            "k": "#06080f",
-            "l": "#d3d9e4",
-            "e": "#ff9a3c",
-            "r": "#e0433a"
-          }
-        },
-        "frigate": {
-          "rows": [
-            ".k.............",
-            "kekkkk.........",
-            "kellllkkkk.....",
-            "kellllllllkkkk.",
-            "kerrrrrrrrrrllk",
-            "kellllllllkkkk.",
-            "kellllkkkk.....",
-            "kekkkk.........",
-            ".k............."
-          ],
-          "palette": {
-            "k": "#06080f",
-            "l": "#d3d9e4",
-            "e": "#ff9a3c",
-            "r": "#e0433a"
-          }
-        },
-        "transport": {
-          "rows": [
-            ".kkkkkkkkk.",
-            "klllllllllk",
-            "kllrrrrrrlk",
-            "klllllllllk",
-            ".kkkkkkkkk."
-          ],
-          "palette": {
-            "k": "#06080f",
-            "l": "#d3d9e4",
-            "r": "#e0433a"
-          }
-        },
-        "cruiser": {
-          "rows": [
-            ".k.................",
-            "kekkkk.............",
-            "kellllkkkk.........",
-            "kel@@@llllkkkk.....",
-            "kellllllllllllkkkk.",
-            "kerrrrrrrrrrrrrlllk",
-            "kellllllllllllkkkk.",
-            "kel@@@llllkkkk.....",
-            "kellllkkkk.........",
-            "kekkkk.............",
-            ".k................."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "l": "#d3d9e4",
-            "e": "#ff9a3c",
-            "r": "#e0433a"
-          }
-        },
-        "battleship": {
-          "rows": [
-            ".kkkkk..................",
-            "kellllkkkk..............",
-            "kel@@@@lllkkkk..........",
-            "kel@@@@lllllllkkkk......",
-            "kerrrlllllllllllllkkkkk.",
-            "kerrrrrrrrrrrrrrrrrllllk",
-            "kerrrlllllllllllllkkkkk.",
-            "kel@@@@lllllllkkkk......",
-            "kel@@@@lllkkkk..........",
-            "kellllkkkk..............",
-            ".kkkkk.................."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "l": "#d3d9e4",
-            "e": "#ff9a3c",
-            "r": "#e0433a"
-          }
-        },
-        "dreadnought": {
-          "rows": [
-            ".kkkkk........................",
-            "keelllkkkkk...................",
-            "keellllllllkkkk...............",
-            "keel@@@@@llllllkkkkk..........",
-            "keel@@@@@lllllllllllkkkk......",
-            "keerrrrrrlllllllllllllllkkkkk.",
-            "keerrrrrrrrrrrrrrrrrrrrrlllllk",
-            "keerrrrrrlllllllllllllllkkkkk.",
-            "keel@@@@@lllllllllllkkkk......",
-            "keel@@@@@llllllkkkkk..........",
-            "keellllllllkkkk...............",
-            "keelllkkkkk...................",
-            ".kkkkk........................"
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "l": "#d3d9e4",
-            "e": "#ff9a3c",
-            "r": "#e0433a"
-          }
-        }
       },
       "startingDesigns": {
         "scout": "Consular Cruiser",
@@ -1738,6 +2162,420 @@
         "start": "The clone army is ready. Our clients will not be disappointed.",
         "victory": "Ten thousand worlds, and every one of them guarded by our clones.",
         "defeat": "The cloning vats of Tipoca City fall silent."
+      },
+      "art": {
+        "corvette": {
+          "center": [
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "30,36 210,60 30,84"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "accent",
+              "a": {
+                "points": "36,52 170,60 36,68"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "26",
+                "cy": "60",
+                "r": "5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "30,36 14,14 70,30 70,42"
+              }
+            }
+          ]
+        },
+        "frigate": {
+          "center": [
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "30",
+                "y": "50",
+                "width": "160",
+                "height": "20",
+                "rx": "6"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M180,30 L222,40 L222,80 L180,90 Q174,60 180,30z"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "accent",
+              "a": {
+                "x": "188",
+                "y": "36",
+                "width": "6",
+                "height": "48",
+                "rx": "0"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "26",
+                "cy": "54",
+                "r": "4"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "26",
+                "cy": "66",
+                "r": "4"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "212",
+                "cy": "60",
+                "r": "2.5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "30",
+                "y": "40",
+                "width": "60",
+                "height": "12",
+                "rx": "4"
+              }
+            }
+          ]
+        },
+        "transport": {
+          "center": [
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "40",
+                "y": "44",
+                "width": "160",
+                "height": "32",
+                "rx": "10"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "200",
+                "cy": "60",
+                "rx": "22",
+                "ry": "16"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "212",
+                "cy": "60",
+                "r": "2.5"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "accent",
+              "a": {
+                "x": "80",
+                "y": "52",
+                "width": "80",
+                "height": "16",
+                "rx": "4"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M80,44 L70,10 L120,10 L130,44z"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "hull2",
+              "a": {
+                "cx": "98",
+                "cy": "18",
+                "r": "5"
+              }
+            }
+          ]
+        },
+        "cruiser": {
+          "center": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M30,20 L226,60 L30,100 Q14,60 30,20z"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "accent",
+              "a": {
+                "points": "40,52 190,60 40,68"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "36",
+                "y": "44",
+                "width": "28",
+                "height": "32",
+                "rx": "3"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "22",
+                "cy": "50",
+                "r": "5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "22",
+                "cy": "70",
+                "r": "5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "accentline",
+              "a": {
+                "d": "M30,20 L226,60"
+              }
+            }
+          ]
+        },
+        "battleship": {
+          "center": [
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "14,12 234,60 14,108"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "accent",
+              "a": {
+                "points": "20,54 210,60 20,66"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "10",
+                "cy": "48",
+                "r": "5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "10",
+                "cy": "72",
+                "r": "5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "10",
+                "cy": "60",
+                "r": "5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "24",
+                "y": "38",
+                "width": "30",
+                "height": "10",
+                "rx": "2"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "hull2",
+              "a": {
+                "cx": "34",
+                "cy": "36",
+                "r": "4"
+              }
+            },
+            {
+              "t": "path",
+              "c": "accentline",
+              "a": {
+                "d": "M14,12 L234,60"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M40,26 L190,54"
+              }
+            }
+          ]
+        },
+        "dreadnought": {
+          "center": [
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "8,26 238,60 8,94"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "accent",
+              "a": {
+                "x": "12",
+                "y": "54",
+                "width": "200",
+                "height": "12",
+                "rx": "2"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "14",
+                "y": "42",
+                "width": "40",
+                "height": "36",
+                "rx": "2"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "6",
+                "cy": "40",
+                "r": "3"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "6",
+                "cy": "48",
+                "r": "3"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "6",
+                "cy": "56",
+                "r": "3"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "6",
+                "cy": "64",
+                "r": "3"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "6",
+                "cy": "72",
+                "r": "3"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "6",
+                "cy": "80",
+                "r": "3"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "accentline",
+              "a": {
+                "d": "M8,26 L238,60"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M30,34 L200,56"
+              }
+            }
+          ]
+        }
       }
     },
     "felari": {
@@ -1752,132 +2590,6 @@
         "cruiser": "Kandosii Dreadnaught",
         "battleship": "Keldabe Battleship",
         "dreadnought": "Mandalorian Supercruiser"
-      },
-      "sprites": {
-        "corvette": {
-          "rows": [
-            "...kk......",
-            "..k@@k.....",
-            ".kkk@@kkkk.",
-            "kedddddddwk",
-            ".kkk@@kkkk.",
-            "..k@@k.....",
-            "...kk......"
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "d": "#5d6470",
-            "w": "#7fe0ff",
-            "e": "#ff9a3c"
-          }
-        },
-        "frigate": {
-          "rows": [
-            "...kkk........",
-            "..k@@@k.......",
-            "...k@@@k......",
-            ".kkkk@@kkkkkk.",
-            "kedddddddddwwk",
-            ".kkkk@@kkkkkk.",
-            "...k@@@k......",
-            "..k@@@k.......",
-            "...kkk........"
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "d": "#5d6470",
-            "w": "#7fe0ff",
-            "e": "#ff9a3c"
-          }
-        },
-        "transport": {
-          "rows": [
-            ".kkkkkkkkkkk.",
-            "k@@@@@@@@@@@k",
-            "k@@dddddd@@@k",
-            "k@@@@@@@@@@@k",
-            ".kkkkkkkkkkk."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "d": "#5d6470"
-          }
-        },
-        "cruiser": {
-          "rows": [
-            "....kkk...........",
-            "...k@@@k..........",
-            "....k@@@k.........",
-            ".k..k@@@@k........",
-            "kekkkk@@@@kkkkkkk.",
-            "keddddddddddddwwwk",
-            "kekkkk@@@@kkkkkkk.",
-            ".k..k@@@@k........",
-            "....k@@@k.........",
-            "...k@@@k..........",
-            "....kkk..........."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "d": "#5d6470",
-            "w": "#7fe0ff",
-            "e": "#ff9a3c"
-          }
-        },
-        "battleship": {
-          "rows": [
-            ".....kkkk..............",
-            "....k@@@@k.............",
-            "....k@@@@@k............",
-            ".....k@@@@@k..kkkk.....",
-            ".kkkkkk@@@@@kk@@@@k....",
-            "keedddd@@@@@@k@@@@kkkk.",
-            "keedddddddddddddddwwwwk",
-            "keedddd@@@@@@k@@@@kkkk.",
-            ".kkkkkk@@@@@kk@@@@k....",
-            ".....k@@@@@k..kkkk.....",
-            "....k@@@@@k............",
-            "....k@@@@k.............",
-            ".....kkkk.............."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "d": "#5d6470",
-            "w": "#7fe0ff",
-            "e": "#ff9a3c"
-          }
-        },
-        "dreadnought": {
-          "rows": [
-            "......kkkkk..................",
-            ".....k@@@@@k.................",
-            ".....k@@@@@@k................",
-            "......k@@@@@@k...kkkkk.......",
-            ".......k@@@@@@k.k@@@@@k......",
-            ".kkkkkkkk@@@@@@kk@@@@@k.kk...",
-            "keedddddd@@@@@@@d@@@@@kkwwkk.",
-            "keeddddddddddddddddddddwwwwwk",
-            "keedddddd@@@@@@@d@@@@@kkwwkk.",
-            ".kkkkkkkk@@@@@@kk@@@@@k.kk...",
-            ".......k@@@@@@k.k@@@@@k......",
-            "......k@@@@@@k...kkkkk.......",
-            ".....k@@@@@@k................",
-            ".....k@@@@@k.................",
-            "......kkkkk.................."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "d": "#5d6470",
-            "w": "#7fe0ff",
-            "e": "#ff9a3c"
-          }
-        }
       },
       "startingDesigns": {
         "scout": "Kom'rk Scout",
@@ -1917,6 +2629,360 @@
         "start": "This is the Way.",
         "victory": "The clans stand united across the galaxy. This is the Way.",
         "defeat": "Mandalore has fallen again. The clans scatter."
+      },
+      "art": {
+        "corvette": {
+          "center": [
+            {
+              "t": "path",
+              "c": "hull2",
+              "a": {
+                "d": "M24,50 L200,54 L230,60 L200,66 L24,70z"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "win",
+              "a": {
+                "cx": "196",
+                "cy": "60",
+                "rx": "16",
+                "ry": "8"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "glow-orange",
+              "a": {
+                "x": "20",
+                "y": "54",
+                "width": "8",
+                "height": "12",
+                "rx": "3"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M50,54 L60,10 L84,10 L120,54z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "accentline",
+              "a": {
+                "d": "M62,14 L80,14 L110,50"
+              }
+            }
+          ]
+        },
+        "frigate": {
+          "center": [
+            {
+              "t": "polygon",
+              "c": "hull2",
+              "a": {
+                "points": "40,50 226,60 40,70"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "30",
+                "y": "30",
+                "width": "30",
+                "height": "60",
+                "rx": "4"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "200",
+                "cy": "60",
+                "r": "2.5"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "glow-orange",
+              "a": {
+                "x": "26",
+                "y": "52",
+                "width": "6",
+                "height": "16",
+                "rx": "3"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M60,44 L100,20 L120,24 L90,50z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "accentline",
+              "a": {
+                "d": "M32,32 L58,32"
+              }
+            }
+          ]
+        },
+        "transport": {
+          "center": [
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "30",
+                "y": "40",
+                "width": "170",
+                "height": "40",
+                "rx": "4"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M200,44 L226,60 L200,76z"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "glow-orange",
+              "a": {
+                "x": "26",
+                "y": "50",
+                "width": "6",
+                "height": "20",
+                "rx": "3"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "210",
+                "cy": "60",
+                "r": "2.5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M40,40 L30,14 L70,14 L80,40z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M40,50 h150"
+              }
+            }
+          ]
+        },
+        "cruiser": {
+          "center": [
+            {
+              "t": "path",
+              "c": "hull2",
+              "a": {
+                "d": "M30,52 L200,56 L230,60 L200,64 L30,68z"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "210",
+                "cy": "60",
+                "r": "2.5"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "glow-orange",
+              "a": {
+                "x": "26",
+                "y": "54",
+                "width": "6",
+                "height": "12",
+                "rx": "3"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M40,52 C40,20 120,4 200,24 L190,30 C130,18 80,30 70,52z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "accentline",
+              "a": {
+                "d": "M60,40 C80,20 140,12 190,26"
+              }
+            }
+          ]
+        },
+        "battleship": {
+          "center": [
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "20",
+                "y": "40",
+                "width": "190",
+                "height": "40",
+                "rx": "10"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M200,44 L234,60 L200,76z"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "40",
+                "y": "52",
+                "width": "140",
+                "height": "16",
+                "rx": "4"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "220",
+                "cy": "60",
+                "r": "2.5"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "glow-orange",
+              "a": {
+                "x": "16",
+                "y": "50",
+                "width": "6",
+                "height": "20",
+                "rx": "3"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M50,40 L40,4 L80,4 L96,40z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M130,40 L130,12 L160,12 L170,40z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "accentline",
+              "a": {
+                "d": "M44,8 L78,8"
+              }
+            }
+          ]
+        },
+        "dreadnought": {
+          "center": [
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "10,44 236,60 10,76"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "20",
+                "y": "52",
+                "width": "160",
+                "height": "16",
+                "rx": "4"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "220",
+                "cy": "60",
+                "r": "2.5"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "glow-orange",
+              "a": {
+                "x": "6",
+                "y": "52",
+                "width": "6",
+                "height": "16",
+                "rx": "3"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M30,46 L20,6 L60,6 L96,48z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M120,52 L130,22 L160,24 L170,54z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "accentline",
+              "a": {
+                "d": "M24,10 L58,10 L90,44"
+              }
+            }
+          ]
+        }
       }
     },
     "kraal": {
@@ -1931,108 +2997,6 @@
         "cruiser": "Hive Cruiser",
         "battleship": "Hive Carrier",
         "dreadnought": "Droid Control Ship"
-      },
-      "sprites": {
-        "corvette": {
-          "rows": [
-            ".kkkkkkkk.",
-            "k@yyyyy@@k",
-            ".kkkkkkkk."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "y": "#ffb030"
-          }
-        },
-        "frigate": {
-          "rows": [
-            ".kkk..........",
-            "k@@@kkkkkkkkk.",
-            ".k@@yyyyyyy@@k",
-            "k@@@kkkkkkkkk.",
-            ".kkk.........."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "y": "#ffb030"
-          }
-        },
-        "transport": {
-          "rows": [
-            "..kkkkk......",
-            ".k@@@@@kkkkk.",
-            "k@@yyy@@@@@wk",
-            ".k@@@@@kkkkk.",
-            "..kkkkk......"
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "w": "#8fe8ff",
-            "y": "#ffb030"
-          }
-        },
-        "cruiser": {
-          "rows": [
-            "...kkkkkkk........",
-            "..k@@@@@@@kkkkkk..",
-            ".k@@@@@@@@@@@@@@k.",
-            "k@@@yyyy@@@@@@@@wk",
-            ".k@@@@@@@@@@@@@@k.",
-            "..k@@@@@@@kkkkkk..",
-            "...kkkkkkk........"
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "w": "#8fe8ff",
-            "y": "#ffb030"
-          }
-        },
-        "battleship": {
-          "rows": [
-            ".....kkkkkk...........",
-            "...kk@@@@@@kkkkkkkk...",
-            "..k@@@@@@@@@@@@@@@@kk.",
-            ".k@@@@yyy@@@@@@@@@@@@k",
-            "k@@@@yyyyy@@@@@@@@@@wk",
-            ".k@@@@yyy@@@@@@@@@@@@k",
-            "..k@@@@@@@@@@@@@@@@kk.",
-            "...kk@@@@@@kkkkkkkk...",
-            ".....kkkkkk..........."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "w": "#8fe8ff",
-            "y": "#ffb030"
-          }
-        },
-        "dreadnought": {
-          "rows": [
-            "........kkkkkkkkkkkkkk........",
-            ".....kkk@@@@@@@@@@@@@@kkk.....",
-            "...kk@@@@@@@@@@@@@@@@@@@@kk...",
-            "..k@@@@@@@@dddddddd@@@@@@@@k..",
-            ".k@@@@@@dddddddddddddd@@@@@@k.",
-            ".k@@@@@dddddddyyddddddd@@@@@k.",
-            "k@@@@@@dddddyyyyyyddddd@@@@@@k",
-            ".k@@@@@dddddddyyddddddd@@@@@k.",
-            ".k@@@@@@dddddddddddddd@@@@@@k.",
-            "..k@@@@@@@@dddddddd@@@@@@@@k..",
-            "...kk@@@@@@@@@@@@@@@@@@@@kk...",
-            ".....kkk@@@@@@@@@@@@@@kkk.....",
-            "........kkkkkkkkkkkkkk........"
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "d": "#4a5263",
-            "y": "#ffb030"
-          }
-        }
       },
       "startingDesigns": {
         "scout": "Nantex Scout",
@@ -2068,6 +3032,506 @@
         "start": "The foundries never rest. Build, and conquer.",
         "victory": "Every world now hums with our droid foundries.",
         "defeat": "The hives of Geonosis are silent."
+      },
+      "art": {
+        "corvette": {
+          "center": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M16,60 C30,34 120,40 230,60"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull2",
+              "a": {
+                "d": "M50,58 C90,50 150,52 204,60"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "win",
+              "a": {
+                "cx": "130",
+                "cy": "60",
+                "rx": "10",
+                "ry": "6"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M40,48 L20,16 L80,42z"
+              }
+            }
+          ]
+        },
+        "frigate": {
+          "center": [
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "120",
+                "cy": "60",
+                "rx": "100",
+                "ry": "32"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M40,44 Q50,60 40,76"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M60,42 Q70,60 60,78"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M80,40 Q90,60 80,80"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M100,38 Q110,60 100,82"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M120,36 Q130,60 120,84"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M140,38 Q150,60 140,82"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M160,40 Q170,60 160,80"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M180,42 Q190,60 180,78"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M200,44 Q210,60 200,76"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "212",
+                "cy": "60",
+                "r": "2.5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "22",
+                "cy": "60",
+                "r": "5"
+              }
+            }
+          ],
+          "half": []
+        },
+        "transport": {
+          "center": [
+            {
+              "t": "circle",
+              "c": "hull",
+              "a": {
+                "cx": "120",
+                "cy": "60",
+                "r": "54"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "hull2",
+              "a": {
+                "cx": "120",
+                "cy": "60",
+                "r": "34"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M174,60 L154,60"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M166.8,87 L149.4,77"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M147,106.8 L137,89.4"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M120,114 L120,94"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M93,106.8 L103,89.4"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M73.2,87 L90.6,77"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M66,60 L86,60"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M73.2,33 L90.6,43"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M93,13.2 L103,30.6"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M120,6 L120,26"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M147,13.2 L137,30.6"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M166.8,33 L149.4,43"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "120",
+                "cy": "60",
+                "r": "8"
+              }
+            }
+          ],
+          "half": []
+        },
+        "cruiser": {
+          "center": [
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "80",
+                "cy": "60",
+                "rx": "60",
+                "ry": "26"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "170",
+                "cy": "60",
+                "rx": "50",
+                "ry": "20"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "110",
+                "y": "52",
+                "width": "40",
+                "height": "16",
+                "rx": "4"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "212",
+                "cy": "60",
+                "r": "2.5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "24",
+                "cy": "60",
+                "r": "5"
+              }
+            }
+          ],
+          "half": []
+        },
+        "battleship": {
+          "center": [
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "124",
+                "cy": "60",
+                "rx": "108",
+                "ry": "30"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "hull2",
+              "a": {
+                "cx": "60",
+                "cy": "60",
+                "r": "18"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "hull2",
+              "a": {
+                "cx": "110",
+                "cy": "60",
+                "r": "18"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "hull2",
+              "a": {
+                "cx": "160",
+                "cy": "60",
+                "r": "18"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "220",
+                "cy": "60",
+                "r": "2.5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "18",
+                "cy": "60",
+                "r": "6"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "60",
+                "cy": "30",
+                "rx": "20",
+                "ry": "10"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "110",
+                "cy": "30",
+                "rx": "20",
+                "ry": "10"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "160",
+                "cy": "30",
+                "rx": "20",
+                "ry": "10"
+              }
+            }
+          ]
+        },
+        "dreadnought": {
+          "center": [
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "165.7,55 194,60 165.7,65"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "160.2,80.1 179.9,94.1 153.7,88.2"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "139.3,97.6 142.9,115.2 128.9,100.6"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "111.1,100.6 97.1,115.2 100.7,97.6"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "86.3,88.2 60.1,94.1 79.8,80.1"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "74.3,65 46,60 74.3,55"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "79.8,39.9 60.1,25.9 86.3,31.8"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "100.7,22.4 97.1,4.8 111.1,19.4"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "128.9,19.4 142.9,4.8 139.3,22.4"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "153.7,31.8 179.9,25.9 160.2,39.9"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "120",
+                "cy": "60",
+                "rx": "50",
+                "ry": "46"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull2",
+              "a": {
+                "cx": "120",
+                "cy": "60",
+                "rx": "30",
+                "ry": "28"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "120",
+                "cy": "60",
+                "r": "9"
+              }
+            }
+          ],
+          "half": []
+        }
       }
     },
     "ursoni": {
@@ -2082,124 +3546,6 @@
         "cruiser": "Kashyyyk Cruiser",
         "battleship": "Wookiee Warship",
         "dreadnought": "Wookiee Flagship"
-      },
-      "sprites": {
-        "corvette": {
-          "rows": [
-            ".kk.kkk....",
-            "kddk@@@kkk.",
-            ".klllllllwk",
-            "kddk@@@kkk.",
-            ".kk.kkk...."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "d": "#6b4a2e",
-            "l": "#c8b49a",
-            "w": "#8fe8ff"
-          }
-        },
-        "frigate": {
-          "rows": [
-            ".kk...........",
-            "kddkkkkkkkkk..",
-            "kddd@@@@@@@@k.",
-            ".kllllllllllwk",
-            "kddd@@@@@@@@k.",
-            "kddkkkkkkkkk..",
-            ".kk..........."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "d": "#6b4a2e",
-            "l": "#c8b49a",
-            "w": "#8fe8ff"
-          }
-        },
-        "transport": {
-          "rows": [
-            ".kk..kkkk....",
-            "kddkk@@@@kkk.",
-            ".klllllllllwk",
-            "kddkk@@@@kkk.",
-            ".kk..kkkk...."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "d": "#6b4a2e",
-            "l": "#c8b49a",
-            "w": "#8fe8ff"
-          }
-        },
-        "cruiser": {
-          "rows": [
-            ".kk...............",
-            "kddkk..kkkkkk.....",
-            "kddddkk@@@@@@kkk..",
-            "kddllllllllllll@k.",
-            ".kkllllllllllllw@k",
-            "kddllllllllllll@k.",
-            "kddddkk@@@@@@kkk..",
-            "kddkk..kkkkkk.....",
-            ".kk..............."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "d": "#6b4a2e",
-            "l": "#c8b49a",
-            "w": "#8fe8ff"
-          }
-        },
-        "battleship": {
-          "rows": [
-            ".kk....................",
-            "kddkk.....kkkk.........",
-            "kddddkkkkkddddkkkkk....",
-            "kdddddd@@@dddd@@@@@kk..",
-            "kdddllllllllllllllll@k.",
-            ".kkkllllllllllllllllw@k",
-            "kdddllllllllllllllll@k.",
-            "kdddddd@@@dddd@@@@@kk..",
-            "kddddkkkkkddddkkkkk....",
-            "kddkk.....kkkk.........",
-            ".kk...................."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "d": "#6b4a2e",
-            "l": "#c8b49a",
-            "w": "#8fe8ff"
-          }
-        },
-        "dreadnought": {
-          "rows": [
-            ".kk..........................",
-            "kddkk........................",
-            "kddddkkk...kkkkkkkkkk........",
-            "kdddddddkkkdddddddd@@kkkk....",
-            "kdddddddd@@@@@@@@@@@@@@@@kk..",
-            ".kdddllllllllllllllllllll@@k.",
-            "..kkkllllllllllllllllllll@w@k",
-            ".kdddllllllllllllllllllll@@k.",
-            "kdddddddd@@@@@@@@@@@@@@@@kk..",
-            "kdddddddkkkdddddddd@@kkkk....",
-            "kddddkkk...kkkkkkkkkk........",
-            "kddkk........................",
-            ".kk.........................."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "d": "#6b4a2e",
-            "l": "#c8b49a",
-            "w": "#8fe8ff"
-          }
-        }
       },
       "startingDesigns": {
         "scout": "Wookiee Catamaran",
@@ -2236,6 +3582,426 @@
         "start": "Rrrraaaaugh! The Wookiees of Kashyyyk go to war.",
         "victory": "The forests of Kashyyyk sing of this victory.",
         "defeat": "Kashyyyk has fallen. The Wookiees are scattered."
+      },
+      "art": {
+        "corvette": {
+          "center": [
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "130",
+                "cy": "60",
+                "rx": "80",
+                "ry": "26"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "60",
+                "y": "54",
+                "width": "120",
+                "height": "12",
+                "rx": "6"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "200",
+                "cy": "60",
+                "r": "2.5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "52",
+                "cy": "60",
+                "r": "5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M40,46 L20,8 L64,16 L80,40z"
+              }
+            }
+          ]
+        },
+        "frigate": {
+          "center": [
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "80",
+                "y": "52",
+                "width": "60",
+                "height": "16",
+                "rx": "6"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "150",
+                "cy": "60",
+                "r": "2.5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "120",
+                "cy": "30",
+                "rx": "100",
+                "ry": "16"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "30",
+                "y": "26",
+                "width": "160",
+                "height": "8",
+                "rx": "4"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "22",
+                "cy": "30",
+                "r": "5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "212",
+                "cy": "30",
+                "r": "2.5"
+              }
+            }
+          ]
+        },
+        "transport": {
+          "center": [
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "120",
+                "cy": "60",
+                "rx": "100",
+                "ry": "40"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M50,28 Q56,60 50,92"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M72,28 Q78,60 72,92"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M94,28 Q100,60 94,92"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M116,28 Q122,60 116,92"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M138,28 Q144,60 138,92"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M160,28 Q166,60 160,92"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M182,28 Q188,60 182,92"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "208",
+                "cy": "60",
+                "r": "2.5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "24",
+                "cy": "60",
+                "r": "6"
+              }
+            }
+          ],
+          "half": []
+        },
+        "cruiser": {
+          "center": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M20,50 C80,40 180,40 230,60 C180,80 80,80 20,70z"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "50",
+                "y": "54",
+                "width": "140",
+                "height": "12",
+                "rx": "6"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "214",
+                "cy": "60",
+                "r": "2.5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "18",
+                "cy": "60",
+                "r": "5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M50,46 L40,14 L80,24 L90,44z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M120,44 L118,24 L150,30 L156,44z"
+              }
+            }
+          ]
+        },
+        "battleship": {
+          "center": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M20,30 C100,30 200,44 234,60 C200,76 100,90 20,90z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull2",
+              "a": {
+                "d": "M40,48 L200,58 L200,62 L40,72z"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "218",
+                "cy": "60",
+                "r": "2.5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "16",
+                "cy": "50",
+                "r": "5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "16",
+                "cy": "70",
+                "r": "5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M60,32 L50,6 L74,4 L90,30z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull2",
+              "a": {
+                "d": "M66,12 L44,2"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M120,36 L118,14 L140,14 L150,38z"
+              }
+            }
+          ]
+        },
+        "dreadnought": {
+          "center": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M10,26 C100,20 210,40 236,60 C210,80 100,100 10,94z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull2",
+              "a": {
+                "d": "M30,44 L210,58 L210,62 L30,76z"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "222",
+                "cy": "60",
+                "r": "2.5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "8",
+                "cy": "40",
+                "r": "4"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "8",
+                "cy": "50",
+                "r": "4"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "8",
+                "cy": "60",
+                "r": "4"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "8",
+                "cy": "70",
+                "r": "4"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "8",
+                "cy": "80",
+                "r": "4"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M40,28 L30,2 L60,2 L74,30z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M90,27 L80,4 L110,4 L124,29z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M140,26 L130,6 L160,6 L174,28z"
+              }
+            }
+          ]
+        }
       }
     },
     "aviari": {
@@ -2250,130 +4016,6 @@
         "cruiser": "Kaloth Battlecruiser",
         "battleship": "Hutt Dreadnaught",
         "dreadnought": "Hutt Flagship"
-      },
-      "sprites": {
-        "corvette": {
-          "rows": [
-            ".kkkkkkk....",
-            "ke@@@@@@kkk.",
-            "ke@dddd@yywk",
-            "ke@@@@@@kkk.",
-            ".kkkkkkk...."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "d": "#5a5230",
-            "w": "#8fe8ff",
-            "e": "#ff9a3c",
-            "y": "#d4b44a"
-          }
-        },
-        "frigate": {
-          "rows": [
-            "...kkkkkk.....",
-            ".kk@@@@@@kkk..",
-            "ke@@@ddd@@@yk.",
-            "ke@@ddddd@yywk",
-            "ke@@@ddd@@@yk.",
-            ".kk@@@@@@kkk..",
-            "...kkkkkk....."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "d": "#5a5230",
-            "w": "#8fe8ff",
-            "e": "#ff9a3c",
-            "y": "#d4b44a"
-          }
-        },
-        "transport": {
-          "rows": [
-            ".kkkkkkkk....",
-            "ke@@@@@@@kkk.",
-            "ke@ddddd@yywk",
-            "ke@@@@@@@kkk.",
-            ".kkkkkkkk...."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "d": "#5a5230",
-            "w": "#8fe8ff",
-            "e": "#ff9a3c",
-            "y": "#d4b44a"
-          }
-        },
-        "cruiser": {
-          "rows": [
-            ".....kkkkkk.......",
-            "...kk@@@@@@kk.....",
-            ".kk@@@@@@@@@@kkkk.",
-            "ke@@@dddddd@@yyyyk",
-            "ke@@ddddddd@@yyywk",
-            "ke@@@dddddd@@yyyyk",
-            ".kk@@@@@@@@@@kkkk.",
-            "...kk@@@@@@kk.....",
-            ".....kkkkkk......."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "d": "#5a5230",
-            "w": "#8fe8ff",
-            "e": "#ff9a3c",
-            "y": "#d4b44a"
-          }
-        },
-        "battleship": {
-          "rows": [
-            "....kkkkkkkkk..........",
-            "...kyyyyy@@@@kkk.......",
-            ".kkk@@@@@@@@@@@@k......",
-            "kee@@@@@@@@@@@@@@kkkkk.",
-            "kee@@@dddddddd@@@yyyyyk",
-            "kee@@dddddddddd@yyyyywk",
-            "kee@@@dddddddd@@@yyyyyk",
-            "kee@@@@@@@@@@@@@@kkkkk.",
-            ".kkk@@@@@@@@@@@@k......",
-            "...kyyyyy@@@@kkk.......",
-            "....kkkkkkkkk.........."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "d": "#5a5230",
-            "w": "#8fe8ff",
-            "e": "#ff9a3c",
-            "y": "#d4b44a"
-          }
-        },
-        "dreadnought": {
-          "rows": [
-            ".....kkkkkkkkk...............",
-            "....kyyyyyy@@@kkkkk..........",
-            "....kkyyyyy@@@@@@@@kk........",
-            ".kkk@@@@@@@@@@@@@@@@@k.kkk...",
-            "kee@@@@@@ddddddd@@@@@@kyyykk.",
-            "kee@@@@ddddddddddd@@@yyyyyyyk",
-            "kee@@@dddddddddddd@@yyyyyyywk",
-            "kee@@@@ddddddddddd@@@yyyyyyyk",
-            "kee@@@@@@ddddddd@@@@@@kyyykk.",
-            ".kkk@@@@@@@@@@@@@@@@@k.kkk...",
-            "....kkyyyyy@@@@@@@@kk........",
-            "....kyyyyyy@@@kkkkk..........",
-            ".....kkkkkkkkk..............."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "d": "#5a5230",
-            "w": "#8fe8ff",
-            "e": "#ff9a3c",
-            "y": "#d4b44a"
-          }
-        }
       },
       "startingDesigns": {
         "scout": "Smuggler's Freighter",
@@ -2413,6 +4055,365 @@
         "start": "Every route in the galaxy pays tribute to the Hutts.",
         "victory": "The galaxy's spice, credits and secrets flow to Nal Hutta.",
         "defeat": "The cartels are broken. The Hutts' palaces stand empty."
+      },
+      "art": {
+        "corvette": {
+          "center": [
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "110",
+                "cy": "60",
+                "rx": "80",
+                "ry": "30"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull2",
+              "a": {
+                "cx": "196",
+                "cy": "60",
+                "rx": "26",
+                "ry": "16"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "212",
+                "cy": "60",
+                "r": "2.5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "30",
+                "cy": "60",
+                "r": "6"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "accentline",
+              "a": {
+                "cx": "100",
+                "cy": "60",
+                "rx": "40",
+                "ry": "14"
+              }
+            }
+          ],
+          "half": []
+        },
+        "frigate": {
+          "center": [
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "100",
+                "cy": "60",
+                "rx": "80",
+                "ry": "26"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "hull2",
+              "a": {
+                "points": "170,52 234,60 170,68"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "186",
+                "cy": "60",
+                "r": "2.5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "22",
+                "cy": "60",
+                "r": "5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M60,38 L50,16 L90,30z"
+              }
+            }
+          ]
+        },
+        "transport": {
+          "center": [
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "100",
+                "cy": "60",
+                "rx": "80",
+                "ry": "46"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull2",
+              "a": {
+                "cx": "96",
+                "cy": "60",
+                "rx": "46",
+                "ry": "26"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M160,38 C200,40 230,50 234,60 C230,70 200,80 160,82z"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "218",
+                "cy": "60",
+                "r": "3.5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "22",
+                "cy": "60",
+                "r": "7"
+              }
+            }
+          ],
+          "half": []
+        },
+        "cruiser": {
+          "center": [
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "110",
+                "cy": "60",
+                "rx": "90",
+                "ry": "40"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull2",
+              "a": {
+                "cx": "110",
+                "cy": "60",
+                "rx": "50",
+                "ry": "20"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "200",
+                "cy": "60",
+                "r": "2.5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "24",
+                "cy": "60",
+                "r": "6"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M150,32 L226,26 L220,38 L160,44z"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "accent",
+              "a": {
+                "cx": "80",
+                "cy": "24",
+                "rx": "24",
+                "ry": "8"
+              }
+            }
+          ]
+        },
+        "battleship": {
+          "center": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M10,40 C80,24 200,30 236,60 C200,90 80,96 10,80z"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull2",
+              "a": {
+                "cx": "120",
+                "cy": "60",
+                "rx": "50",
+                "ry": "18"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "220",
+                "cy": "60",
+                "r": "2.5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "10",
+                "cy": "60",
+                "r": "6"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "circle",
+              "c": "accent",
+              "a": {
+                "cx": "80",
+                "cy": "34",
+                "r": "9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "accent",
+              "a": {
+                "cx": "140",
+                "cy": "36",
+                "r": "7"
+              }
+            }
+          ]
+        },
+        "dreadnought": {
+          "center": [
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "20",
+                "y": "26",
+                "width": "180",
+                "height": "68",
+                "rx": "30"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M190,36 L236,60 L190,84z"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull2",
+              "a": {
+                "cx": "110",
+                "cy": "60",
+                "rx": "60",
+                "ry": "18"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "accent",
+              "a": {
+                "cx": "110",
+                "cy": "60",
+                "r": "14"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "222",
+                "cy": "60",
+                "r": "2.5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "16",
+                "cy": "60",
+                "r": "7"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "circle",
+              "c": "accent",
+              "a": {
+                "cx": "60",
+                "cy": "36",
+                "r": "10"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "accent",
+              "a": {
+                "cx": "160",
+                "cy": "38",
+                "r": "9"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M40,30 h140"
+              }
+            }
+          ]
+        }
       }
     },
     "mekkan": {
@@ -2427,117 +4428,6 @@
         "cruiser": "Recusant Destroyer",
         "battleship": "Providence Carrier",
         "dreadnought": "Lucrehulk Battleship"
-      },
-      "sprites": {
-        "corvette": {
-          "rows": [
-            ".kkkkkkk.",
-            "k@@@@@w@k",
-            ".kkkkkkk.",
-            "k@@@@@w@k",
-            ".kkkkkkk."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "w": "#8fe8ff"
-          }
-        },
-        "frigate": {
-          "rows": [
-            ".........kk...",
-            ".kkkkkkkk@@kk.",
-            "kelllllll@@@lk",
-            "kellllllll@@@k",
-            "kelllllll@@@lk",
-            ".kkkkkkkk@@kk.",
-            ".........kk..."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "l": "#c8b896",
-            "e": "#ff9a3c"
-          }
-        },
-        "transport": {
-          "rows": [
-            "...kkkk......",
-            ".kk@@@@kkkkk.",
-            "klllllllllllk",
-            "klllllllllllk",
-            "klllllllllllk",
-            ".kk@@@@kkkkk.",
-            "...kkkk......"
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "l": "#c8b896"
-          }
-        },
-        "cruiser": {
-          "rows": [
-            "...........kk.....",
-            "....kkkkkkk@@kk...",
-            ".kkk@@@@@@kk@@@kk.",
-            "kell@@@@@@ll@@@@@k",
-            "kelllllllllll@@@@k",
-            "kell@@@@@@ll@@@@@k",
-            ".kkk@@@@@@kk@@@kk.",
-            "....kkkkkkk@@kk...",
-            "...........kk....."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "l": "#c8b896",
-            "e": "#ff9a3c"
-          }
-        },
-        "battleship": {
-          "rows": [
-            "...............k......",
-            "..............k@kk....",
-            ".....kkkkkkkk.k@@@kk..",
-            ".kkkk@@@@@@@@kk@@@@@k.",
-            "keell@@@@@@@@lll@@@@@k",
-            "keelllllllllllll@@@@@k",
-            "keell@@@@@@@@lll@@@@@k",
-            ".kkkk@@@@@@@@kk@@@@@k.",
-            ".....kkkkkkkk.k@@@kk..",
-            "..............k@kk....",
-            "...............k......"
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "l": "#c8b896",
-            "e": "#ff9a3c"
-          }
-        },
-        "dreadnought": {
-          "rows": [
-            "........kkkkkkkkkkkkkk.......",
-            ".....kkkllllllllllllllkkk....",
-            "...kkllllllllllllllllllllkk..",
-            "..kllllllllkkkkkkkkllllllllk.",
-            ".kllllllkkkkkkkkkkkkkkllllllk",
-            ".klllllk..k@@@@@@@@k..kkkkkk.",
-            "kllllllk.k@@@@@@@@@@k........",
-            ".klllllk..k@@@@@@@@k..kkkkkk.",
-            ".kllllllkkkkkkkkkkkkkkllllllk",
-            "..kllllllllkkkkkkkkllllllllk.",
-            "...kkllllllllllllllllllllkk..",
-            ".....kkkllllllllllllllkkk....",
-            "........kkkkkkkkkkkkkk......."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "l": "#c8b896"
-          }
-        }
       },
       "startingDesigns": {
         "scout": "Droid Tri-Fighter",
@@ -2577,6 +4467,376 @@
         "start": "Roger, roger. The droid armies are activated.",
         "victory": "The Confederacy of Independent Systems rules the galaxy.",
         "defeat": "Shutdown order received. The droid armies are deactivated."
+      },
+      "art": {
+        "corvette": {
+          "center": [],
+          "half": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M30,14 L170,24 L214,34 L170,44 L30,54 L54,34z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M80,16 L100,0 L120,2 L110,20z"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "186",
+                "cy": "34",
+                "r": "3"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "34",
+                "cy": "34",
+                "r": "5"
+              }
+            }
+          ]
+        },
+        "frigate": {
+          "center": [
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "16",
+                "y": "50",
+                "width": "170",
+                "height": "20",
+                "rx": "4"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M150,8 L214,46 L214,74 L150,112 L172,60z"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "12",
+                "cy": "60",
+                "r": "6"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M20,60 h180"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "50",
+                "y": "40",
+                "width": "60",
+                "height": "10",
+                "rx": "2"
+              }
+            }
+          ]
+        },
+        "transport": {
+          "center": [
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "30",
+                "y": "46",
+                "width": "180",
+                "height": "28",
+                "rx": "12"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "210",
+                "cy": "60",
+                "rx": "18",
+                "ry": "14"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "220",
+                "cy": "60",
+                "r": "2.5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M90,46 L80,4 L140,4 L150,46z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M86,20 h60"
+              }
+            }
+          ]
+        },
+        "cruiser": {
+          "center": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M10,52 L200,54 L236,46 L226,60 L236,74 L200,66 L10,68z"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "60",
+                "y": "46",
+                "width": "60",
+                "height": "28",
+                "rx": "4"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "8",
+                "cy": "60",
+                "r": "5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M20,56 h170"
+              }
+            }
+          ]
+        },
+        "battleship": {
+          "center": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M10,40 L190,40 C220,40 236,50 236,56 L210,60 L236,64 C236,70 220,80 190,80 L10,80z"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "40",
+                "y": "50",
+                "width": "120",
+                "height": "20",
+                "rx": "6"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "8",
+                "cy": "48",
+                "r": "5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "8",
+                "cy": "72",
+                "r": "5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "160",
+                "cy": "60",
+                "r": "2.5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "60",
+                "y": "30",
+                "width": "50",
+                "height": "10",
+                "rx": "3"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M20,46 h170"
+              }
+            }
+          ]
+        },
+        "dreadnought": {
+          "center": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M161.2,90.7 A58,58 0 1 1 161.2,29.3 L142.5,40.9 A36,36 0 1 0 142.5,79.1z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M161.2,90.7 L204,86 L204,74 L142.5,79.1z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M161.2,29.3 L204,34 L204,46 L142.5,40.9z"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "line",
+              "a": {
+                "cx": "112",
+                "cy": "60",
+                "r": "47",
+                "fill": "none",
+                "stroke-dasharray": "3 4"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "accentline",
+              "a": {
+                "cx": "112",
+                "cy": "60",
+                "r": "55",
+                "fill": "none",
+                "stroke-dasharray": "60 400"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "hull2",
+              "a": {
+                "cx": "112",
+                "cy": "60",
+                "r": "22"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "line",
+              "a": {
+                "cx": "112",
+                "cy": "60",
+                "r": "14",
+                "fill": "none"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "120",
+                "cy": "60",
+                "r": "2.5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "52",
+                "cy": "44",
+                "r": "3"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "52",
+                "cy": "52",
+                "r": "3"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "52",
+                "cy": "60",
+                "r": "3"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "52",
+                "cy": "68",
+                "r": "3"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "52",
+                "cy": "76",
+                "r": "3"
+              }
+            }
+          ],
+          "half": []
+        }
       }
     },
     "psyrrh": {
@@ -2591,118 +4851,6 @@
         "cruiser": "Chiss Cruiser",
         "battleship": "Chiss Heavy Cruiser",
         "dreadnought": "Chiss Star Destroyer"
-      },
-      "sprites": {
-        "corvette": {
-          "rows": [
-            ".kk.....",
-            "k@@kkkk.",
-            ".kkkddwk",
-            "k@@kkkk.",
-            ".kk....."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "d": "#4a5263",
-            "w": "#ff5040"
-          }
-        },
-        "frigate": {
-          "rows": [
-            ".kkk........",
-            "k@@@kkk.k...",
-            ".kkk@@@kdkk.",
-            "....kkdddwdk",
-            ".kkk@@@kdkk.",
-            "k@@@kkk.k...",
-            ".kkk........"
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "d": "#4a5263",
-            "w": "#ff5040"
-          }
-        },
-        "transport": {
-          "rows": [
-            ".k.k..........",
-            "kwk@kkkkkkkkk.",
-            "kwl@@@@@@@@llk",
-            "kwk@kkkkkkkkk.",
-            ".k.k.........."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "l": "#b8c8e8",
-            "w": "#ff5040"
-          }
-        },
-        "cruiser": {
-          "rows": [
-            "..k................",
-            ".k@kk..............",
-            ".kk@@k.............",
-            "kwllllkkkkkkkkkkkk.",
-            "kwl@@@@@@@@@@@@@llk",
-            "kwllllkkkkkkkkkkkk.",
-            ".kk@@k.............",
-            ".k@kk..............",
-            "..k................"
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "l": "#b8c8e8",
-            "w": "#ff5040"
-          }
-        },
-        "battleship": {
-          "rows": [
-            "..kk....................",
-            ".k@@kk..................",
-            ".kk@@@kk................",
-            "kwkk@@@@kkk.............",
-            "kwlllllllllkkkkkkkkkkkk.",
-            "kwll@@@@@@@@@@@@@@@@lllk",
-            "kwlllllllllkkkkkkkkkkkk.",
-            "kwkk@@@@kkk.............",
-            ".kk@@@kk................",
-            ".k@@kk..................",
-            "..kk...................."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "l": "#b8c8e8",
-            "w": "#ff5040"
-          }
-        },
-        "dreadnought": {
-          "rows": [
-            "..kk..........................",
-            ".k@@kk........................",
-            "..k@@@kk......................",
-            ".kkk@@@@kk....................",
-            "kwwkk@@@@@kkkkkk..............",
-            "kwwlllllllllllllkkkkkkkkkkkkk.",
-            "kwwll@@@@@@@@@@@@@@@@@@@@llllk",
-            "kwwlllllllllllllkkkkkkkkkkkkk.",
-            "kwwkk@@@@@kkkkkk..............",
-            ".kkk@@@@kk....................",
-            "..k@@@kk......................",
-            ".k@@kk........................",
-            "..kk.........................."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "l": "#b8c8e8",
-            "w": "#ff5040"
-          }
-        }
       },
       "startingDesigns": {
         "scout": "Clawcraft Scout",
@@ -2742,6 +4890,329 @@
         "start": "To defeat an enemy you must know them. The Ascendancy watches.",
         "victory": "The Ascendancy's order now extends far beyond the Chaos.",
         "defeat": "The Ascendancy has fallen. The Nine Families are no more."
+      },
+      "art": {
+        "corvette": {
+          "center": [
+            {
+              "t": "circle",
+              "c": "hull2",
+              "a": {
+                "cx": "150",
+                "cy": "60",
+                "r": "22"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "160",
+                "cy": "60",
+                "r": "5"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "110",
+                "y": "56",
+                "width": "30",
+                "height": "8",
+                "rx": "3"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "104",
+                "cy": "60",
+                "r": "5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M120,52 L60,6 L84,4 L150,44z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M60,6 L40,22 L56,26z"
+              }
+            }
+          ]
+        },
+        "frigate": {
+          "center": [
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "20,40 190,46 236,60 190,74 20,80"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "hull2",
+              "a": {
+                "points": "40,52 52,46 66,52 66,68 52,74 40,68"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "hull2",
+              "a": {
+                "points": "74,52 86,46 100,52 100,68 86,74 74,68"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "hull2",
+              "a": {
+                "points": "108,52 120,46 134,52 134,68 120,74 108,68"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "hull2",
+              "a": {
+                "points": "142,52 154,46 168,52 168,68 154,74 142,68"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "hull2",
+              "a": {
+                "points": "176,52 188,46 202,52 202,68 188,74 176,68"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "16",
+                "cy": "60",
+                "r": "5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M30,40 L20,14 L60,30z"
+              }
+            }
+          ]
+        },
+        "transport": {
+          "center": [
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "30,40 220,60 30,80"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "26",
+                "cy": "60",
+                "r": "5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "50",
+                "y": "24",
+                "width": "80",
+                "height": "14",
+                "rx": "6"
+              }
+            }
+          ]
+        },
+        "cruiser": {
+          "center": [
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "20,30 236,60 20,90"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "hull2",
+              "a": {
+                "points": "40,50 180,60 40,70"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "14",
+                "cy": "60",
+                "r": "5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M40,34 L20,4 L90,26z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "accentline",
+              "a": {
+                "d": "M20,30 L236,60"
+              }
+            }
+          ]
+        },
+        "battleship": {
+          "center": [
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "14,22 120,30 238,60 120,90 14,98"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "hull2",
+              "a": {
+                "points": "30,46 200,60 30,74"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "10",
+                "cy": "50",
+                "r": "5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "10",
+                "cy": "70",
+                "r": "5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M40,26 L24,2 L80,22z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M100,30 L90,10 L130,28z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "accentline",
+              "a": {
+                "d": "M14,22 L120,30 L238,60"
+              }
+            }
+          ]
+        },
+        "dreadnought": {
+          "center": [
+            {
+              "t": "polygon",
+              "c": "hull",
+              "a": {
+                "points": "10,14 238,60 10,106"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "hull2",
+              "a": {
+                "points": "20,14 56,20 56,100 20,106"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "hull2",
+              "a": {
+                "points": "56,22 92,28 92,92 56,98"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "hull2",
+              "a": {
+                "points": "92,30 128,36 128,84 92,90"
+              }
+            },
+            {
+              "t": "polygon",
+              "c": "hull2",
+              "a": {
+                "points": "128,38 164,44 164,76 128,82"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "8",
+                "cy": "60",
+                "r": "6"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M30,18 L10,0 L80,10z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "accentline",
+              "a": {
+                "d": "M10,14 L238,60"
+              }
+            }
+          ]
+        }
       }
     },
     "lithari": {
@@ -2756,87 +5227,6 @@
         "cruiser": "MC75 Cruiser",
         "battleship": "MC80 Star Cruiser",
         "dreadnought": "MC85 Star Cruiser"
-      },
-      "sprites": {
-        "transport": {
-          "rows": [
-            ".kkkkkkkkkkkk.",
-            "kel@@@@@@@lllk",
-            ".kkkkkkkkkkkk."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "l": "#c9d4e0",
-            "e": "#ff9a3c"
-          }
-        },
-        "cruiser": {
-          "rows": [
-            "....kk.kkkkk.kk....",
-            "...kllklllllkllk...",
-            ".kkklllllllllllkk..",
-            "kel@@@@@@@@@@@@@lk.",
-            "kel@@@@@@@@@@@@@wlk",
-            "kel@@@@@@@@@@@@@lk.",
-            ".kkklllllllllllkk..",
-            "...kllklllllkllk...",
-            "....kk.kkkkk.kk...."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "l": "#c9d4e0",
-            "w": "#8fe8ff",
-            "e": "#ff9a3c"
-          }
-        },
-        "battleship": {
-          "rows": [
-            "....kkk.kkk..kkk.kkk....",
-            "...klllklllkklllklllk...",
-            ".k.kkllllllllllllllkk...",
-            "kekl@@@@@@@@@@@@@@@@lk..",
-            "kell@@@@@@@@@@@@@@@@llk.",
-            "kell@@@@@@@@@@@@@@@@lwlk",
-            "kell@@@@@@@@@@@@@@@@llk.",
-            "kekl@@@@@@@@@@@@@@@@lk..",
-            ".k.kkllllllllllllllkk...",
-            "...klllklllkklllklllk...",
-            "....kkk.kkk..kkk.kkk...."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "l": "#c9d4e0",
-            "w": "#8fe8ff",
-            "e": "#ff9a3c"
-          }
-        },
-        "dreadnought": {
-          "rows": [
-            ".....kkkk..kkk..kkk..kkkk.....",
-            "....kllllkklllkklllkkllllk....",
-            "....kllllllllllllllllllllk....",
-            ".kkkkllllllllllllllllllllkk...",
-            "keell@@@@@@@@@@@@@@@@@@@@llk..",
-            "keell@@@@@@@@@@@@@@@@@@@@lllk.",
-            "keell@@@@@@@@@@@@@@@@@@@@llwlk",
-            "keell@@@@@@@@@@@@@@@@@@@@lllk.",
-            "keell@@@@@@@@@@@@@@@@@@@@llk..",
-            ".kkkkllllllllllllllllllllkk...",
-            "....kllllllllllllllllllllk....",
-            "....kllllkklllkklllkkllllk....",
-            ".....kkkk..kkk..kkk..kkkk....."
-          ],
-          "palette": {
-            "@": "empire",
-            "k": "#06080f",
-            "l": "#c9d4e0",
-            "w": "#8fe8ff",
-            "e": "#ff9a3c"
-          }
-        }
       },
       "startingDesigns": {
         "scout": "X-wing Scout",
@@ -2878,6 +5268,1391 @@
         "start": "Rebellions are built on hope. May the Force be with you.",
         "victory": "The Empire is defeated. The galaxy is free.",
         "defeat": "The Rebellion is crushed. But hope never truly dies."
+      },
+      "art": {
+        "corvette": {
+          "center": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M20,22 L86,32 L86,88 L20,98 Q14,60 20,22z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M30,30 L80,36 M30,90 L80,84 M40,40 v40 M60,40 v40"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "82",
+                "y": "48",
+                "width": "114",
+                "height": "24",
+                "rx": "7"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M90,54 h100 M90,66 h100"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "120",
+                "y": "44",
+                "width": "30",
+                "height": "32",
+                "rx": "4"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M190,28 L224,33 L224,87 L190,92 Q183,60 190,28z"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "accent",
+              "a": {
+                "x": "196",
+                "y": "34",
+                "width": "6",
+                "height": "52"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "accent",
+              "a": {
+                "x": "206",
+                "y": "35",
+                "width": "3",
+                "height": "50"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "218",
+                "cy": "60",
+                "r": "2.4"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "19",
+                "cy": "30",
+                "r": "2.6"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "19",
+                "cy": "36",
+                "r": "2.6"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "19",
+                "cy": "42",
+                "r": "2.6"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "19",
+                "cy": "48",
+                "r": "2.6"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "19",
+                "cy": "54",
+                "r": "2.6"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "19",
+                "cy": "60",
+                "r": "2.6"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "19",
+                "cy": "66",
+                "r": "2.6"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "19",
+                "cy": "72",
+                "r": "2.6"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "19",
+                "cy": "78",
+                "r": "2.6"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "19",
+                "cy": "84",
+                "r": "2.6"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "19",
+                "cy": "90",
+                "r": "2.6"
+              }
+            }
+          ],
+          "half": []
+        },
+        "frigate": {
+          "center": [
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "10",
+                "y": "38",
+                "width": "50",
+                "height": "44",
+                "rx": "4"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "56",
+                "y": "55",
+                "width": "70",
+                "height": "10",
+                "rx": "2"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M120,26 L226,40 L226,80 L120,94z"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "accent",
+              "a": {
+                "x": "126",
+                "y": "30",
+                "width": "6",
+                "height": "60",
+                "rx": "0"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "9",
+                "cy": "44",
+                "r": "3"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "9",
+                "cy": "52",
+                "r": "3"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "9",
+                "cy": "60",
+                "r": "3"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "9",
+                "cy": "68",
+                "r": "3"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "9",
+                "cy": "76",
+                "r": "3"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "214",
+                "cy": "60",
+                "r": "2.5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M130,36 L220,46"
+              }
+            }
+          ]
+        },
+        "transport": {
+          "center": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M20,60 C40,28 180,24 230,60"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull2",
+              "a": {
+                "x": "50",
+                "y": "54",
+                "width": "150",
+                "height": "12",
+                "rx": "3"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "60",
+                "y": "46",
+                "width": "18",
+                "height": "8",
+                "rx": "2"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "86",
+                "y": "46",
+                "width": "18",
+                "height": "8",
+                "rx": "2"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "112",
+                "y": "46",
+                "width": "18",
+                "height": "8",
+                "rx": "2"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "138",
+                "y": "46",
+                "width": "18",
+                "height": "8",
+                "rx": "2"
+              }
+            },
+            {
+              "t": "rect",
+              "c": "hull",
+              "a": {
+                "x": "164",
+                "y": "46",
+                "width": "18",
+                "height": "8",
+                "rx": "2"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-orange",
+              "a": {
+                "cx": "18",
+                "cy": "60",
+                "r": "6"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "220",
+                "cy": "60",
+                "r": "2.5"
+              }
+            }
+          ],
+          "half": []
+        },
+        "cruiser": {
+          "center": [
+            {
+              "t": "path",
+              "c": "hull",
+              "a": {
+                "d": "M20,30 C80,22 170,30 230,60 C170,90 80,98 20,90 Q10,60 20,30z"
+              }
+            },
+            {
+              "t": "path",
+              "c": "hull2",
+              "a": {
+                "d": "M40,50 C100,46 170,50 210,60 C170,70 100,74 40,70z"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "218",
+                "cy": "60",
+                "r": "2.5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "16",
+                "cy": "46",
+                "r": "5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "16",
+                "cy": "74",
+                "r": "5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "accentline",
+              "a": {
+                "d": "M30,34 C90,26 170,34 220,56"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "50",
+                "cy": "38",
+                "r": "1.2"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "72",
+                "cy": "39",
+                "r": "1.2"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "94",
+                "cy": "40",
+                "r": "1.2"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "116",
+                "cy": "41",
+                "r": "1.2"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "138",
+                "cy": "42",
+                "r": "1.2"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "160",
+                "cy": "43",
+                "r": "1.2"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "182",
+                "cy": "44",
+                "r": "1.2"
+              }
+            }
+          ]
+        },
+        "battleship": {
+          "center": [
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "122",
+                "cy": "60",
+                "rx": "112",
+                "ry": "40"
+              }
+            },
+            {
+              "t": "path",
+              "c": "line",
+              "a": {
+                "d": "M16,60 L234,60 M30,48 Q122,36 214,48 M30,72 Q122,84 214,72"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull2",
+              "a": {
+                "cx": "170",
+                "cy": "60",
+                "rx": "28",
+                "ry": "14"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "214",
+                "cy": "60",
+                "r": "3"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "glow-blue",
+              "a": {
+                "cx": "12",
+                "cy": "52",
+                "rx": "4",
+                "ry": "5"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "glow-blue",
+              "a": {
+                "cx": "12",
+                "cy": "68",
+                "rx": "4",
+                "ry": "5"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "glow-blue",
+              "a": {
+                "cx": "10",
+                "cy": "60",
+                "rx": "4",
+                "ry": "5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "30",
+                "cy": "37.2",
+                "rx": "9",
+                "ry": "6"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "48",
+                "cy": "30",
+                "rx": "9",
+                "ry": "6"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "66",
+                "cy": "25.4",
+                "rx": "9",
+                "ry": "6"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "84",
+                "cy": "22.4",
+                "rx": "9",
+                "ry": "6"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "102",
+                "cy": "20.6",
+                "rx": "9",
+                "ry": "6"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "120",
+                "cy": "20",
+                "rx": "9",
+                "ry": "6"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "138",
+                "cy": "20.4",
+                "rx": "9",
+                "ry": "6"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "156",
+                "cy": "21.9",
+                "rx": "9",
+                "ry": "6"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "174",
+                "cy": "24.6",
+                "rx": "9",
+                "ry": "6"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "192",
+                "cy": "28.8",
+                "rx": "9",
+                "ry": "6"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "210",
+                "cy": "35.3",
+                "rx": "9",
+                "ry": "6"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "40",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "40",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "47",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "47",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "54",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "54",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "61",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "61",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "68",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "68",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "75",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "75",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "82",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "82",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "89",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "89",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "96",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "96",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "103",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "103",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "110",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "110",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "117",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "117",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "124",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "124",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "131",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "131",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "138",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "138",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "145",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "145",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "152",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "152",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "159",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "159",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "166",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "166",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "173",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "173",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "180",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "180",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "187",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "187",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "194",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "194",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "201",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "201",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "208",
+                "cy": "44",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "208",
+                "cy": "50",
+                "r": "0.9"
+              }
+            },
+            {
+              "t": "path",
+              "c": "accentline",
+              "a": {
+                "d": "M30,46 Q122,26 214,46"
+              }
+            }
+          ]
+        },
+        "dreadnought": {
+          "center": [
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "122",
+                "cy": "60",
+                "rx": "116",
+                "ry": "34"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull2",
+              "a": {
+                "cx": "160",
+                "cy": "60",
+                "rx": "60",
+                "ry": "14"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "230",
+                "cy": "60",
+                "r": "2.5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "8",
+                "cy": "48",
+                "r": "3.5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "8",
+                "cy": "56",
+                "r": "3.5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "8",
+                "cy": "64",
+                "r": "3.5"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "glow-blue",
+              "a": {
+                "cx": "8",
+                "cy": "72",
+                "r": "3.5"
+              }
+            }
+          ],
+          "half": [
+            {
+              "t": "path",
+              "c": "accentline",
+              "a": {
+                "d": "M20,44 Q122,18 228,48"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "30",
+                "cy": "40",
+                "r": "1"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "42",
+                "cy": "38.4",
+                "r": "1"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "54",
+                "cy": "36.9",
+                "r": "1"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "66",
+                "cy": "35.6",
+                "r": "1"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "78",
+                "cy": "34.3",
+                "r": "1"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "90",
+                "cy": "33.3",
+                "r": "1"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "102",
+                "cy": "32.6",
+                "r": "1"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "114",
+                "cy": "32.2",
+                "r": "1"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "126",
+                "cy": "32",
+                "r": "1"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "138",
+                "cy": "32.2",
+                "r": "1"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "150",
+                "cy": "32.6",
+                "r": "1"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "162",
+                "cy": "33.3",
+                "r": "1"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "174",
+                "cy": "34.3",
+                "r": "1"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "186",
+                "cy": "35.6",
+                "r": "1"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "198",
+                "cy": "36.9",
+                "r": "1"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "210",
+                "cy": "38.4",
+                "r": "1"
+              }
+            },
+            {
+              "t": "circle",
+              "c": "win",
+              "a": {
+                "cx": "222",
+                "cy": "40",
+                "r": "1"
+              }
+            },
+            {
+              "t": "ellipse",
+              "c": "hull",
+              "a": {
+                "cx": "90",
+                "cy": "28",
+                "rx": "22",
+                "ry": "6"
+              }
+            }
+          ]
+        }
       }
     }
   }

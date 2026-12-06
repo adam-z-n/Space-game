@@ -219,7 +219,7 @@ async function showSetup(message?: string): Promise<void> {
     h(
       "div",
       { className: "setup" },
-      h("div", { className: "title-art" }, spriteIcon(pack, "dreadnought", pack.presentation.colors.accent, 4)),
+      h("div", { className: "title-art" }, spriteIcon(pack, "dreadnought", pack.presentation.colors.accent, 4, false, pack.empires[0]?.species)),
       h("h1", { textContent: "Space 4X" }),
       h("p", { className: "version" }, `Version ${APP_VERSION}`),
       ARCHIVE

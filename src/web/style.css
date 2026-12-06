@@ -1308,3 +1308,16 @@ svg.sprite.dim {
   font-style: italic;
   color: var(--faction, var(--accent));
 }
+
+/* Vector ships (Star Trek and Star Wars factions): flat silhouettes in the faction colour. */
+.ship-art .sa-hull { fill: color-mix(in srgb, var(--fc) 62%, #1c2029); stroke: #000a; stroke-width: 0.8px; vector-effect: non-scaling-stroke; }
+.ship-art .sa-hull2 { fill: color-mix(in srgb, var(--fc) 34%, #11141a); stroke: #0008; stroke-width: 0.6px; vector-effect: non-scaling-stroke; }
+.ship-art .sa-line { fill: none; stroke: color-mix(in srgb, var(--fc) 50%, #ffffff); stroke-width: 0.8; opacity: 0.5; }
+.ship-art .sa-accent { fill: #ffffffd0; }
+.ship-art .sa-accentline { fill: none; stroke: #ffffffb0; stroke-width: 1.4; }
+.ship-art .sa-win { fill: #ffffff; }
+.ship-art .sa-glow-blue { fill: #6fd8ff; }
+.ship-art .sa-glow-red { fill: #ff5a3c; }
+.ship-art .sa-glow-green { fill: #5fff7a; }
+.ship-art .sa-glow-orange { fill: #ffb060; }
+.sprite.art { overflow: visible; }

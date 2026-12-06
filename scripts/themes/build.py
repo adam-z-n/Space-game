@@ -5,6 +5,45 @@ import json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import shapes  # noqa: E402
+import vector_fleet  # noqa: E402
+import xml.etree.ElementTree as ET  # noqa: E402
+
+VECTOR = {"trek": vector_fleet.TREK, "starwars": vector_fleet.SW}
+ROLES = {"hull", "hull2", "line", "accent", "accentline", "win", "glow-blue", "glow-red", "glow-green", "glow-orange"}
+ATTRS = {"x", "y", "width", "height", "rx", "ry", "cx", "cy", "r", "d", "points", "fill", "stroke-dasharray"}
+
+
+def tidy(value):
+    """Round every number in an attribute to one decimal place."""
+    return re.sub(r"-?\d+\.\d+(?:e-?\d+)?", lambda m: f"{float(m.group(0)):.1f}".rstrip("0").rstrip("."), value)
+
+
+def vector_art(markup):
+    """A drawing (centre elements, then a <g> half and its mirrored copy) as content: {center, half}."""
+    root = ET.fromstring(f"<svg>{markup}</svg>")
+
+    def element(e):
+        role = e.get("class")
+        assert role in ROLES, role
+        attrs = {k: tidy(v) for k, v in e.attrib.items() if k != "class"}
+        assert set(attrs) <= ATTRS, attrs
+        return {"t": e.tag, "c": role, "a": attrs}
+
+    center, half, seen_half = [], [], False
+    for child in root:
+        if child.tag == "g":
+            if child.get("transform") is None and not seen_half:
+                half = [element(e) for e in child]
+                seen_half = True
+            continue
+        center.append(element(child))
+    return {"center": center, "half": half}
+
+
+def build_art(theme_id, factions):
+    for species, _, draw in VECTOR.get(theme_id, []):
+        factions[species]["art"] = {hull: vector_art(draw(hull)) for hull in shapes.HULLS}
+        factions[species].pop("sprites", None)  # the vector art replaces the pixel sprites
 
 pack = json.load(open("content/default/pack.json"))
 
@@ -111,6 +150,7 @@ def build(theme):
     }
     if "factions" in theme:
         skin["factions"] = build_factions(theme["factions"])
+        build_art(theme["id"], skin["factions"])
     open(f"content/themes/{theme['id']}.json", "w").write(json.dumps(skin, indent=2, ensure_ascii=False) + "\n")
     missing = {k: [i["id"] for i in pack[k] if i["id"] not in names.get(k, {})] for k in ("techs", "components", "buildings", "hulls", "startingDesigns", "species", "researchFields", "researchSchools", "planetTypes", "starTypes")}
     print(theme["id"], "systems", len(skin["systemNames"]), "officers", len(skin["officerNames"]), "missing", {k: v for k, v in missing.items() if v})
@@ -118,10 +158,9 @@ def build(theme):
 
 if __name__ == "__main__":
     import importlib.util
-    for path in [p for p in sys.argv[1:] if not p.endswith(("build.py", "shapes.py"))]:
-        if path.endswith("build.py"):
-            continue
+    for path in sys.argv[1:]:
         spec = importlib.util.spec_from_file_location("theme", path)
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
-        build(mod.THEME)
+        if hasattr(mod, "THEME"):  # helper modules (shapes, vector art) have none
+            build(mod.THEME)

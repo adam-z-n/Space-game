@@ -612,6 +612,20 @@ export const Sprite = z.object({
 });
 export type SpriteData = z.infer<typeof Sprite>;
 
+/** One shape of a vector ship: an SVG element with a paint role, numbers only (no markup, no styles). */
+const ArtElement = z.object({
+  t: z.enum(["path", "ellipse", "rect", "circle", "polygon"]),
+  c: z.enum(["hull", "hull2", "line", "accent", "accentline", "win", "glow-blue", "glow-red", "glow-green", "glow-orange"]),
+  a: z.partialRecord(
+    z.enum(["x", "y", "width", "height", "rx", "ry", "cx", "cy", "r", "d", "points", "fill", "stroke-dasharray"]),
+    z.string().regex(/^(none|[-0-9.,\sMLHVCSQTAZmlhvcsqtaz]*)$/),
+  ),
+});
+
+/** A vector ship, top-down with the bow to the right, in a 240 by 120 box: shapes on the centre line, and a top half mirrored below. */
+export const ShipArt = z.object({ center: z.array(ArtElement), half: z.array(ArtElement).default([]) });
+export type ShipArtData = z.infer<typeof ShipArt>;
+
 /**
  * One species' own flavour in a theme: its homeworld, ship class names and sprites, design and officer names, ranks,
  * leader title and greetings. Names and art only; the rules never read it except to name things.
@@ -623,6 +637,8 @@ export const Faction = z.object({
   hulls: z.record(z.string(), z.string().min(1)).default({}),
   /** Hull sprites by hull id; hulls without one use the theme's. */
   sprites: z.record(z.string(), Sprite).default({}),
+  /** Vector ships by hull id, drawn instead of sprites where present. */
+  art: z.record(z.string(), ShipArt).default({}),
   /** Starting design names by design id. */
   startingDesigns: z.record(z.string(), z.string().min(1)).default({}),
   /** AI design name templates by line ("#" is the mark number or warship name); missing lines use the pack's. */
@@ -1014,7 +1030,7 @@ export function factionIssues(pack: { factions: Record<string, FactionData>; spe
   const homes = new Set<string>();
   for (const [id, f] of Object.entries(pack.factions)) {
     if (!species.has(id)) out.push(`unknown species "${id}"`);
-    for (const hull of [...Object.keys(f.hulls), ...Object.keys(f.sprites)]) if (!hulls.has(hull)) out.push(`${id}: unknown hull "${hull}"`);
+    for (const hull of [...Object.keys(f.hulls), ...Object.keys(f.sprites), ...Object.keys(f.art)]) if (!hulls.has(hull)) out.push(`${id}: unknown hull "${hull}"`);
     for (const d of Object.keys(f.startingDesigns)) if (!designs.has(d)) out.push(`${id}: unknown starting design "${d}"`);
     for (const line of Object.keys(f.aiDesignNames)) if (!(line in pack.aiDesignNames)) out.push(`${id}: unknown AI design line "${line}"`);
     if (f.officerRanks && f.officerRanks.length !== pack.combat.command.officerRanks.length) out.push(`${id}: needs ${pack.combat.command.officerRanks.length} officer ranks`);
