@@ -1156,10 +1156,12 @@ svg.sprite.dim {
   background: radial-gradient(circle, #1a1a3a 0%, transparent 70%);
 }
 
-/* ---------- Theme: Star Wars ---------- */
+/* ---------- Theme: Star Wars ----------
+   Used-universe hardware: ribbed, scratched gunmetal (Imperial bridge) holding amber CRT screens with
+   scanlines (Corellian freighter). Textures are generated noise, inline. */
 
 [data-theme="starwars"] body {
-  background: radial-gradient(ellipse at 50% 20%, #10131f 0%, transparent 70%), #02030a;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"), #050403;
 }
 
 [data-theme="starwars"] body::after {
@@ -1180,98 +1182,172 @@ svg.sprite.dim {
 
 [data-theme="starwars"] h1 {
   font-size: 28px;
-  color: #ffe81f;
-  text-shadow: 0 0 12px #ffe81f55;
+  color: #ffd890;
+  text-shadow: 0 0 14px #ffb34788;
 }
 
+/* Hardware: the top bar and the bottom bar are gunmetal consoles. */
+[data-theme="starwars"] .topbar {
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.004 0.55' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .45 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"), url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"), repeating-linear-gradient(90deg, #2a2f35 0 6px, #22262b 6px 7px, #2f343a 7px 12px), #23272c;
+  border-bottom: 2px solid #11141a;
+  box-shadow: inset 0 -1px 0 #5a636e66, 0 4px 12px #000a;
+  padding-bottom: 8px;
+}
+
+[data-theme="starwars"] .topbar .title {
+  color: #f2eadb;
+}
+
+[data-theme="starwars"] .topbar .title small {
+  color: #ffb347;
+}
+
+[data-theme="starwars"] .bottombar .actions {
+  margin: 0 calc(-12px - var(--safe-right)) calc(-12px - var(--safe-bottom)) calc(-12px - var(--safe-left));
+  padding: 8px calc(10px + var(--safe-right)) calc(10px + var(--safe-bottom)) calc(10px + var(--safe-left));
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.004 0.55' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .45 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"), url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"), repeating-linear-gradient(90deg, #2a2f35 0 6px, #22262b 6px 7px, #2f343a 7px 12px), #23272c;
+  border-top: 2px solid #11141a;
+  box-shadow: inset 0 1px 0 #5a636e66;
+}
+
+/* Buttons: worn gunmetal keys with amber legends; the main action is a lit amber key. */
 [data-theme="starwars"] button,
 [data-theme="starwars"] select,
 [data-theme="starwars"] input {
-  border: 1px solid #5b6272;
-  border-radius: 0;
-  background: #121520;
-  color: #e8e8e8;
-  box-shadow: none;
+  border: 1px solid #5a636e;
+  border-radius: 2px;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"), linear-gradient(#3e444c, #262a30);
+  color: #ffcf7a;
+  box-shadow: inset 0 1px 0 #ffffff22, inset 0 -2px 0 #0008, 0 2px 0 #0a0b0d;
   font-size: 12px;
-  clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
 }
 
 [data-theme="starwars"] input {
-  clip-path: none;
+  background: #0b0804;
+  color: #ffd890;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
 }
 
 [data-theme="starwars"] button:active {
-  background: #262b3a;
-  box-shadow: none;
+  background: linear-gradient(#262a30, #3e444c);
+  box-shadow: inset 0 2px 3px #000a;
+}
+
+[data-theme="starwars"] button.on {
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"), linear-gradient(#5a4320, #3a2a12);
+  border-color: #ffb347;
+  color: #ffd890;
+  box-shadow: inset 0 0 8px #ffb34755;
 }
 
 [data-theme="starwars"] button.primary {
-  background: #ffe81f;
-  border-color: #ffe81f;
-  color: #000;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"), linear-gradient(#ffb347, #c8681c);
+  border-color: #ffcf7a;
+  color: #1e1408;
+  font-weight: 800;
+  box-shadow: inset 0 1px 0 #fff8, 0 3px 0 #5a3010, 0 0 16px #ffb34766;
 }
 
 [data-theme="starwars"] button.attention {
-  background: #3a2f00;
-  border-color: #ffb020;
-  color: #ffe81f;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"), linear-gradient(#3e444c, #262a30);
+  border-color: #ffb347;
+  color: #ffb347;
+  box-shadow: inset 0 0 10px #ffb34744, 0 2px 0 #0a0b0d;
 }
 
 [data-theme="starwars"] button.danger {
-  background: #3a0d0b;
-  border-color: #e2312b;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"), linear-gradient(#b52a20, #6e140e);
+  border-color: #ff5a4a;
+  color: #fff;
 }
 
+/* Screens: every panel is an amber CRT set into a ribbed gunmetal bezel, with status lights. */
 [data-theme="starwars"] .sheet,
 [data-theme="starwars"] .menu,
 [data-theme="starwars"] .sheet.panel {
-  background: #0b0d14f2;
-  border: 1px solid #5b6272;
+  background: radial-gradient(circle at calc(100% - 14px) 9px, #3fdc6a 0 2.6px, transparent 3.4px), radial-gradient(circle at calc(100% - 25px) 9px, #ffb347 0 2.6px, transparent 3.4px), radial-gradient(circle at calc(100% - 36px) 9px, #ff3b2f 0 2.6px, transparent 3.4px), radial-gradient(circle at calc(100% - 47px) 9px, #3fdc6a 0 2.6px, transparent 3.4px), radial-gradient(circle at calc(100% - 58px) 9px, #ff3b2f 0 2.6px, transparent 3.4px), repeating-linear-gradient(0deg, #00000059 0 1px, transparent 1px 3px), radial-gradient(ellipse at 50% 35%, #1d1408, #080603 85%);
+  border: 7px solid #23272c;
+  border-image: repeating-linear-gradient(90deg, #2a2f35 0 6px, #22262b 6px 7px, #2f343a 7px 12px) 7;
   border-radius: 0;
-  box-shadow: inset 0 2px 0 #ffe81f44, 0 8px 24px #000c;
-  clip-path: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px);
+  outline: 1px solid #5a636e;
+  box-shadow: inset 0 0 28px #000, inset 0 0 2px #ffb34766, 0 8px 24px #000c;
+  color: #ffd890;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  text-shadow: 0 0 5px #ffb34766;
+  backdrop-filter: none;
+  padding-top: 18px;
 }
 
 [data-theme="starwars"] .sheet h2 {
-  color: var(--faction, #ffe81f);
-  font-size: 15px;
+  color: #ffd890;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 17px;
+  letter-spacing: 0.16em;
+  text-shadow: 0 0 8px #ffb347aa;
+}
+
+/* Your faction's colour: an indicator lamp beside every screen's title. */
+[data-theme="starwars"] .sheet h2::before {
+  content: "";
+  flex: none;
+  align-self: center;
+  width: 9px;
+  height: 9px;
+  margin-right: 10px;
+  background: var(--faction, #ffb347);
+  box-shadow: 0 0 6px var(--faction, #ffb347);
 }
 
 [data-theme="starwars"] .sheet h3 {
-  color: #9aa3b5;
+  color: #c8862e;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+}
+
+[data-theme="starwars"] .sheet button,
+[data-theme="starwars"] .menu button {
+  text-shadow: none;
+}
+
+[data-theme="starwars"] .sheet li {
+  border-color: #ffb34733;
 }
 
 [data-theme="starwars"] .resources .chip {
-  border-radius: 0;
-  border-color: #5b6272;
-  background: #121520;
+  border-radius: 2px;
+  border: 1px solid #5a636e;
+  background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"), linear-gradient(#3e444c, #262a30);
+  color: #ffcf7a;
+  box-shadow: inset 0 1px 0 #ffffff22, 0 2px 0 #0a0b0d;
 }
 
+/* Bars are segmented amber readouts. */
 [data-theme="starwars"] .bar {
   border-radius: 0;
-  border: 1px solid #5b6272;
+  border: 1px solid #ffb34755;
+  background: #0b0804;
 }
 
 [data-theme="starwars"] .bar-fill {
-  background: #ffe81f;
-}
-
-[data-theme="starwars"] .lane {
-  stroke: #2a3040;
+  background: repeating-linear-gradient(90deg, #ffb347 0 9px, transparent 9px 12px);
+  box-shadow: 0 0 6px #ffb34777;
 }
 
 [data-theme="starwars"] .empire-card {
-  background: #121520;
-  color: var(--text);
+  background: repeating-linear-gradient(0deg, #00000059 0 1px, transparent 1px 3px), radial-gradient(ellipse at 50% 35%, #1d1408, #080603 85%);
+  border: 5px solid #23272c;
+  outline: 1px solid #5a636e;
+  color: #ffd890;
+  font-family: ui-monospace, Menlo, Consolas, monospace;
 }
 
 [data-theme="starwars"] .empire-card.on {
-  border-color: #ffe81f;
-  box-shadow: inset 0 0 0 1px #ffe81f;
+  background: repeating-linear-gradient(0deg, #00000059 0 1px, transparent 1px 3px), radial-gradient(ellipse at 50% 35%, #1d1408, #080603 85%);
+  outline: 2px solid #ffb347;
+  box-shadow: 0 0 16px #ffb34766;
 }
 
 [data-theme="starwars"] .designer-preview {
-  background: radial-gradient(circle, #1a1f30 0%, transparent 70%);
+  background: radial-gradient(circle, #2a1d0c 0%, transparent 70%);
 }
 
 /* Theme empire cards: the name in the display style, the rest in plain text. */
@@ -1307,4 +1383,54 @@ svg.sprite.dim {
 .greeting-line {
   font-style: italic;
   color: var(--faction, var(--accent));
+}
+
+/* Vector ships (Star Trek and Star Wars factions): flat silhouettes in the faction colour. */
+.ship-art .sa-hull { fill: color-mix(in srgb, var(--fc) 62%, #1c2029); stroke: #000a; stroke-width: 0.8px; vector-effect: non-scaling-stroke; }
+.ship-art .sa-hull2 { fill: color-mix(in srgb, var(--fc) 34%, #11141a); stroke: #0008; stroke-width: 0.6px; vector-effect: non-scaling-stroke; }
+.ship-art .sa-line { fill: none; stroke: color-mix(in srgb, var(--fc) 50%, #ffffff); stroke-width: 0.8; opacity: 0.5; }
+.ship-art .sa-accent { fill: #ffffffd0; }
+.ship-art .sa-accentline { fill: none; stroke: #ffffffb0; stroke-width: 1.4; }
+.ship-art .sa-win { fill: #ffffff; }
+.ship-art .sa-glow-blue { fill: #6fd8ff; }
+.ship-art .sa-glow-red { fill: #ff5a3c; }
+.ship-art .sa-glow-green { fill: #5fff7a; }
+.ship-art .sa-glow-orange { fill: #ffb060; }
+.sprite.art { overflow: visible; }
+
+/* ---------- Theme maps ---------- */
+
+/* Star Trek: LCARS stellar cartography. */
+[data-theme="trek"] .sector-grid line { stroke: #9999ff; stroke-opacity: 0.13; stroke-width: 1px; vector-effect: non-scaling-stroke; }
+[data-theme="trek"] .sector-numbers { fill: #9999ff; fill-opacity: 0.4; font-family: var(--display-font); }
+[data-theme="trek"] .territory circle { opacity: 0.11; }
+[data-theme="trek"] .lane { stroke: #9999ff; stroke-opacity: 0.55; }
+[data-theme="trek"] .star-label { font-family: var(--display-font); text-transform: uppercase; letter-spacing: 0.08em; fill: #cc99cc; }
+[data-theme="trek"] .star-label.own { fill: #ff9c00; }
+[data-theme="trek"] .star-label.foe { fill: #e6d6f0; }
+[data-theme="trek"] .sensors { fill: #9999ff; opacity: 0.05; }
+.lcars-frame { position: absolute; left: var(--safe-left); right: 0; top: calc(var(--safe-top) + 98px); bottom: 0; pointer-events: none; }
+.lcars-frame .elbow { position: absolute; left: 0; top: 0; width: 110px; height: 26px; background: #ff9c00; border-radius: 24px 0 0 0; }
+.lcars-frame .elbow::after { content: ""; position: absolute; left: 20px; top: 14px; width: 90px; height: 12px; background: #000; border-radius: 12px 0 0 0; }
+.lcars-frame .bar-top { position: absolute; left: 114px; right: 0; top: 0; height: 14px; background: #ff9c00; text-align: right; padding-right: 12px; }
+.lcars-frame .bar-top span { background: #000; color: #ff9c00; font-family: var(--display-font); font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; padding: 0 8px; line-height: 14px; display: inline-block; }
+.lcars-frame .bar-side { position: absolute; left: 0; top: 30px; bottom: 0; width: 20px; display: flex; flex-direction: column; gap: 4px; }
+.lcars-frame .bar-side i { flex: 1; background: #ff9c00; font-style: normal; font-family: var(--display-font); font-size: 10px; color: #000; text-align: right; padding: 2px 2px 0 0; }
+.lcars-frame .bar-side i.l { background: #cc99cc; flex: 2; }
+.lcars-frame .bar-side i.b { background: #9999ff; flex: 3; }
+
+/* Star Wars: Imperial navicomputer. */
+[data-theme="starwars"] .hex-grid { fill: none; stroke: #ffae2e; stroke-opacity: 0.09; stroke-width: 1px; vector-effect: non-scaling-stroke; }
+[data-theme="starwars"] .lane { stroke: #ffae2e; stroke-opacity: 0.7; }
+[data-theme="starwars"] .star-label { font-family: ui-monospace, Menlo, Consolas, monospace; letter-spacing: 0.04em; text-transform: uppercase; fill: #ffae2e; }
+[data-theme="starwars"] .star-label.own { fill: #f2eadb; }
+[data-theme="starwars"] .star-label.foe { fill: #ff6a5a; }
+[data-theme="starwars"] .star-label .nav-code { fill-opacity: 0.55; }
+[data-theme="starwars"] .sensors { fill: #ffae2e; opacity: 0.04; }
+.navi-readout { position: absolute; right: calc(12px + var(--safe-right)); top: calc(var(--safe-top) + 100px); font: 10px ui-monospace, Menlo, monospace; letter-spacing: 0.12em; color: #ffae2e; opacity: 0.75; pointer-events: none; }
+
+/* Map furniture steps aside while a full-screen panel is open. */
+body:has(.sheet.panel) .lcars-frame,
+body:has(.sheet.panel) .navi-readout {
+  display: none;
 }

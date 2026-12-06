@@ -85,7 +85,7 @@ export function designSummary(pack: ContentPack, empire: Empire, design: Pick<Sh
     stats.stores ? `${stats.stores} stores` : "",
     stats.command ? `fleet command +${stats.command}%` : "",
   ].filter(Boolean);
-  return `${getHull(pack, design.hull).name}: ${parts} · ${stats.maxHp} hp${stats.shield ? ` · shield ${stats.shield}` : ""}${attack}${reach} · speed ${stats.speed} · maneuver ${stats.maneuver}${extras.length ? ` · ${extras.join(" · ")}` : ""}`;
+  return `${hullName(pack, empire.species, design.hull)}: ${parts} · ${stats.maxHp} hp${stats.shield ? ` · shield ${stats.shield}` : ""}${attack}${reach} · speed ${stats.speed} · maneuver ${stats.maneuver}${extras.length ? ` · ${extras.join(" · ")}` : ""}`;
 }
 
 // ---------- designs list ----------

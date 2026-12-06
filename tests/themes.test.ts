@@ -109,6 +109,17 @@ describe("factions", () => {
     }
   });
 
+  it("Star Trek and Star Wars factions draw every class as vector art", () => {
+    for (const id of ["trek", "starwars"]) {
+      const pack = themedPack(id);
+      for (const s of pack.species) {
+        const art = pack.factions[s.id]!.art;
+        for (const hull of pack.hulls) expect((art[hull.id]?.center.length ?? 0) + (art[hull.id]?.half.length ?? 0), `${id} ${s.id} ${hull.id}`).toBeGreaterThan(0);
+      }
+    }
+    expect(Object.keys(themedPack("classic").factions.terran!.art)).toEqual([]);
+  });
+
   it("every species has a faction in every theme, with valid sprites", () => {
     for (const id of ["classic", "trek", "starwars"]) {
       const pack = themedPack(id);

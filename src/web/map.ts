@@ -1,5 +1,5 @@
 import type { ContentPack, EmpireView, FleetId, SystemId } from "../core";
-import { hullSprite, spriteMarkup, spriteSize } from "./sprites";
+import { ART_BOX, artMarkup, artWidth, hullSprite, shipArt, spriteMarkup, spriteSize } from "./sprites";
 
 const SVG_NS = "http://www.w3.org/2000/svg";
 /** Screen pixels within which a tap hits a star or fleet. Keeps touch targets ~44pt. */
@@ -366,7 +366,18 @@ export class GalaxyMap {
     const color = (empireId: number) => view.empires[empireId]!.color;
     const parts: string[] = [];
 
-    parts.push(this.starfield());
+    const style = this.pack.presentation.style;
+    parts.push(style === "trek" || style === "starwars" ? this.themeGrid(style) : this.starfield());
+
+    // Star Trek: a soft wash of each empire's colour around its worlds (stellar cartography).
+    if (style === "trek") {
+      parts.push(`<g class="territory">`);
+      for (const system of systems) {
+        const owner = system.colonies[0]?.empireId;
+        if (system.charted && owner !== undefined) parts.push(`<circle cx="${system.x}" cy="${system.y}" r="${TERRITORY}" fill="${color(owner)}"/>`);
+      }
+      parts.push(`</g>`);
+    }
 
     // Sensor coverage, drawn as one faint layer so overlaps don't stack up.
     parts.push(`<g class="sensors">`);
@@ -385,7 +396,8 @@ export class GalaxyMap {
     for (const lane of view.lanes) {
       const a = systems[lane.a]!;
       const b = systems[lane.b]!;
-      parts.push(`<line class="lane" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke-width="${px(1.5)}"/>`);
+      const dots = style === "starwars" ? ` stroke-dasharray="${px(1)} ${px(5)}"` : "";
+      parts.push(`<line class="lane" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke-width="${px(style === "trek" ? 1.2 : 1.5)}"${dots}/>`);
     }
     // Resupply points (colonies and depots): a soft halo where fleets refill and repair.
     for (const id of supplied) {
@@ -428,13 +440,20 @@ export class GalaxyMap {
         const r = starRadius + px(5 + i * 5);
         const stale = mine.every((c) => c.seenTurn < view.turn);
         const dash = stale ? ` stroke-dasharray="${px(3)} ${px(3)}"` : "";
-        parts.push(`<circle cx="${system.x}" cy="${system.y}" r="${r}" fill="none" stroke="${color(empireId)}" stroke-width="${px(2.5)}"${dash}/>`);
-        if (mine.some((c) => c.capital)) parts.push(`<circle cx="${system.x}" cy="${system.y}" r="${r + px(4)}" fill="none" stroke="${color(empireId)}" stroke-width="${px(1)}"${dash}/>`);
+        const capital = mine.some((c) => c.capital);
+        parts.push(ownerMarker(style, system.x, system.y, r, color(empireId), px, dash, capital));
         if (mine.some((c) => c.blockaded)) parts.push(`<circle class="blockade" cx="${system.x}" cy="${system.y}" r="${r + px(9)}" stroke-width="${px(2)}" stroke-dasharray="${px(2)} ${px(4)}"/>`);
       });
       // The disc shows what is known about the system's worlds; a small core keeps the star's own color.
-      parts.push(`<circle cx="${system.x}" cy="${system.y}" r="${starRadius}" fill="${survey[system.survey]}"/>`);
-      parts.push(`<circle cx="${system.x}" cy="${system.y}" r="${starRadius * 0.38}" fill="${starType?.color ?? "#fff"}"/>`);
+      if (style === "starwars") {
+        // Navicomputer: square markers (the survey colour, the star's own colour at the core).
+        const k = starRadius * 0.8;
+        parts.push(`<rect x="${system.x - k}" y="${system.y - k}" width="${2 * k}" height="${2 * k}" fill="${survey[system.survey]}"/>`);
+        parts.push(`<rect x="${system.x - k * 0.4}" y="${system.y - k * 0.4}" width="${k * 0.8}" height="${k * 0.8}" fill="${starType?.color ?? "#fff"}"/>`);
+      } else {
+        parts.push(`<circle cx="${system.x}" cy="${system.y}" r="${starRadius}" fill="${survey[system.survey]}"/>`);
+        parts.push(`<circle cx="${system.x}" cy="${system.y}" r="${starRadius * 0.38}" fill="${starType?.color ?? "#fff"}"/>`);
+      }
       // Off limits for the selected fleet: dimmed.
       if (scene.blocked?.has(system.id)) parts.push(`<circle cx="${system.x}" cy="${system.y}" r="${starRadius + px(2)}" fill="#000" opacity="0.6"/>`);
       // A naval command's home: a flag above the star (fleets form there).
@@ -472,13 +491,28 @@ export class GalaxyMap {
       this.markers.push({ id: fleet.id, x: fx, y: fy, own: fleet.own });
       const selected = fleet.id === scene.selectedFleet;
       const stale = fleet.seenTurn < view.turn;
-      const sprite = hullSprite(this.pack, fleet.hull, view.empires[fleet.empireId]?.species);
-      const { width, height } = spriteSize(sprite);
+      const species = view.empires[fleet.empireId]?.species;
+      const art = shipArt(this.pack, fleet.hull, species);
       // About 1.6 screen pixels per sprite pixel: an escort is ~16px wide, a dreadnought ~40px.
       const pixel = px(selected ? 2 : 1.6);
-      const size = (height * pixel) / 2;
-      if (selected) parts.push(`<circle class="selected-ring" cx="${fx}" cy="${fy}" r="${(width * pixel) / 2 + px(6)}" stroke-width="${px(1.5)}" stroke-dasharray="${px(3)} ${px(3)}"/>`);
-      parts.push(spriteMarkup(sprite, color(fleet.empireId), fx - (width * pixel) / 2, fy - size, pixel, stale ? ' opacity="0.45"' : ""));
+      const fade = stale ? ' opacity="0.45"' : "";
+      let width: number;
+      let size: number;
+      if (art) {
+        // Vector ships: the same footprint as the pixel ships, drawn from the faction's art.
+        width = artWidth(fleet.hull) * pixel * 1.6;
+        const k = width / ART_BOX.w;
+        size = (ART_BOX.h * k) / 2;
+        if (selected) parts.push(`<circle class="selected-ring" cx="${fx}" cy="${fy}" r="${width / 2 + px(6)}" stroke-width="${px(1.5)}" stroke-dasharray="${px(3)} ${px(3)}"/>`);
+        parts.push(artMarkup(art, color(fleet.empireId), `translate(${fx - width / 2 - ART_BOX.x * k} ${fy - size - ART_BOX.y * k}) scale(${k})`, fade));
+      } else {
+        const sprite = hullSprite(this.pack, fleet.hull, species);
+        const dims = spriteSize(sprite);
+        width = dims.width * pixel;
+        size = (dims.height * pixel) / 2;
+        if (selected) parts.push(`<circle class="selected-ring" cx="${fx}" cy="${fy}" r="${width / 2 + px(6)}" stroke-width="${px(1.5)}" stroke-dasharray="${px(3)} ${px(3)}"/>`);
+        parts.push(spriteMarkup(sprite, color(fleet.empireId), fx - width / 2, fy - size, pixel, fade));
+      }
       // Formed fleets (in a naval command) fly a small pennant; groups don't.
       if (fleet.formed) {
         const top = fy - size - px(3);
@@ -517,6 +551,48 @@ export class GalaxyMap {
     return markup;
   }
 
+  private gridCache: { key: string; markup: string } | null = null;
+
+  /**
+   * The theme's chart grid behind the galaxy, in world units, fixed per galaxy (decoration only): Star Trek's
+   * numbered sector grid, Star Wars' navicomputer hex grid.
+   */
+  private themeGrid(style: string): string {
+    const key = `${style}|${this.galaxyKey}|${this.bounds.minX},${this.bounds.minY},${this.bounds.maxX},${this.bounds.maxY}`;
+    if (this.gridCache?.key === key) return this.gridCache.markup;
+    const { minX, minY, maxX, maxY } = this.bounds;
+    const pad = GRID;
+    const x0 = Math.floor((minX - pad * 2) / GRID) * GRID;
+    const y0 = Math.floor((minY - pad * 2) / GRID) * GRID;
+    const x1 = maxX + pad * 2;
+    const y1 = maxY + pad * 2;
+    const out: string[] = [];
+    if (style === "trek") {
+      out.push(`<g class="sector-grid">`);
+      for (let x = x0; x <= x1; x += GRID) out.push(`<line x1="${x}" y1="${y0}" x2="${x}" y2="${y1}"/>`);
+      for (let y = y0; y <= y1; y += GRID) out.push(`<line x1="${x0}" y1="${y}" x2="${x1}" y2="${y}"/>`);
+      out.push(`</g><g class="sector-numbers" font-size="${GRID * 0.09}">`);
+      for (let x = x0, i = 0; x < x1; x += GRID, i++) {
+        for (let y = y0, j = 0; y < y1; y += GRID, j++) out.push(`<text x="${x + GRID * 0.05}" y="${y + GRID * 0.12}">${21400 + i * 10 + j}</text>`);
+      }
+      out.push(`</g>`);
+    } else {
+      const r = GRID / 4;
+      const w = r * Math.sqrt(3);
+      const corners = [0, 1, 2, 3, 4, 5].map((k) => [r * Math.cos((Math.PI / 3) * k + Math.PI / 6), r * Math.sin((Math.PI / 3) * k + Math.PI / 6)] as const);
+      const cells: string[] = [];
+      for (let row = 0, cy = y0; cy <= y1; row++, cy += r * 1.5) {
+        for (let cx = x0 + (row % 2) * (w / 2); cx <= x1; cx += w) {
+          cells.push(`M${corners.map(([dx, dy]) => `${(cx + dx).toFixed(1)},${(cy + dy).toFixed(1)}`).join("L")}z`);
+        }
+      }
+      out.push(`<path class="hex-grid" d="${cells.join("")}"/>`);
+    }
+    const markup = out.join("");
+    this.gridCache = { key, markup };
+    return markup;
+  }
+
   /**
    * Star names, placed greedily by importance and skipped where they would
    * overlap a name already placed. Zooming in makes room for more.
@@ -525,6 +601,7 @@ export class GalaxyMap {
     const s = this.scale();
     const fontSize = 12 * s;
     const { view } = scene;
+    const style = this.pack.presentation.style;
     const fleetSystems = new Set(view.fleets.filter((f) => f.own).map((f) => f.position.systemId));
     const destinations = new Set(scene.preview?.route.slice(-1) ?? []);
     const priority = (id: SystemId) => {
@@ -540,14 +617,20 @@ export class GalaxyMap {
     const out: string[] = [];
     for (const id of order) {
       const system = view.systems[id]!;
-      const width = system.name.length * fontSize * 0.58;
-      const top = system.y + starRadius + 3 * s;
+      const code = navCode(style, id);
+      const width = (system.name.length + code.length) * fontSize * (style === "starwars" ? 0.62 : 0.58);
+      // The theme maps' brackets sit further out than Classic's rings, so their names sit lower.
+      const top = system.y + starRadius + (style === "classic" ? 3 : 9) * s;
       const box = { x1: system.x - width / 2, y1: top, x2: system.x + width / 2, y2: top + fontSize * 1.1 };
       const forced = priority(id) === 0;
       if (!forced && placed.some((b) => box.x1 < b.x2 && box.x2 > b.x1 && box.y1 < b.y2 && box.y2 > b.y1)) continue;
       placed.push(box);
       const opacity = system.explored ? 1 : 0.55;
-      out.push(`<text class="star-label" x="${system.x}" y="${top + fontSize * 0.9}" font-size="${fontSize}" opacity="${opacity}">${escapeXml(system.name)}</text>`);
+      const mine = system.colonies.some((c) => c.empireId === view.viewerId);
+      const theirs = !mine && system.colonies.length > 0;
+      const cls = `star-label${mine ? " own" : theirs ? " foe" : ""}`;
+      const codeSpan = code ? `<tspan class="nav-code" font-size="${fontSize * 0.75}">${code}</tspan>` : "";
+      out.push(`<text class="${cls}" x="${system.x}" y="${top + fontSize * 0.9}" font-size="${fontSize}" opacity="${opacity}">${escapeXml(system.name)}${codeSpan}</text>`);
       const note = scene.annotations?.get(id);
       if (note) {
         out.push(`<text class="star-note" x="${system.x}" y="${top + fontSize * 2}" font-size="${fontSize * 0.85}" fill="${note.color}">${escapeXml(note.text)}</text>`);
@@ -556,6 +639,39 @@ export class GalaxyMap {
     }
     return out.join("");
   }
+}
+
+/** World units between chart grid lines (two minimum star distances), and the reach of a Star Trek territory wash. */
+const GRID = 220;
+const TERRITORY = 95;
+
+/** Star Wars navicomputer codes after star names ("// 07-42"), fixed per system id. */
+function navCode(style: string, id: number): string {
+  if (style !== "starwars") return "";
+  const a = String(id + 3).padStart(2, "0");
+  const b = String(((id * 37) % 90) + 10);
+  return ` // ${a}-${b}`;
+}
+
+/**
+ * An empire's mark around a system it has colonies in: rings (Classic), LCARS brackets above and below
+ * (Star Trek), corner brackets (Star Wars). Capitals get a heavier mark.
+ */
+function ownerMarker(style: string, x: number, y: number, r: number, stroke: string, px: (n: number) => number, dash: string, capital: boolean): string {
+  if (style === "trek") {
+    const w = px(capital ? 3.5 : 2.5);
+    const gap = r * 0.35;
+    return `<path d="M${x - r},${y - gap} A${r},${r} 0 0 1 ${x + r},${y - gap} M${x - r},${y + gap} A${r},${r} 0 0 0 ${x + r},${y + gap}" fill="none" stroke="${stroke}" stroke-width="${w}" stroke-linecap="round"${dash}/>`;
+  }
+  if (style === "starwars") {
+    const k = r;
+    const c = r * 0.45;
+    const w = px(capital ? 2.5 : 1.8);
+    const d = `M${x - k},${y - k + c}V${y - k}H${x - k + c}M${x + k - c},${y - k}H${x + k}V${y - k + c}M${x + k},${y + k - c}V${y + k}H${x + k - c}M${x - k + c},${y + k}H${x - k}V${y + k - c}`;
+    return `<path d="${d}" fill="none" stroke="${stroke}" stroke-width="${w}"${dash}/>` + (capital ? `<rect x="${x - k - px(4)}" y="${y - k - px(4)}" width="${2 * k + px(8)}" height="${2 * k + px(8)}" fill="none" stroke="${stroke}" stroke-width="${px(0.8)}"${dash}/>` : "");
+  }
+  const ring = `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${stroke}" stroke-width="${px(2.5)}"${dash}/>`;
+  return capital ? ring + `<circle cx="${x}" cy="${y}" r="${r + px(4)}" fill="none" stroke="${stroke}" stroke-width="${px(1)}"${dash}/>` : ring;
 }
 
 function escapeXml(text: string): string {

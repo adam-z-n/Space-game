@@ -215,3 +215,17 @@ it, so a Klingon fleet on your map looks Klingon in your battle reports too.
 - Homeworld names are applied when a game is set up (saved with the game, like all names). Existing games keep their
   names.
 - Tests: rules unchanged; every faction override checked against content ids; sprites validated.
+
+## 9. Revision 3: distinctive visuals (approved, built in 1.8)
+
+Chosen from mock-ups by the owner:
+
+- **Ships:** vector silhouettes in each faction's colour, one distinct design per class (Star Trek and Star Wars:
+  9 factions × 6 classes). Classic keeps its pixel ships.
+- **Star Trek map:** LCARS stellar cartography (option A): sector grid with numbers, territory washes, bracketed owned
+  worlds, Antonio labels, an LCARS frame.
+- **Star Wars map:** Imperial navicomputer (option B): amber hex grid, bracketed systems with nav codes, dotted
+  hyperlanes.
+- **Star Wars interface:** "tech plus grit", options D + F combined: Imperial-bridge gunmetal hardware (ribbed,
+  scratched, greebles and status lights) holding Corellian amber CRT screens with scanlines; the main action is a lit
+  amber key.

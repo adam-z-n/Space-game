@@ -219,7 +219,7 @@ async function showSetup(message?: string): Promise<void> {
     h(
       "div",
       { className: "setup" },
-      h("div", { className: "title-art" }, spriteIcon(pack, "dreadnought", pack.presentation.colors.accent, 4)),
+      h("div", { className: "title-art" }, spriteIcon(pack, "dreadnought", pack.presentation.colors.accent, 4, false, pack.empires[0]?.species)),
       h("h1", { textContent: "Space 4X" }),
       h("p", { className: "version" }, `Version ${APP_VERSION}`),
       ARCHIVE
@@ -361,6 +361,12 @@ function startGame(game: Game): void {
     },
   });
 
+  // Theme map furniture: the LCARS frame (Star Trek) or the navicomputer readout (Star Wars), under the HUD.
+  if (pack.presentation.style === "trek") {
+    root.append(h("div", { className: "lcars-frame", ariaHidden: "true" }, h("div", { className: "elbow" }), h("div", { className: "bar-top" }, h("span", { textContent: "Stellar cartography" })), h("div", { className: "bar-side" }, h("i", { textContent: "02" }), h("i", { className: "l", textContent: "47" }), h("i", { className: "b", textContent: "113" }))));
+  } else if (pack.presentation.style === "starwars") {
+    root.append(h("div", { className: "navi-readout", ariaHidden: "true", textContent: "NAVCOMP ▸ HYPERLANE CHART" }));
+  }
   const hud = h("div", { className: "hud" });
   root.append(hud);
 
