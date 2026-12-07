@@ -73,6 +73,10 @@ def build_factions(spec):
             entry["leaderTitle"] = f["leader"]
         if f.get("ui"):
             entry["ui"] = f["ui"]
+        if f.get("voice"):
+            entry["voice"] = f["voice"]
+        if f.get("neighbours"):
+            entry["neighbours"] = f["neighbours"]
         g = f.get("greetings")
         entry["greetings"] = {"start": g[0], "victory": g[1], "defeat": g[2]} if g else {}
         out[species] = entry
@@ -80,6 +84,74 @@ def build_factions(spec):
     if missing:
         print("  factions missing:", missing)
     return out
+
+
+def plural_of(w):
+    return w[:-1] + "ies" if re.search(r"[^aeiou]y$", w) else w if w.endswith("s") else w + "s"
+
+
+def make_swapper(swaps):
+    """A function that replaces every key of `swaps` (and its plural) with its value, longest first, in one pass
+    with placeholders so a swapped name is never swapped again."""
+    order = sorted(swaps, key=len, reverse=True)
+
+    def swap(text):
+        out = text
+        marks = {}
+        for i, old in enumerate(order):
+            new = swaps[old]
+            for suffix, value in (("s", plural_of(new)), ("", new)):
+                form = plural_of(old) if suffix else old
+                pattern = r"(?<![A-Za-z])" + re.escape(form) + r"(?![a-z])"
+                token = f"\u0001{i}{suffix}\u0002"
+                if re.search(pattern, out):
+                    out = re.sub(pattern, token, out)
+                    marks[token] = value
+        for token, new in marks.items():
+            out = out.replace(token, new)
+        return out
+
+    return swap
+
+
+# Techs that unlock a hull: a faction names them after its own class ("Borg Diamonds", "MC75 Cruisers").
+HULL_TECHS = {"cruiser_hulls": "cruiser", "capital_ships": "battleship", "dreadnought_hulls": "dreadnought"}
+NAME_LISTS = ("techs", "components", "buildings", "researchSchools", "outposts")
+
+
+def build_faction_names(theme, skin_names, factions):
+    """Each faction's own names for techs, parts, buildings, schools and outposts, where they differ from the theme's:
+    its ship classes swapped in everywhere (full hull names and the theme's class words, such as "explorers and
+    larger"), then its own word swaps (f["swaps"]) and renames (f["rename"])."""
+    theme_hulls = {h: skin_names["hulls"][h]["name"] for h in shapes.HULLS}
+    for species, spec in theme["factions"].items():
+        own = factions[species]["hulls"]
+        swaps = {}
+        for h in shapes.HULLS:
+            if own[h] != theme_hulls[h]:
+                swaps[theme_hulls[h]] = own[h]
+        for word, h in theme.get("hullWords", {}).items():
+            if own[h] != theme_hulls[h]:
+                swaps[word] = own[h]
+        swaps.update(spec.get("swaps", {}))
+        swap = make_swapper(swaps)
+        renames = spec.get("rename", {})
+        out = {}
+        for list_key in NAME_LISTS:
+            for item_id, entry in skin_names.get(list_key, {}).items():
+                name = swap(entry["name"])
+                desc = swap(entry.get("description", ""))
+                if list_key == "techs" and item_id in HULL_TECHS and own[HULL_TECHS[item_id]] != theme_hulls[HULL_TECHS[item_id]]:
+                    name = plural_of(own[HULL_TECHS[item_id]])
+                r = renames.get(list_key, {}).get(item_id)
+                if r:
+                    name = r if isinstance(r, str) else r["name"]
+                    if isinstance(r, dict) and "description" in r:
+                        desc = r["description"]
+                desc = re.sub(r"\ba (?=[AEIOU])", "an ", desc) if desc != entry.get("description", "") else desc
+                if name != entry["name"] or desc != entry.get("description", ""):
+                    out.setdefault(list_key, {})[item_id] = {"name": name, **({"description": desc} if desc else {})}
+        factions[species]["names"] = out
 
 
 def build(theme):
@@ -99,25 +171,7 @@ def build(theme):
             if item["id"] in entries:
                 swaps[item["name"]] = entries[item["id"]]["name"] if isinstance(entries[item["id"]], dict) else entries[item["id"]]
     swaps.update(theme.get("extraSwaps", {}))
-    order = sorted(swaps, key=len, reverse=True)
-
-    def swap(text):
-        # One pass with placeholders so a swapped name is never swapped again.
-        out = text
-        marks = {}
-        for i, old in enumerate(order):
-            new = swaps[old]
-            plural_of = lambda w: w[:-1] + "ies" if re.search(r"[^aeiou]y$", w) else w if w.endswith("s") else w + "s"
-            for suffix, value in (("s", plural_of(new)), ("", new)):
-                form = plural_of(old) if suffix else old
-                pattern = r"(?<![A-Za-z])" + re.escape(form) + r"(?![a-z])"
-                token = f"\u0001{i}{suffix}\u0002"
-                if re.search(pattern, out):
-                    out = re.sub(pattern, token, out)
-                    marks[token] = value
-        for token, new in marks.items():
-            out = out.replace(token, new)
-        return out
+    swap = make_swapper(swaps)
 
     skin_names = {}
     for list_key, entries in names.items():
@@ -153,6 +207,7 @@ def build(theme):
     if "factions" in theme:
         skin["factions"] = build_factions(theme["factions"])
         build_art(theme["id"], skin["factions"])
+        build_faction_names(theme, skin_names, skin["factions"])
     open(f"content/themes/{theme['id']}.json", "w").write(json.dumps(skin, indent=2, ensure_ascii=False) + "\n")
     missing = {k: [i["id"] for i in pack[k] if i["id"] not in names.get(k, {})] for k in ("techs", "components", "buildings", "hulls", "startingDesigns", "species", "researchFields", "researchSchools", "planetTypes", "starTypes")}
     print(theme["id"], "systems", len(skin["systemNames"]), "officers", len(skin["officerNames"]), "missing", {k: v for k, v in missing.items() if v})

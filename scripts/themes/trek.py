@@ -12,8 +12,8 @@ THEME = {
     "terms": {"credits": "latinum", "Credits": "Latinum", "tagline": "Space: the final frontier."},
     "officerRanks": ["Lieutenant Commander", "Commander", "Captain", "Admiral"],
     "aiDesignNames": {
-        "line": "Akira Mk #", "raider": "Defiant Mk #", "fortress": "Nebula Mk #", "guard": "# Escort",
-        "siege": "Bombardment Ship Mk #", "blight": "Biogenic Ship Mk #", "shade": "Bird-of-Prey Mk #", "cracker": "Trilithium Ship Mk #",
+        "line": "Cruiser Mk #", "raider": "Escort Mk #", "fortress": "Battleship Mk #", "guard": "# Escort",
+        "siege": "Bombardment Ship Mk #", "blight": "Biogenic Ship Mk #", "shade": "Cloaked Raider Mk #", "cracker": "Trilithium Ship Mk #",
     },
     "empires": [
         {"name": "United Federation of Planets", "color": "#4fa3ff"},
@@ -60,7 +60,7 @@ THEME = {
             "cybernetics": {"name": "Cybernetics", "description": "Implants for scientists, soldiers and crews."},
             "heavy_industry": {"name": "Fleet Yards", "description": "Industry and cheaper starships."},
             "ship_architecture": {"name": "Starship Design", "description": "Structural integrity, miniaturized systems and damage control."},
-            "carrier_doctrine": {"name": "Fighter Wings", "description": "Attack fighters and Peregrine squadrons."},
+            "carrier_doctrine": {"name": "Fighter Wings", "description": "Attack fighters and strike fighter squadrons."},
             "artificial_intelligence": {"name": "Positronics", "description": "Thinking machines for research and industry."},
             "command_control": {"name": "Tactical Command", "description": "Fleet command uplinks."},
             "cyber_school": {"name": "Computer Warfare", "description": "Invasive programs against enemy ships, lockouts for your own, stolen secrets."},
@@ -70,7 +70,7 @@ THEME = {
             "stealth": {"name": "Cloaking", "description": "Cloaks for any ship, and decoys."},
             "surveillance": {"name": "Intelligence", "description": "See cloaked ships, spy, chart the galaxy."},
             "countermeasures": {"name": "Countermeasures", "description": "Jamming and sensor ghosts to make your fleets hard to hit and hard to read."},
-            "supply_chain": {"name": "Starfleet Logistics", "description": "Supply ships, forward bases and mobile repair docks."},
+            "supply_chain": {"name": "Fleet Logistics", "description": "Supply ships, forward bases and mobile repair docks."},
             "mining": {"name": "Mining Operations", "description": "Dilithium mines and their income."},
             "mercantile": {"name": "Commerce", "description": "Latinum, trade and cheaper buying."},
             "beams": {"name": "Phasers", "description": "Accurate medium-range energy weapons."},
@@ -113,7 +113,7 @@ THEME = {
             "colony_module": "Colony Module", "habitat_module": "Gas Giant Habitat", "fuel_tank": "Deuterium Tank",
             "troop_bay": "Assault Team Bay", "mine_layer": "Mine Dispenser", "gauss_cannon": "Disruptor",
             "hellfire_missile": "Quantum Torpedo", "plasma_lance": "Plasma Cannon", "starburst_torpedo": "Transphasic Torpedo",
-            "disruptor": "Heavy Disruptor", "fighter_bay": "Attack Fighter Bay", "drone_bay": "Peregrine Fighter Bay",
+            "disruptor": "Heavy Disruptor", "fighter_bay": "Attack Fighter Bay", "drone_bay": "Strike Fighter Bay",
             "point_defense": "Point-Defense Phasers", "targeting_computer": "Targeting Scanners", "ecm_jammer": "Sensor Scrambler",
             "cyber_suite": "Invasive Program Suite", "firewall": "Command Lockout", "combat_thrusters": "Maneuvering Thrusters",
             "crystalline_armor": "Ablative Armor", "deflector_v": "Metaphasic Shield", "bomb_bay": "Bombardment Torpedoes",
@@ -128,7 +128,7 @@ THEME = {
         "buildings": {
             "capitol": "Seat of Government", "factory": "Industrial Replicator", "research_lab": "Science Station",
             "hydroponic_farm": "Hydroponic Bay", "hydroponic_complex": "Food Replicator Network", "habitat_dome": "Habitat Dome",
-            "automated_factory": "Automated Assembly Plant", "neural_institute": "Daystrom Institute", "warp_gate": "Transwarp Conduit",
+            "automated_factory": "Automated Assembly Plant", "neural_institute": "Science Institute", "warp_gate": "Transwarp Conduit",
             "hunter_killer_satellites": "Orbital Weapon Platforms", "nano_forge": "Nanite Foundry", "trade_hub": "Trading Post",
             "defense_platform": "Defense Perimeter", "ground_battery": "Phaser Emplacement", "shield_generator": "Shield Grid",
             "garrison": "Security Garrison", "minefield": "Self-Replicating Minefield", "sensor_station": "Listening Post",
@@ -150,14 +150,14 @@ THEME = {
             "orbital_shipyards": "Starship Yards", "reinforced_frames": "Structural Integrity Fields", "miniaturization": "Miniaturization",
             "microfabrication": "Isolinear Microfabrication", "molecular_assembly": "Replicator Fabrication", "gas_giant_habitats": "Gas Giant Colonies",
             "damage_control": "Damage Control", "fighter_squadrons": "Attack Fighters", "flight_operations": "Shuttlebay Operations",
-            "strike_drones": "Peregrine Fighters",
+            "strike_drones": "Strike Fighters",
             # Computers
             "research_methods": "Research Methods", "battle_computers": "Tactical Computers", "neural_networks": "Bio-Neural Gel Packs",
             "planetary_databanks": "Memory Alpha", "quantum_computing": "Isolinear Targeting", "expert_systems": "Expert Systems",
             "autonomous_factories": "Autonomous Fabricators", "sentient_computers": "Positronic Brains", "fleet_command": "Fleet Command",
             "tactical_datalinks": "Tactical Datalinks", "battle_coordination": "Tactical Coordination", "cyber_warfare": "Invasive Programs",
-            "hardened_firewalls": "Security Lockouts", "data_theft": "Data Theft", "officer_academy": "Starfleet Academy",
-            "fleet_admiralty": "Starfleet Command", "combined_fleet_doctrine": "Combined Fleet Operations", "chain_of_command": "Chain of Command",
+            "hardened_firewalls": "Security Lockouts", "data_theft": "Data Theft", "officer_academy": "Officer Academy",
+            "fleet_admiralty": "Fleet Admiralty", "combined_fleet_doctrine": "Combined Fleet Operations", "chain_of_command": "Chain of Command",
             # Warp Propulsion
             "ion_drives": "Impulse Drives", "combat_thrusters": "Maneuvering Thrusters", "fusion_drives": "Warp Drive",
             "inertial_dampers": "Inertial Dampers", "antimatter_drives": "Improved Warp Cores", "warp_gates": "Transwarp Conduits",
@@ -398,3 +398,149 @@ for species, ui in {
     "ursoni": {"style": "klingon", "palette": {"c1": "#ff5a4a", "c2": "#c08a4a", "c3": "#d1453b", "text": "#f1d6c8", "muted": "#c08a4a", "accent": "#ff5a4a", "warn": "#ff8a6a"}, "header": "House of Martok // war room"},
 }.items():
     THEME["factions"][species]["ui"] = ui
+
+# The words theme descriptions use for hull classes ("explorers and larger"), swapped for each faction's own class.
+THEME["hullWords"] = {"cruiser": "cruiser", "Cruiser": "cruiser", "explorer": "battleship", "Explorer": "battleship", "battleship": "dreadnought", "Battleship": "dreadnought"}
+
+# Each faction's own weapons and institutions: word swaps through every name and description, and renames.
+DISRUPTORS = {"Type-X Phaser": "Advanced Disruptor", "Phaser": "Disruptor", "phaser": "disruptor"}
+FACTION_NAMES = {
+    "terran": {"swaps": {"Strike Fighter": "Peregrine Fighter", "strike fighter": "Peregrine fighter", "Science Institute": "Daystrom Institute"},
+               "rename": {"techs": {"officer_academy": "Starfleet Academy", "fleet_admiralty": "Starfleet Command"}, "researchSchools": {"supply_chain": "Starfleet Logistics"}}},
+    "ursoni": {"swaps": dict(DISRUPTORS, **{"Strike Fighter": "Raptor Fighter", "strike fighter": "Raptor fighter"}),
+               "rename": {"techs": {"officer_academy": "Warrior Academy", "fleet_admiralty": "Klingon High Command"}, "buildings": {"neural_institute": "Imperial Science Institute"}}},
+    "felari": {"swaps": dict(DISRUPTORS, **{"Photon Torpedo": "Plasma Torpedo", "photon": "plasma"}),
+               "rename": {"techs": {"officer_academy": "Imperial Fleet Academy", "fleet_admiralty": "Imperial Fleet Command"}, "buildings": {"neural_institute": "Tal Shiar Institute"}}},
+    "kraal": {"swaps": dict(DISRUPTORS, **{"Type-X Phaser": "Spiral-Wave Disruptor", "Strike Fighter": "Hideki Fighter", "strike fighter": "Hideki fighter"}),
+              "rename": {"techs": {"officer_academy": "War College", "fleet_admiralty": "Central Command"}, "buildings": {"neural_institute": "Obsidian Order Archive"}}},
+    "saurak": {"swaps": {"Type-X Phaser": "Heavy Polaron", "Phaser": "Polaron", "phaser": "polaron", "Strike Fighter": "Jem'Hadar Fighter", "strike fighter": "Jem'Hadar fighter"},
+               "rename": {"techs": {"officer_academy": "Vorta Training", "fleet_admiralty": "Vorta Command"}, "buildings": {"neural_institute": "Founders' Archive"}}},
+    "mekkan": {"swaps": {"Type-X Phaser": "Heavy Cutting Beam", "Phaser": "Cutting Beam", "phaser": "cutting beam", "Strike Fighter": "Assimilation Drone", "strike fighter": "drone"},
+               "rename": {"techs": {"officer_academy": "Tactical Subroutines", "fleet_admiralty": "Unimatrix Command"}, "buildings": {"neural_institute": "Assimilation Nexus"}}},
+    "aviari": {"rename": {"techs": {"officer_academy": "DaiMon Academy", "fleet_admiralty": "Nagal Admiralty"}, "buildings": {"neural_institute": "Ferengi Commerce Institute"}}},
+    "psyrrh": {"rename": {"techs": {"officer_academy": "Vulcan Defense Academy", "fleet_admiralty": "Vulcan High Command"}, "buildings": {"neural_institute": "Vulcan Science Academy"}}},
+    "lithari": {"swaps": {"Phaser": "Tholian Beam", "phaser": "Tholian beam", "Type-X Phaser": "Heavy Tholian Beam"},
+                "rename": {"techs": {"officer_academy": "Lattice Academy", "fleet_admiralty": "Assembly Command"}, "buildings": {"neural_institute": "Crystal Archive"}}},
+}
+for species, extra in FACTION_NAMES.items():
+    THEME["factions"][species].update(extra)
+
+# Each faction's whole starting fleet, every AI design line, its capital and key buildings, turn-report lines in its
+# own voice ({system}, {colony}, {tech}, {empire}) and the stars around its capital.
+TAILOR = {
+    "terran": {
+        "designs": {"colony_ship": "Sydney Colony Transport", "habitat_ship": "Olympic Habitat Ship", "tanker": "Oberth Fuel Tender",
+                    "troop_transport": "Steamrunner Assault Transport", "minelayer": "Saber Minelayer", "outpost_ship": "Constellation Outpost Tender",
+                    "infiltrator": "Section 31 Runabout", "supply_ship": "Nebula Support Ship"},
+        "ai": {"guard": "# Escort", "siege": "Nebula Siege Mk #", "blight": "Section 31 Vector Mk #", "shade": "Pegasus Mk #", "cracker": "Genesis Mk #"},
+        "buildings": {"capitol": "Palais de la Concorde", "megafactory": "Utopia Planitia Fleet Yards", "military_academy": "Starfleet Tactical", "star_fortress": "Starbase"},
+        "voice": {"battleWon": "Starfleet prevails at {system}.", "battleLost": "Starfleet withdraws from {system}. Casualties are heavy.",
+                  "battleDrawn": "Engagement at {system}: no decisive result.", "colonyFounded": "A new Federation colony at {system}.",
+                  "colonyCaptured": "{colony} is under Federation protection.", "colonyLost": "{colony} has fallen to the {empire}.",
+                  "techResearched": "Starfleet engineering reports: {tech} is ready.", "empireEliminated": "The {empire} is no more. Starfleet offers humanitarian aid."},
+        "neighbours": ["Alpha Centauri", "Andoria", "Tellar Prime", "Wolf 359", "Betazed", "Deneva"],
+    },
+    "saurak": {
+        "designs": {"colony_ship": "Vorta Colony Transport", "habitat_ship": "Karemma Habitat Ship", "tanker": "Ketracel Tender",
+                    "troop_transport": "Jem'Hadar Troop Ship", "minelayer": "Dominion Minelayer", "outpost_ship": "Dominion Outpost Tender",
+                    "infiltrator": "Changeling Courier", "supply_ship": "Ketracel Supply Ship"},
+        "ai": {"guard": "# Jem'Hadar Escort", "siege": "Siege Cruiser Mk #", "blight": "Vorta Bioweapon Mk #", "shade": "Shrouded Attack Ship Mk #", "cracker": "Founders' Wrath Mk #"},
+        "buildings": {"capitol": "Great Link", "megafactory": "Dominion Shipyards", "military_academy": "Jem'Hadar Training Grounds", "garrison": "Jem'Hadar Barracks"},
+        "voice": {"battleWon": "The Jem'Hadar have won at {system}. Victory is life.", "battleLost": "The Jem'Hadar fell at {system}. They died obedient.",
+                  "battleDrawn": "{system}: the battle continues. The Founders are patient.", "colonyFounded": "{system} is brought into the Dominion.",
+                  "colonyCaptured": "{colony} now serves the Founders.", "colonyLost": "The {empire} has taken {colony}. The Founders are displeased.",
+                  "techResearched": "The Vorta present {tech} to the Founders.", "empireEliminated": "The {empire} has been brought to order."},
+        "neighbours": ["Karemma", "Dosi", "Kurill Prime", "Rondac", "Vandros", "Teplan"],
+    },
+    "felari": {
+        "designs": {"colony_ship": "Romulan Colony Ship", "habitat_ship": "Remus Habitat Ship", "tanker": "Singularity Tender",
+                    "troop_transport": "Reman Troop Ship", "minelayer": "Cloaked Minelayer", "outpost_ship": "Neutral Zone Outpost Tender",
+                    "infiltrator": "Tal Shiar Scout", "supply_ship": "Romulan Supply Ship"},
+        "ai": {"guard": "# Shield Warbird", "siege": "Valdore Mk #", "blight": "Thalaron Mk #", "shade": "Tal Shiar Mk #", "cracker": "Singularity Mk #"},
+        "buildings": {"capitol": "Romulan Senate", "megafactory": "Imperial Shipyards", "military_academy": "Tal Shiar Training Center", "garrison": "Reman Barracks"},
+        "voice": {"battleWon": "Our warbirds decloaked at {system}. The enemy never saw us.", "battleLost": "Defeat at {system}. The Praetor will want names.",
+                  "battleDrawn": "{system}: both fleets withdraw. We will be patient.", "colonyFounded": "The Empire extends its reach to {system}.",
+                  "colonyCaptured": "{colony} belongs to Romulus.", "colonyLost": "The {empire} has taken {colony}. They will regret it.",
+                  "techResearched": "The Tal Shiar delivers {tech}.", "empireEliminated": "The {empire} is gone. Romulus remembers."},
+        "neighbours": ["Remus", "Galorndon Core", "Algeron", "Abraxas", "Nelvana", "Rator"],
+    },
+    "kraal": {
+        "designs": {"colony_ship": "Cardassian Colony Ship", "habitat_ship": "Cardassian Habitat Ship", "tanker": "Groumall Tender",
+                    "troop_transport": "Cardassian Troop Transport", "minelayer": "Cardassian Minelayer", "outpost_ship": "Ore Station Tender",
+                    "infiltrator": "Obsidian Order Courier", "supply_ship": "Groumall Supply Ship"},
+        "ai": {"guard": "# Guard Galor", "siege": "Keldon Siege Mk #", "blight": "Obsidian Plague Mk #", "shade": "Obsidian Order Mk #", "cracker": "Dreadnought Missile Mk #"},
+        "buildings": {"capitol": "Detapa Council Chamber", "megafactory": "Cardassian Shipyards", "military_academy": "Cardassian Institute of War", "star_fortress": "Nor Station"},
+        "voice": {"battleWon": "Victory at {system}, for the glory of Cardassia.", "battleLost": "Defeat at {system}. Central Command will hold an inquiry.",
+                  "battleDrawn": "{system}: the fighting is undecided.", "colonyFounded": "{system} is annexed to the Union.",
+                  "colonyCaptured": "{colony} has been annexed. Order will be restored.", "colonyLost": "The {empire} has occupied {colony}.",
+                  "techResearched": "The Obsidian Order reports: {tech} is ours.", "empireEliminated": "The {empire} has been crushed. Cardassia is served."},
+        "neighbours": ["Bajor", "Chin'toka", "Septimus", "Kelvas", "Trelka", "Loval"],
+    },
+    "ursoni": {
+        "designs": {"colony_ship": "Klingon Colony Ship", "habitat_ship": "Klingon Habitat Ship", "tanker": "Toron Fuel Tender",
+                    "troop_transport": "Warrior Transport", "minelayer": "Klingon Minelayer", "outpost_ship": "Klingon Outpost Tender",
+                    "infiltrator": "Cloaked Scout", "supply_ship": "Toron Supply Ship"},
+        "ai": {"siege": "K't'inga Siege Mk #", "blight": "Augment Virus Mk #", "shade": "Cloaked Bird-of-Prey Mk #", "cracker": "Praxis Mk #"},
+        "buildings": {"capitol": "Great Hall", "megafactory": "Ty'Gokor Shipyards", "military_academy": "Hall of Warriors", "garrison": "Warrior Barracks"},
+        "voice": {"battleWon": "Glorious victory at {system}! Qapla'!", "battleLost": "Our warriors died well at {system}. Sto-vo-kor awaits them.",
+                  "battleDrawn": "{system}: the battle is not yet won. Return and finish it!", "colonyFounded": "{system} is claimed for the Empire.",
+                  "colonyCaptured": "{colony} is conquered! Their songs end today.", "colonyLost": "The {empire} has taken {colony}. Vengeance will be ours.",
+                  "techResearched": "Our engineers have mastered {tech}. It will serve in battle.", "empireEliminated": "The {empire} has fallen. A worthy kill."},
+        "neighbours": ["Boreth", "Rura Penthe", "Khitomer", "Ty'Gokor", "Narendra", "Mempa"],
+    },
+    "aviari": {
+        "designs": {"colony_ship": "Ferengi Colony Shuttle", "habitat_ship": "Ferengi Habitat Ship", "tanker": "Latinum Tanker",
+                    "troop_transport": "Liquidator Transport", "minelayer": "Ferengi Minelayer", "outpost_ship": "Trading Post Tender",
+                    "infiltrator": "Smuggler's Shuttle", "supply_ship": "Ferengi Supply Trader"},
+        "ai": {"guard": "# Bodyguard", "siege": "Debt Collector Mk #", "blight": "Liquidator Mk #", "shade": "Smuggler Mk #", "cracker": "Total Liquidation Mk #"},
+        "buildings": {"capitol": "Tower of Commerce", "megafactory": "Nagal Shipyards", "trade_hub": "Ferengi Exchange", "military_academy": "DaiMon School"},
+        "voice": {"battleWon": "Profitable engagement at {system}. Salvage rights are ours.", "battleLost": "Losses at {system}. Write it off and move on.",
+                  "battleDrawn": "{system}: no profit, no loss. Bad business either way.", "colonyFounded": "New market opened at {system}.",
+                  "colonyCaptured": "{colony} has been acquired. At a discount.", "colonyLost": "The {empire} seized {colony}. Send them the bill.",
+                  "techResearched": "{tech} acquired. Patent pending.", "empireEliminated": "The {empire} has gone out of business."},
+        "neighbours": ["Volchok Prime", "Barradas", "Clarus", "Irtok", "Dessica", "Kotawa"],
+    },
+    "mekkan": {
+        "designs": {"colony_ship": "Assimilation Vessel", "habitat_ship": "Borg Habitat Sphere", "tanker": "Borg Tender",
+                    "troop_transport": "Drone Carrier", "minelayer": "Borg Minelayer", "outpost_ship": "Borg Outpost Probe",
+                    "infiltrator": "Borg Infiltration Probe", "supply_ship": "Borg Supply Sphere"},
+        "ai": {"siege": "Assimilation Cube #", "blight": "Nanoprobe Sphere #", "shade": "Shadow Probe #", "cracker": "Annihilation Cube #"},
+        "buildings": {"capitol": "Central Plexus", "megafactory": "Cube Assembly Matrix", "military_academy": "Tactical Node", "garrison": "Maturation Chamber"},
+        "voice": {"battleWon": "Resistance at {system} has ceased.", "battleLost": "Vessels lost at {system}. Adapting.",
+                  "battleDrawn": "{system}: resistance continues. It is futile.", "colonyFounded": "{system} has been added to the Collective.",
+                  "colonyCaptured": "{colony} has been assimilated.", "colonyLost": "The {empire} has severed {colony} from the Collective.",
+                  "techResearched": "{tech} has been assimilated.", "empireEliminated": "The {empire} has been assimilated."},
+        "neighbours": ["Unimatrix 325", "Grid 986", "Unimatrix 424", "Grid 152", "Unimatrix 12", "Sector 9"],
+    },
+    "psyrrh": {
+        "designs": {"colony_ship": "Vulcan Colony Ship", "habitat_ship": "Vulcan Habitat Ship", "tanker": "Vulcan Fuel Tender",
+                    "troop_transport": "Vulcan Defense Transport", "minelayer": "Vulcan Minelayer", "outpost_ship": "Vulcan Outpost Tender",
+                    "infiltrator": "V'Shar Courier", "supply_ship": "Vulcan Supply Ship"},
+        "ai": {"guard": "# Escort", "siege": "D'Kyr Siege Mk #", "blight": "Pa'nar Mk #", "shade": "V'Shar Mk #", "cracker": "Red Matter Mk #"},
+        "buildings": {"capitol": "High Council Chamber", "megafactory": "Vulcan Shipyards", "military_academy": "Mount Seleya", "research_lab": "Science Annex"},
+        "voice": {"battleWon": "The engagement at {system} concluded as calculated.", "battleLost": "We were defeated at {system}. We will analyse our error.",
+                  "battleDrawn": "{system}: the outcome is undetermined.", "colonyFounded": "A colony at {system} is the logical next step.",
+                  "colonyCaptured": "{colony} is now administered by Vulcan.", "colonyLost": "The {empire} has taken {colony}. Regrettable.",
+                  "techResearched": "{tech}: fascinating.", "empireEliminated": "The {empire} has ceased to exist. We note it without satisfaction."},
+        "neighbours": ["T'Khut", "P'Jem", "40 Eridani", "Paan Mokar", "Ankaa", "Mintaka"],
+    },
+    "lithari": {
+        "designs": {"colony_ship": "Tholian Colony Ship", "habitat_ship": "Tholian Heat Sphere", "tanker": "Tholian Tender",
+                    "troop_transport": "Tholian Troop Ship", "minelayer": "Web Mine Spinner", "outpost_ship": "Lattice Outpost Tender",
+                    "infiltrator": "Interphase Scout", "supply_ship": "Tholian Supply Ship"},
+        "ai": {"guard": "# Web Guard", "siege": "Web Siege Mk #", "blight": "Crystal Blight Mk #", "shade": "Interphase Mk #", "cracker": "Lattice Breaker Mk #"},
+        "buildings": {"capitol": "Assembly Spire", "megafactory": "Crystal Forge", "military_academy": "Lattice Hall", "minefield": "Energy Web"},
+        "voice": {"battleWon": "{system}: the web closed on schedule.", "battleLost": "{system}: the web was torn. Unacceptable delay.",
+                  "battleDrawn": "{system}: the web holds, unfinished.", "colonyFounded": "{system} is spun into the Assembly.",
+                  "colonyCaptured": "{colony} lies inside the web.", "colonyLost": "The {empire} has broken into {colony}.",
+                  "techResearched": "{tech} has crystallised.", "empireEliminated": "The {empire} is sealed away. The Assembly is punctual."},
+        "neighbours": ["Tholia Minor", "Lattice Prime", "Azure Web", "Crystal Spire", "Shard", "Heatwell"],
+    },
+}
+for species, extra in TAILOR.items():
+    f = THEME["factions"][species]
+    f["designs"].update(extra["designs"])
+    f["ai"].update(extra["ai"])
+    f.setdefault("rename", {}).setdefault("buildings", {}).update(extra["buildings"])
+    f["voice"] = extra["voice"]
+    f["neighbours"] = extra["neighbours"]

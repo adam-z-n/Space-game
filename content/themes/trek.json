@@ -204,7 +204,7 @@
       },
       "carrier_doctrine": {
         "name": "Fighter Wings",
-        "description": "Attack fighters and Peregrine squadrons."
+        "description": "Attack fighters and strike fighter squadrons."
       },
       "artificial_intelligence": {
         "name": "Positronics",
@@ -243,7 +243,7 @@
         "description": "Jamming and sensor ghosts to make your fleets hard to hit and hard to read."
       },
       "supply_chain": {
-        "name": "Starfleet Logistics",
+        "name": "Fleet Logistics",
         "description": "Supply ships, forward bases and mobile repair docks."
       },
       "mining": {
@@ -518,7 +518,7 @@
         "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Cruiser or larger."
       },
       "drone_bay": {
-        "name": "Peregrine Fighter Bay",
+        "name": "Strike Fighter Bay",
         "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Explorer or larger."
       },
       "point_defense": {
@@ -664,7 +664,7 @@
         "description": "+25% industry here."
       },
       "neural_institute": {
-        "name": "Daystrom Institute",
+        "name": "Science Institute",
         "description": "+25% research here."
       },
       "warp_gate": {
@@ -870,8 +870,8 @@
         "description": "Every hangar launches one more craft."
       },
       "strike_drones": {
-        "name": "Peregrine Fighters",
-        "description": "Unlocks the Peregrine Fighter Bay for explorers and larger."
+        "name": "Strike Fighters",
+        "description": "Unlocks the Strike Fighter Bay for explorers and larger."
       },
       "research_methods": {
         "name": "Research Methods",
@@ -883,7 +883,7 @@
       },
       "neural_networks": {
         "name": "Bio-Neural Gel Packs",
-        "description": "+15% research. Unlocks Daystrom Institutes."
+        "description": "+15% research. Unlocks Science Institutes."
       },
       "planetary_databanks": {
         "name": "Memory Alpha",
@@ -1274,7 +1274,7 @@
         "description": "+4 points for every naval command."
       },
       "officer_academy": {
-        "name": "Starfleet Academy",
+        "name": "Officer Academy",
         "description": "+1 officer for every naval command: one more fleet each."
       },
       "command_ship_analysis": {
@@ -1286,7 +1286,7 @@
         "description": "Fleets can change course in flight and take any order anywhere."
       },
       "fleet_admiralty": {
-        "name": "Starfleet Command",
+        "name": "Fleet Admiralty",
         "description": "+8 points for every naval command."
       },
       "combined_fleet_doctrine": {
@@ -1511,13 +1511,13 @@
     "Admiral"
   ],
   "aiDesignNames": {
-    "line": "Akira Mk #",
-    "raider": "Defiant Mk #",
-    "fortress": "Nebula Mk #",
+    "line": "Cruiser Mk #",
+    "raider": "Escort Mk #",
+    "fortress": "Battleship Mk #",
     "guard": "# Escort",
     "siege": "Bombardment Ship Mk #",
     "blight": "Biogenic Ship Mk #",
-    "shade": "Bird-of-Prey Mk #",
+    "shade": "Cloaked Raider Mk #",
     "cracker": "Trilithium Ship Mk #"
   },
   "terms": {
@@ -1541,12 +1541,25 @@
       },
       "startingDesigns": {
         "scout": "Danube Runabout",
-        "frigate": "Miranda"
+        "frigate": "Miranda",
+        "colony_ship": "Sydney Colony Transport",
+        "habitat_ship": "Olympic Habitat Ship",
+        "tanker": "Oberth Fuel Tender",
+        "troop_transport": "Steamrunner Assault Transport",
+        "minelayer": "Saber Minelayer",
+        "outpost_ship": "Constellation Outpost Tender",
+        "infiltrator": "Section 31 Runabout",
+        "supply_ship": "Nebula Support Ship"
       },
       "aiDesignNames": {
         "line": "Akira Mk #",
         "raider": "Defiant Mk #",
-        "fortress": "Sovereign Mk #"
+        "fortress": "Sovereign Mk #",
+        "guard": "# Escort",
+        "siege": "Nebula Siege Mk #",
+        "blight": "Section 31 Vector Mk #",
+        "shade": "Pegasus Mk #",
+        "cracker": "Genesis Mk #"
       },
       "officerNames": [
         "Shelby",
@@ -1583,6 +1596,24 @@
         },
         "header": "Stellar cartography"
       },
+      "voice": {
+        "battleWon": "Starfleet prevails at {system}.",
+        "battleLost": "Starfleet withdraws from {system}. Casualties are heavy.",
+        "battleDrawn": "Engagement at {system}: no decisive result.",
+        "colonyFounded": "A new Federation colony at {system}.",
+        "colonyCaptured": "{colony} is under Federation protection.",
+        "colonyLost": "{colony} has fallen to the {empire}.",
+        "techResearched": "Starfleet engineering reports: {tech} is ready.",
+        "empireEliminated": "The {empire} is no more. Starfleet offers humanitarian aid."
+      },
+      "neighbours": [
+        "Alpha Centauri",
+        "Andoria",
+        "Tellar Prime",
+        "Wolf 359",
+        "Betazed",
+        "Deneva"
+      ],
       "greetings": {
         "start": "Space: the final frontier. These are the voyages of your Federation.",
         "victory": "The Federation endures, and the galaxy is at peace.",
@@ -2446,6 +2477,64 @@
             }
           ]
         }
+      },
+      "names": {
+        "techs": {
+          "strike_drones": {
+            "name": "Peregrine Fighters",
+            "description": "Unlocks the Peregrine Fighter Bay for explorers and larger."
+          },
+          "neural_networks": {
+            "name": "Bio-Neural Gel Packs",
+            "description": "+15% research. Unlocks Daystrom Institutes."
+          },
+          "officer_academy": {
+            "name": "Starfleet Academy",
+            "description": "+1 officer for every naval command: one more fleet each."
+          },
+          "fleet_admiralty": {
+            "name": "Starfleet Command",
+            "description": "+8 points for every naval command."
+          }
+        },
+        "components": {
+          "drone_bay": {
+            "name": "Peregrine Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Explorer or larger."
+          }
+        },
+        "buildings": {
+          "capitol": {
+            "name": "Palais de la Concorde",
+            "description": "Seat of government."
+          },
+          "neural_institute": {
+            "name": "Daystrom Institute",
+            "description": "+25% research here."
+          },
+          "military_academy": {
+            "name": "Starfleet Tactical",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Utopia Planitia Fleet Yards",
+            "description": "+10 industry."
+          },
+          "star_fortress": {
+            "name": "Starbase",
+            "description": "300 hp, four 12-damage guns."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Fighter Wings",
+            "description": "Attack fighters and Peregrine fighter squadrons."
+          },
+          "supply_chain": {
+            "name": "Starfleet Logistics",
+            "description": "Supply ships, forward bases and mobile repair docks."
+          }
+        }
       }
     },
     "saurak": {
@@ -2463,12 +2552,25 @@
       },
       "startingDesigns": {
         "scout": "Jem'Hadar Scout",
-        "frigate": "Jem'Hadar Attack Ship"
+        "frigate": "Jem'Hadar Attack Ship",
+        "colony_ship": "Vorta Colony Transport",
+        "habitat_ship": "Karemma Habitat Ship",
+        "tanker": "Ketracel Tender",
+        "troop_transport": "Jem'Hadar Troop Ship",
+        "minelayer": "Dominion Minelayer",
+        "outpost_ship": "Dominion Outpost Tender",
+        "infiltrator": "Changeling Courier",
+        "supply_ship": "Ketracel Supply Ship"
       },
       "aiDesignNames": {
         "line": "Battle Cruiser Mk #",
         "raider": "Attack Ship Mk #",
-        "fortress": "Dreadnought Mk #"
+        "fortress": "Dreadnought Mk #",
+        "guard": "# Jem'Hadar Escort",
+        "siege": "Siege Cruiser Mk #",
+        "blight": "Vorta Bioweapon Mk #",
+        "shade": "Shrouded Attack Ship Mk #",
+        "cracker": "Founders' Wrath Mk #"
       },
       "officerNames": [
         "Weyoun",
@@ -2501,6 +2603,24 @@
         },
         "header": "Vorta command // obedience"
       },
+      "voice": {
+        "battleWon": "The Jem'Hadar have won at {system}. Victory is life.",
+        "battleLost": "The Jem'Hadar fell at {system}. They died obedient.",
+        "battleDrawn": "{system}: the battle continues. The Founders are patient.",
+        "colonyFounded": "{system} is brought into the Dominion.",
+        "colonyCaptured": "{colony} now serves the Founders.",
+        "colonyLost": "The {empire} has taken {colony}. The Founders are displeased.",
+        "techResearched": "The Vorta present {tech} to the Founders.",
+        "empireEliminated": "The {empire} has been brought to order."
+      },
+      "neighbours": [
+        "Karemma",
+        "Dosi",
+        "Kurill Prime",
+        "Rondac",
+        "Vandros",
+        "Teplan"
+      ],
       "greetings": {
         "start": "Obedience brings victory. Victory is life.",
         "victory": "The Dominion brings order to the galaxy.",
@@ -2912,6 +3032,192 @@
             }
           ]
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Jem'Hadar Battle Cruisers",
+            "description": "Unlocks the Jem'Hadar Battle Cruiser hull."
+          },
+          "capital_ships": {
+            "name": "Jem'Hadar Battleships",
+            "description": "Unlocks the Jem'Hadar Battleship hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Dominion Dreadnoughts",
+            "description": "Unlocks the Dominion Dreadnought hull."
+          },
+          "microfabrication": {
+            "name": "Isolinear Microfabrication",
+            "description": "+1 slot on Jem'Hadar Battle Cruisers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Attack Fighters",
+            "description": "Unlocks the Attack Fighter Bay for Jem'Hadar Battle Cruisers and larger."
+          },
+          "strike_drones": {
+            "name": "Jem'Hadar Fighters",
+            "description": "Unlocks the Jem'Hadar Fighter Bay for Jem'Hadar Battleships and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Fleet Command Uplink for Jem'Hadar Battleships and Dominion Dreadnoughts."
+          },
+          "point_defense": {
+            "name": "Point-Defense Polarons",
+            "description": "Unlocks Point-Defense Polarons against missiles and fighters."
+          },
+          "heavy_lasers": {
+            "name": "Polaron Arrays",
+            "description": "Unlocks the Polaron Array."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Torpedoes for Jem'Hadar Battle Cruisers and larger."
+          },
+          "bioweapons": {
+            "name": "Biogenic Weapons",
+            "description": "Unlocks the Biogenic Weapon for Jem'Hadar Battle Cruisers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Weapons",
+            "description": "Unlocks the Trilithium Device: a Dominion Dreadnought weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "flak_batteries": {
+            "name": "Spread Polarons",
+            "description": "Unlocks the Spread Polarons: a short-range gun that doubles as point defense."
+          },
+          "singularity_charges": {
+            "name": "Isolytic Weapons",
+            "description": "Unlocks the Isolytic Burst for Jem'Hadar Battleships and larger: a hit strikes every ship in the target's fleet."
+          },
+          "particle_beams": {
+            "name": "Heavy Polarons",
+            "description": "Unlocks the Heavy Polaron Array."
+          },
+          "phase_cannons": {
+            "name": "Pulse Polarons",
+            "description": "Unlocks the Pulse Polaron Cannon. +10% weapon damage."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Polaron Lance",
+            "description": "Unlocks the Spinal Polaron Lance for Jem'Hadar Battleships and larger."
+          },
+          "planetary_defense": {
+            "name": "Planetary Defense",
+            "description": "+15% colony defenses. Unlocks Polaron Emplacements."
+          },
+          "powered_armor": {
+            "name": "Polaron Rifles",
+            "description": "+35% troop strength."
+          },
+          "officer_academy": {
+            "name": "Vorta Training",
+            "description": "+1 officer for every naval command: one more fleet each."
+          },
+          "fleet_admiralty": {
+            "name": "Vorta Command",
+            "description": "+8 points for every naval command."
+          }
+        },
+        "components": {
+          "laser": {
+            "name": "Polaron Bank",
+            "description": "3 damage, 75% accuracy, medium range."
+          },
+          "heavy_laser": {
+            "name": "Polaron Array",
+            "description": "6 damage, 75% accuracy, medium range."
+          },
+          "fighter_bay": {
+            "name": "Attack Fighter Bay",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Jem'Hadar Battle Cruiser or larger."
+          },
+          "drone_bay": {
+            "name": "Jem'Hadar Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Jem'Hadar Battleship or larger."
+          },
+          "point_defense": {
+            "name": "Point-Defense Polarons",
+            "description": "Each mount gives a 15% chance to shoot down every missile or fighter aimed at its fleet (up to 60%)."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Torpedoes",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Jem'Hadar Battle Cruiser or larger."
+          },
+          "plague_bomb": {
+            "name": "Biogenic Weapon",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a bomb bay does. A colony it wipes out leaves its planet blighted for 100 turns. Jem'Hadar Battle Cruiser or larger."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Device",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Dominion Dreadnoughts only."
+          },
+          "flak_battery": {
+            "name": "Spread Polarons",
+            "description": "2 damage, 70% accuracy, short range; also counts as 2 point defense mounts against missiles and fighters."
+          },
+          "singularity_charge": {
+            "name": "Isolytic Burst",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Jem'Hadar Battleship or larger."
+          },
+          "command_network": {
+            "name": "Fleet Command Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Jem'Hadar Battleship or larger."
+          },
+          "particle_beam": {
+            "name": "Heavy Polaron Array",
+            "description": "14 damage, 80% accuracy, medium range."
+          },
+          "phase_cannon": {
+            "name": "Pulse Polaron Cannon",
+            "description": "20 damage, 80% accuracy, medium range."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Polaron Lance",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Jem'Hadar Battleship or larger."
+          }
+        },
+        "buildings": {
+          "capitol": {
+            "name": "Great Link",
+            "description": "Seat of government."
+          },
+          "neural_institute": {
+            "name": "Founders' Archive",
+            "description": "+25% research here."
+          },
+          "ground_battery": {
+            "name": "Polaron Emplacement",
+            "description": "Surface guns: 20 hp, one 7-damage gun."
+          },
+          "garrison": {
+            "name": "Jem'Hadar Barracks",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Jem'Hadar Training Grounds",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Dominion Shipyards",
+            "description": "+10 industry."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Fighter Wings",
+            "description": "Attack fighters and Jem'Hadar fighter squadrons."
+          },
+          "beams": {
+            "name": "Polarons",
+            "description": "Accurate medium-range energy weapons."
+          },
+          "kinetics": {
+            "name": "Disruptors",
+            "description": "Short-range, shield-piercing guns and the spinal polaron lance."
+          }
+        }
       }
     },
     "felari": {
@@ -2929,12 +3235,25 @@
       },
       "startingDesigns": {
         "scout": "Talon Scout",
-        "frigate": "Shrike Warbird"
+        "frigate": "Shrike Warbird",
+        "colony_ship": "Romulan Colony Ship",
+        "habitat_ship": "Remus Habitat Ship",
+        "tanker": "Singularity Tender",
+        "troop_transport": "Reman Troop Ship",
+        "minelayer": "Cloaked Minelayer",
+        "outpost_ship": "Neutral Zone Outpost Tender",
+        "infiltrator": "Tal Shiar Scout",
+        "supply_ship": "Romulan Supply Ship"
       },
       "aiDesignNames": {
         "line": "Warbird Mk #",
         "raider": "Shrike Mk #",
-        "fortress": "D'deridex Mk #"
+        "fortress": "D'deridex Mk #",
+        "guard": "# Shield Warbird",
+        "siege": "Valdore Mk #",
+        "blight": "Thalaron Mk #",
+        "shade": "Tal Shiar Mk #",
+        "cracker": "Singularity Mk #"
       },
       "officerNames": [
         "Tomalak",
@@ -2974,6 +3293,24 @@
         },
         "header": "Tal Shiar // restricted"
       },
+      "voice": {
+        "battleWon": "Our warbirds decloaked at {system}. The enemy never saw us.",
+        "battleLost": "Defeat at {system}. The Praetor will want names.",
+        "battleDrawn": "{system}: both fleets withdraw. We will be patient.",
+        "colonyFounded": "The Empire extends its reach to {system}.",
+        "colonyCaptured": "{colony} belongs to Romulus.",
+        "colonyLost": "The {empire} has taken {colony}. They will regret it.",
+        "techResearched": "The Tal Shiar delivers {tech}.",
+        "empireEliminated": "The {empire} is gone. Romulus remembers."
+      },
+      "neighbours": [
+        "Remus",
+        "Galorndon Core",
+        "Algeron",
+        "Abraxas",
+        "Nelvana",
+        "Rator"
+      ],
       "greetings": {
         "start": "The Romulan Star Empire watches, and waits.",
         "victory": "The galaxy bows to Romulus.",
@@ -3361,6 +3698,200 @@
             }
           ]
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Mogai Warbirds",
+            "description": "Unlocks the Mogai Warbird hull."
+          },
+          "capital_ships": {
+            "name": "D'deridex Warbirds",
+            "description": "Unlocks the D'deridex Warbird hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Scimitars",
+            "description": "Unlocks the Scimitar hull."
+          },
+          "microfabrication": {
+            "name": "Isolinear Microfabrication",
+            "description": "+1 slot on Mogai Warbirds and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Attack Fighters",
+            "description": "Unlocks the Attack Fighter Bay for Mogai Warbirds and larger."
+          },
+          "strike_drones": {
+            "name": "Strike Fighters",
+            "description": "Unlocks the Strike Fighter Bay for D'deridex Warbirds and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Fleet Command Uplink for D'deridex Warbirds and Scimitars."
+          },
+          "point_defense": {
+            "name": "Point-Defense Disruptors",
+            "description": "Unlocks Point-Defense Disruptors against missiles and fighters."
+          },
+          "heavy_lasers": {
+            "name": "Disruptor Arrays",
+            "description": "Unlocks the Disruptor Array."
+          },
+          "guided_torpedoes": {
+            "name": "Photon Torpedoes",
+            "description": "Unlocks the Plasma Torpedo."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Torpedoes for Mogai Warbirds and larger."
+          },
+          "bioweapons": {
+            "name": "Biogenic Weapons",
+            "description": "Unlocks the Biogenic Weapon for Mogai Warbirds and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Weapons",
+            "description": "Unlocks the Trilithium Device: a Scimitar weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "flak_batteries": {
+            "name": "Spread Disruptors",
+            "description": "Unlocks the Spread Disruptors: a short-range gun that doubles as point defense."
+          },
+          "singularity_charges": {
+            "name": "Isolytic Weapons",
+            "description": "Unlocks the Isolytic Burst for D'deridex Warbirds and larger: a hit strikes every ship in the target's fleet."
+          },
+          "particle_beams": {
+            "name": "Advanced Disruptors",
+            "description": "Unlocks the Advanced Disruptor Array."
+          },
+          "phase_cannons": {
+            "name": "Pulse Disruptors",
+            "description": "Unlocks the Pulse Disruptor Cannon. +10% weapon damage."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Disruptor Lance",
+            "description": "Unlocks the Spinal Disruptor Lance for D'deridex Warbirds and larger."
+          },
+          "planetary_defense": {
+            "name": "Planetary Defense",
+            "description": "+15% colony defenses. Unlocks Disruptor Emplacements."
+          },
+          "powered_armor": {
+            "name": "Disruptor Rifles",
+            "description": "+35% troop strength."
+          },
+          "officer_academy": {
+            "name": "Imperial Fleet Academy",
+            "description": "+1 officer for every naval command: one more fleet each."
+          },
+          "fleet_admiralty": {
+            "name": "Imperial Fleet Command",
+            "description": "+8 points for every naval command."
+          }
+        },
+        "components": {
+          "laser": {
+            "name": "Disruptor Bank",
+            "description": "3 damage, 75% accuracy, medium range."
+          },
+          "heavy_laser": {
+            "name": "Disruptor Array",
+            "description": "6 damage, 75% accuracy, medium range."
+          },
+          "torpedo": {
+            "name": "Plasma Torpedo",
+            "description": "12 damage, 50% accuracy, long range. Missile: point defense can shoot it down. 3 salvos, then it must rearm at a colony or depot."
+          },
+          "fighter_bay": {
+            "name": "Attack Fighter Bay",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Mogai Warbird or larger."
+          },
+          "drone_bay": {
+            "name": "Strike Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. D'deridex Warbird or larger."
+          },
+          "point_defense": {
+            "name": "Point-Defense Disruptors",
+            "description": "Each mount gives a 15% chance to shoot down every missile or fighter aimed at its fleet (up to 60%)."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Torpedoes",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Mogai Warbird or larger."
+          },
+          "plague_bomb": {
+            "name": "Biogenic Weapon",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a bomb bay does. A colony it wipes out leaves its planet blighted for 100 turns. Mogai Warbird or larger."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Device",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Scimitars only."
+          },
+          "flak_battery": {
+            "name": "Spread Disruptors",
+            "description": "2 damage, 70% accuracy, short range; also counts as 2 point defense mounts against missiles and fighters."
+          },
+          "singularity_charge": {
+            "name": "Isolytic Burst",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; D'deridex Warbird or larger."
+          },
+          "command_network": {
+            "name": "Fleet Command Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. D'deridex Warbird or larger."
+          },
+          "particle_beam": {
+            "name": "Advanced Disruptor Array",
+            "description": "14 damage, 80% accuracy, medium range."
+          },
+          "phase_cannon": {
+            "name": "Pulse Disruptor Cannon",
+            "description": "20 damage, 80% accuracy, medium range."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Disruptor Lance",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. D'deridex Warbird or larger."
+          }
+        },
+        "buildings": {
+          "capitol": {
+            "name": "Romulan Senate",
+            "description": "Seat of government."
+          },
+          "neural_institute": {
+            "name": "Tal Shiar Institute",
+            "description": "+25% research here."
+          },
+          "ground_battery": {
+            "name": "Disruptor Emplacement",
+            "description": "Surface guns: 20 hp, one 7-damage gun."
+          },
+          "garrison": {
+            "name": "Reman Barracks",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Tal Shiar Training Center",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Imperial Shipyards",
+            "description": "+10 industry."
+          }
+        },
+        "researchSchools": {
+          "beams": {
+            "name": "Disruptors",
+            "description": "Accurate medium-range energy weapons."
+          },
+          "missiles": {
+            "name": "Torpedoes",
+            "description": "Long-range plasma, quantum and transphasic torpedoes."
+          },
+          "kinetics": {
+            "name": "Disruptors",
+            "description": "Short-range, shield-piercing guns and the spinal disruptor lance."
+          }
+        }
       }
     },
     "kraal": {
@@ -3378,12 +3909,25 @@
       },
       "startingDesigns": {
         "scout": "Hideki Scout",
-        "frigate": "Hutet"
+        "frigate": "Hutet",
+        "colony_ship": "Cardassian Colony Ship",
+        "habitat_ship": "Cardassian Habitat Ship",
+        "tanker": "Groumall Tender",
+        "troop_transport": "Cardassian Troop Transport",
+        "minelayer": "Cardassian Minelayer",
+        "outpost_ship": "Ore Station Tender",
+        "infiltrator": "Obsidian Order Courier",
+        "supply_ship": "Groumall Supply Ship"
       },
       "aiDesignNames": {
         "line": "Galor Mk #",
         "raider": "Hideki Mk #",
-        "fortress": "Keldon Mk #"
+        "fortress": "Keldon Mk #",
+        "guard": "# Guard Galor",
+        "siege": "Keldon Siege Mk #",
+        "blight": "Obsidian Plague Mk #",
+        "shade": "Obsidian Order Mk #",
+        "cracker": "Dreadnought Missile Mk #"
       },
       "officerNames": [
         "Dukat",
@@ -3418,6 +3962,24 @@
         },
         "header": "Central command // Obsidian Order"
       },
+      "voice": {
+        "battleWon": "Victory at {system}, for the glory of Cardassia.",
+        "battleLost": "Defeat at {system}. Central Command will hold an inquiry.",
+        "battleDrawn": "{system}: the fighting is undecided.",
+        "colonyFounded": "{system} is annexed to the Union.",
+        "colonyCaptured": "{colony} has been annexed. Order will be restored.",
+        "colonyLost": "The {empire} has occupied {colony}.",
+        "techResearched": "The Obsidian Order reports: {tech} is ours.",
+        "empireEliminated": "The {empire} has been crushed. Cardassia is served."
+      },
+      "neighbours": [
+        "Bajor",
+        "Chin'toka",
+        "Septimus",
+        "Kelvas",
+        "Trelka",
+        "Loval"
+      ],
       "greetings": {
         "start": "The State is everything. Cardassia will be served.",
         "victory": "Cardassia's order reaches every star.",
@@ -3818,6 +4380,192 @@
             }
           ]
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Galor Cruisers",
+            "description": "Unlocks the Galor Cruiser hull."
+          },
+          "capital_ships": {
+            "name": "Keldon Battleships",
+            "description": "Unlocks the Keldon Battleship hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Hutet Dreadnoughts",
+            "description": "Unlocks the Hutet Dreadnought hull."
+          },
+          "microfabrication": {
+            "name": "Isolinear Microfabrication",
+            "description": "+1 slot on Galor Cruisers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Attack Fighters",
+            "description": "Unlocks the Attack Fighter Bay for Galor Cruisers and larger."
+          },
+          "strike_drones": {
+            "name": "Hideki Fighters",
+            "description": "Unlocks the Hideki Fighter Bay for Keldon Battleships and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Fleet Command Uplink for Keldon Battleships and Hutet Dreadnoughts."
+          },
+          "point_defense": {
+            "name": "Point-Defense Disruptors",
+            "description": "Unlocks Point-Defense Disruptors against missiles and fighters."
+          },
+          "heavy_lasers": {
+            "name": "Disruptor Arrays",
+            "description": "Unlocks the Disruptor Array."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Torpedoes for Galor Cruisers and larger."
+          },
+          "bioweapons": {
+            "name": "Biogenic Weapons",
+            "description": "Unlocks the Biogenic Weapon for Galor Cruisers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Weapons",
+            "description": "Unlocks the Trilithium Device: a Hutet Dreadnought weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "flak_batteries": {
+            "name": "Spread Disruptors",
+            "description": "Unlocks the Spread Disruptors: a short-range gun that doubles as point defense."
+          },
+          "singularity_charges": {
+            "name": "Isolytic Weapons",
+            "description": "Unlocks the Isolytic Burst for Keldon Battleships and larger: a hit strikes every ship in the target's fleet."
+          },
+          "particle_beams": {
+            "name": "Spiral-Wave Disruptors",
+            "description": "Unlocks the Spiral-Wave Disruptor Array."
+          },
+          "phase_cannons": {
+            "name": "Pulse Disruptors",
+            "description": "Unlocks the Pulse Disruptor Cannon. +10% weapon damage."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Disruptor Lance",
+            "description": "Unlocks the Spinal Disruptor Lance for Keldon Battleships and larger."
+          },
+          "planetary_defense": {
+            "name": "Planetary Defense",
+            "description": "+15% colony defenses. Unlocks Disruptor Emplacements."
+          },
+          "powered_armor": {
+            "name": "Disruptor Rifles",
+            "description": "+35% troop strength."
+          },
+          "officer_academy": {
+            "name": "War College",
+            "description": "+1 officer for every naval command: one more fleet each."
+          },
+          "fleet_admiralty": {
+            "name": "Central Command",
+            "description": "+8 points for every naval command."
+          }
+        },
+        "components": {
+          "laser": {
+            "name": "Disruptor Bank",
+            "description": "3 damage, 75% accuracy, medium range."
+          },
+          "heavy_laser": {
+            "name": "Disruptor Array",
+            "description": "6 damage, 75% accuracy, medium range."
+          },
+          "fighter_bay": {
+            "name": "Attack Fighter Bay",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Galor Cruiser or larger."
+          },
+          "drone_bay": {
+            "name": "Hideki Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Keldon Battleship or larger."
+          },
+          "point_defense": {
+            "name": "Point-Defense Disruptors",
+            "description": "Each mount gives a 15% chance to shoot down every missile or fighter aimed at its fleet (up to 60%)."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Torpedoes",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Galor Cruiser or larger."
+          },
+          "plague_bomb": {
+            "name": "Biogenic Weapon",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a bomb bay does. A colony it wipes out leaves its planet blighted for 100 turns. Galor Cruiser or larger."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Device",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Hutet Dreadnoughts only."
+          },
+          "flak_battery": {
+            "name": "Spread Disruptors",
+            "description": "2 damage, 70% accuracy, short range; also counts as 2 point defense mounts against missiles and fighters."
+          },
+          "singularity_charge": {
+            "name": "Isolytic Burst",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Keldon Battleship or larger."
+          },
+          "command_network": {
+            "name": "Fleet Command Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Keldon Battleship or larger."
+          },
+          "particle_beam": {
+            "name": "Spiral-Wave Disruptor Array",
+            "description": "14 damage, 80% accuracy, medium range."
+          },
+          "phase_cannon": {
+            "name": "Pulse Disruptor Cannon",
+            "description": "20 damage, 80% accuracy, medium range."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Disruptor Lance",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Keldon Battleship or larger."
+          }
+        },
+        "buildings": {
+          "capitol": {
+            "name": "Detapa Council Chamber",
+            "description": "Seat of government."
+          },
+          "neural_institute": {
+            "name": "Obsidian Order Archive",
+            "description": "+25% research here."
+          },
+          "ground_battery": {
+            "name": "Disruptor Emplacement",
+            "description": "Surface guns: 20 hp, one 7-damage gun."
+          },
+          "military_academy": {
+            "name": "Cardassian Institute of War",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Cardassian Shipyards",
+            "description": "+10 industry."
+          },
+          "star_fortress": {
+            "name": "Nor Station",
+            "description": "300 hp, four 12-damage guns."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Fighter Wings",
+            "description": "Attack fighters and Hideki fighter squadrons."
+          },
+          "beams": {
+            "name": "Disruptors",
+            "description": "Accurate medium-range energy weapons."
+          },
+          "kinetics": {
+            "name": "Disruptors",
+            "description": "Short-range, shield-piercing guns and the spinal disruptor lance."
+          }
+        }
       }
     },
     "ursoni": {
@@ -3835,13 +4583,25 @@
       },
       "startingDesigns": {
         "scout": "B'rel Scout",
-        "frigate": "Bird-of-Prey"
+        "frigate": "Bird-of-Prey",
+        "colony_ship": "Klingon Colony Ship",
+        "habitat_ship": "Klingon Habitat Ship",
+        "tanker": "Toron Fuel Tender",
+        "troop_transport": "Warrior Transport",
+        "minelayer": "Klingon Minelayer",
+        "outpost_ship": "Klingon Outpost Tender",
+        "infiltrator": "Cloaked Scout",
+        "supply_ship": "Toron Supply Ship"
       },
       "aiDesignNames": {
         "line": "Vor'cha Mk #",
         "raider": "Bird-of-Prey Mk #",
         "fortress": "Negh'Var Mk #",
-        "guard": "# Warrior"
+        "guard": "# Warrior",
+        "siege": "K't'inga Siege Mk #",
+        "blight": "Augment Virus Mk #",
+        "shade": "Cloaked Bird-of-Prey Mk #",
+        "cracker": "Praxis Mk #"
       },
       "officerNames": [
         "Martok",
@@ -3883,6 +4643,24 @@
         },
         "header": "House of Martok // war room"
       },
+      "voice": {
+        "battleWon": "Glorious victory at {system}! Qapla'!",
+        "battleLost": "Our warriors died well at {system}. Sto-vo-kor awaits them.",
+        "battleDrawn": "{system}: the battle is not yet won. Return and finish it!",
+        "colonyFounded": "{system} is claimed for the Empire.",
+        "colonyCaptured": "{colony} is conquered! Their songs end today.",
+        "colonyLost": "The {empire} has taken {colony}. Vengeance will be ours.",
+        "techResearched": "Our engineers have mastered {tech}. It will serve in battle.",
+        "empireEliminated": "The {empire} has fallen. A worthy kill."
+      },
+      "neighbours": [
+        "Boreth",
+        "Rura Penthe",
+        "Khitomer",
+        "Ty'Gokor",
+        "Narendra",
+        "Mempa"
+      ],
       "greetings": {
         "start": "Today is a good day to die. Qapla'!",
         "victory": "The songs of this victory will be sung in Sto-vo-kor.",
@@ -4423,6 +5201,192 @@
             }
           ]
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "K't'inga Cruisers",
+            "description": "Unlocks the K't'inga Cruiser hull."
+          },
+          "capital_ships": {
+            "name": "Vor'cha Attack Cruisers",
+            "description": "Unlocks the Vor'cha Attack Cruiser hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Negh'Var Warships",
+            "description": "Unlocks the Negh'Var Warship hull."
+          },
+          "microfabrication": {
+            "name": "Isolinear Microfabrication",
+            "description": "+1 slot on K't'inga Cruisers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Attack Fighters",
+            "description": "Unlocks the Attack Fighter Bay for K't'inga Cruisers and larger."
+          },
+          "strike_drones": {
+            "name": "Raptor Fighters",
+            "description": "Unlocks the Raptor Fighter Bay for Vor'cha Attack Cruisers and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Fleet Command Uplink for Vor'cha Attack Cruisers and Negh'Var Warships."
+          },
+          "point_defense": {
+            "name": "Point-Defense Disruptors",
+            "description": "Unlocks Point-Defense Disruptors against missiles and fighters."
+          },
+          "heavy_lasers": {
+            "name": "Disruptor Arrays",
+            "description": "Unlocks the Disruptor Array."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Torpedoes for K't'inga Cruisers and larger."
+          },
+          "bioweapons": {
+            "name": "Biogenic Weapons",
+            "description": "Unlocks the Biogenic Weapon for K't'inga Cruisers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Weapons",
+            "description": "Unlocks the Trilithium Device: a Negh'Var Warship weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "flak_batteries": {
+            "name": "Spread Disruptors",
+            "description": "Unlocks the Spread Disruptors: a short-range gun that doubles as point defense."
+          },
+          "singularity_charges": {
+            "name": "Isolytic Weapons",
+            "description": "Unlocks the Isolytic Burst for Vor'cha Attack Cruisers and larger: a hit strikes every ship in the target's fleet."
+          },
+          "particle_beams": {
+            "name": "Advanced Disruptors",
+            "description": "Unlocks the Advanced Disruptor Array."
+          },
+          "phase_cannons": {
+            "name": "Pulse Disruptors",
+            "description": "Unlocks the Pulse Disruptor Cannon. +10% weapon damage."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Disruptor Lance",
+            "description": "Unlocks the Spinal Disruptor Lance for Vor'cha Attack Cruisers and larger."
+          },
+          "planetary_defense": {
+            "name": "Planetary Defense",
+            "description": "+15% colony defenses. Unlocks Disruptor Emplacements."
+          },
+          "powered_armor": {
+            "name": "Disruptor Rifles",
+            "description": "+35% troop strength."
+          },
+          "officer_academy": {
+            "name": "Warrior Academy",
+            "description": "+1 officer for every naval command: one more fleet each."
+          },
+          "fleet_admiralty": {
+            "name": "Klingon High Command",
+            "description": "+8 points for every naval command."
+          }
+        },
+        "components": {
+          "laser": {
+            "name": "Disruptor Bank",
+            "description": "3 damage, 75% accuracy, medium range."
+          },
+          "heavy_laser": {
+            "name": "Disruptor Array",
+            "description": "6 damage, 75% accuracy, medium range."
+          },
+          "fighter_bay": {
+            "name": "Attack Fighter Bay",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. K't'inga Cruiser or larger."
+          },
+          "drone_bay": {
+            "name": "Raptor Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Vor'cha Attack Cruiser or larger."
+          },
+          "point_defense": {
+            "name": "Point-Defense Disruptors",
+            "description": "Each mount gives a 15% chance to shoot down every missile or fighter aimed at its fleet (up to 60%)."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Torpedoes",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. K't'inga Cruiser or larger."
+          },
+          "plague_bomb": {
+            "name": "Biogenic Weapon",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a bomb bay does. A colony it wipes out leaves its planet blighted for 100 turns. K't'inga Cruiser or larger."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Device",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Negh'Var Warships only."
+          },
+          "flak_battery": {
+            "name": "Spread Disruptors",
+            "description": "2 damage, 70% accuracy, short range; also counts as 2 point defense mounts against missiles and fighters."
+          },
+          "singularity_charge": {
+            "name": "Isolytic Burst",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Vor'cha Attack Cruiser or larger."
+          },
+          "command_network": {
+            "name": "Fleet Command Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Vor'cha Attack Cruiser or larger."
+          },
+          "particle_beam": {
+            "name": "Advanced Disruptor Array",
+            "description": "14 damage, 80% accuracy, medium range."
+          },
+          "phase_cannon": {
+            "name": "Pulse Disruptor Cannon",
+            "description": "20 damage, 80% accuracy, medium range."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Disruptor Lance",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Vor'cha Attack Cruiser or larger."
+          }
+        },
+        "buildings": {
+          "capitol": {
+            "name": "Great Hall",
+            "description": "Seat of government."
+          },
+          "neural_institute": {
+            "name": "Imperial Science Institute",
+            "description": "+25% research here."
+          },
+          "ground_battery": {
+            "name": "Disruptor Emplacement",
+            "description": "Surface guns: 20 hp, one 7-damage gun."
+          },
+          "garrison": {
+            "name": "Warrior Barracks",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Hall of Warriors",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Ty'Gokor Shipyards",
+            "description": "+10 industry."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Fighter Wings",
+            "description": "Attack fighters and Raptor fighter squadrons."
+          },
+          "beams": {
+            "name": "Disruptors",
+            "description": "Accurate medium-range energy weapons."
+          },
+          "kinetics": {
+            "name": "Disruptors",
+            "description": "Short-range, shield-piercing guns and the spinal disruptor lance."
+          }
+        }
       }
     },
     "aviari": {
@@ -4440,12 +5404,25 @@
       },
       "startingDesigns": {
         "scout": "Ferengi Shuttle",
-        "frigate": "D'Kora Raider"
+        "frigate": "D'Kora Raider",
+        "colony_ship": "Ferengi Colony Shuttle",
+        "habitat_ship": "Ferengi Habitat Ship",
+        "tanker": "Latinum Tanker",
+        "troop_transport": "Liquidator Transport",
+        "minelayer": "Ferengi Minelayer",
+        "outpost_ship": "Trading Post Tender",
+        "infiltrator": "Smuggler's Shuttle",
+        "supply_ship": "Ferengi Supply Trader"
       },
       "aiDesignNames": {
         "line": "Marauder Mk #",
         "raider": "Raider Mk #",
-        "fortress": "Flagship Mk #"
+        "fortress": "Flagship Mk #",
+        "guard": "# Bodyguard",
+        "siege": "Debt Collector Mk #",
+        "blight": "Liquidator Mk #",
+        "shade": "Smuggler Mk #",
+        "cracker": "Total Liquidation Mk #"
       },
       "officerNames": [
         "Bok",
@@ -4480,6 +5457,24 @@
         },
         "header": "Rules of Acquisition // ledger"
       },
+      "voice": {
+        "battleWon": "Profitable engagement at {system}. Salvage rights are ours.",
+        "battleLost": "Losses at {system}. Write it off and move on.",
+        "battleDrawn": "{system}: no profit, no loss. Bad business either way.",
+        "colonyFounded": "New market opened at {system}.",
+        "colonyCaptured": "{colony} has been acquired. At a discount.",
+        "colonyLost": "The {empire} seized {colony}. Send them the bill.",
+        "techResearched": "{tech} acquired. Patent pending.",
+        "empireEliminated": "The {empire} has gone out of business."
+      },
+      "neighbours": [
+        "Volchok Prime",
+        "Barradas",
+        "Clarus",
+        "Irtok",
+        "Dessica",
+        "Kotawa"
+      ],
       "greetings": {
         "start": "Rule of Acquisition #34: War is good for business.",
         "victory": "Rule of Acquisition #10: Greed is eternal. Every world is now a customer.",
@@ -4804,6 +5799,122 @@
             }
           ]
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "D'Kora Marauders",
+            "description": "Unlocks the D'Kora Marauder hull."
+          },
+          "capital_ships": {
+            "name": "Marauder Flagships",
+            "description": "Unlocks the Marauder Flagship hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Nagus Flagships",
+            "description": "Unlocks the Nagus Flagship hull."
+          },
+          "microfabrication": {
+            "name": "Isolinear Microfabrication",
+            "description": "+1 slot on D'Kora Marauders and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Attack Fighters",
+            "description": "Unlocks the Attack Fighter Bay for D'Kora Marauders and larger."
+          },
+          "strike_drones": {
+            "name": "Strike Fighters",
+            "description": "Unlocks the Strike Fighter Bay for Marauder Flagships and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Fleet Command Uplink for Marauder Flagships and Nagus Flagships."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Torpedoes for D'Kora Marauders and larger."
+          },
+          "bioweapons": {
+            "name": "Biogenic Weapons",
+            "description": "Unlocks the Biogenic Weapon for D'Kora Marauders and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Weapons",
+            "description": "Unlocks the Trilithium Device: a Nagus Flagship weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "singularity_charges": {
+            "name": "Isolytic Weapons",
+            "description": "Unlocks the Isolytic Burst for Marauder Flagships and larger: a hit strikes every ship in the target's fleet."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Phaser Lance",
+            "description": "Unlocks the Spinal Phaser Lance for Marauder Flagships and larger."
+          },
+          "officer_academy": {
+            "name": "DaiMon Academy",
+            "description": "+1 officer for every naval command: one more fleet each."
+          },
+          "fleet_admiralty": {
+            "name": "Nagal Admiralty",
+            "description": "+8 points for every naval command."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "Attack Fighter Bay",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. D'Kora Marauder or larger."
+          },
+          "drone_bay": {
+            "name": "Strike Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Marauder Flagship or larger."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Torpedoes",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. D'Kora Marauder or larger."
+          },
+          "plague_bomb": {
+            "name": "Biogenic Weapon",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a bomb bay does. A colony it wipes out leaves its planet blighted for 100 turns. D'Kora Marauder or larger."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Device",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Nagus Flagships only."
+          },
+          "singularity_charge": {
+            "name": "Isolytic Burst",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Marauder Flagship or larger."
+          },
+          "command_network": {
+            "name": "Fleet Command Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Marauder Flagship or larger."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Phaser Lance",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Marauder Flagship or larger."
+          }
+        },
+        "buildings": {
+          "capitol": {
+            "name": "Tower of Commerce",
+            "description": "Seat of government."
+          },
+          "neural_institute": {
+            "name": "Ferengi Commerce Institute",
+            "description": "+25% research here."
+          },
+          "trade_hub": {
+            "name": "Ferengi Exchange",
+            "description": "+4 latinums."
+          },
+          "military_academy": {
+            "name": "DaiMon School",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Nagal Shipyards",
+            "description": "+10 industry."
+          }
+        }
       }
     },
     "mekkan": {
@@ -4821,13 +5932,25 @@
       },
       "startingDesigns": {
         "scout": "Borg Probe",
-        "frigate": "Borg Sphere"
+        "frigate": "Borg Sphere",
+        "colony_ship": "Assimilation Vessel",
+        "habitat_ship": "Borg Habitat Sphere",
+        "tanker": "Borg Tender",
+        "troop_transport": "Drone Carrier",
+        "minelayer": "Borg Minelayer",
+        "outpost_ship": "Borg Outpost Probe",
+        "infiltrator": "Borg Infiltration Probe",
+        "supply_ship": "Borg Supply Sphere"
       },
       "aiDesignNames": {
         "line": "Cube #",
         "raider": "Sphere #",
         "fortress": "Tactical Cube #",
-        "guard": "# Escort Sphere"
+        "guard": "# Escort Sphere",
+        "siege": "Assimilation Cube #",
+        "blight": "Nanoprobe Sphere #",
+        "shade": "Shadow Probe #",
+        "cracker": "Annihilation Cube #"
       },
       "officerNames": [
         "One of Nine",
@@ -4863,6 +5986,24 @@
         },
         "header": "Unimatrix 01 // subcommand"
       },
+      "voice": {
+        "battleWon": "Resistance at {system} has ceased.",
+        "battleLost": "Vessels lost at {system}. Adapting.",
+        "battleDrawn": "{system}: resistance continues. It is futile.",
+        "colonyFounded": "{system} has been added to the Collective.",
+        "colonyCaptured": "{colony} has been assimilated.",
+        "colonyLost": "The {empire} has severed {colony} from the Collective.",
+        "techResearched": "{tech} has been assimilated.",
+        "empireEliminated": "The {empire} has been assimilated."
+      },
+      "neighbours": [
+        "Unimatrix 325",
+        "Grid 986",
+        "Unimatrix 424",
+        "Grid 152",
+        "Unimatrix 12",
+        "Sector 9"
+      ],
       "greetings": {
         "start": "We are the Borg. Resistance is futile.",
         "victory": "All are assimilated. The Collective is complete.",
@@ -7722,6 +8863,192 @@
           ],
           "half": []
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Borg Diamonds",
+            "description": "Unlocks the Borg Diamond hull."
+          },
+          "capital_ships": {
+            "name": "Borg Cubes",
+            "description": "Unlocks the Borg Cube hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Borg Tactical Cubes",
+            "description": "Unlocks the Borg Tactical Cube hull."
+          },
+          "microfabrication": {
+            "name": "Isolinear Microfabrication",
+            "description": "+1 slot on Borg Diamonds and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Attack Fighters",
+            "description": "Unlocks the Attack Fighter Bay for Borg Diamonds and larger."
+          },
+          "strike_drones": {
+            "name": "Assimilation Drones",
+            "description": "Unlocks the Assimilation Drone Bay for Borg Cubes and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Fleet Command Uplink for Borg Cubes and Borg Tactical Cubes."
+          },
+          "point_defense": {
+            "name": "Point-Defense Cutting Beams",
+            "description": "Unlocks Point-Defense Cutting Beams against missiles and fighters."
+          },
+          "heavy_lasers": {
+            "name": "Cutting Beam Arrays",
+            "description": "Unlocks the Cutting Beam Array."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Torpedoes for Borg Diamonds and larger."
+          },
+          "bioweapons": {
+            "name": "Biogenic Weapons",
+            "description": "Unlocks the Biogenic Weapon for Borg Diamonds and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Weapons",
+            "description": "Unlocks the Trilithium Device: a Borg Tactical Cube weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "flak_batteries": {
+            "name": "Spread Cutting Beams",
+            "description": "Unlocks the Spread Cutting Beams: a short-range gun that doubles as point defense."
+          },
+          "singularity_charges": {
+            "name": "Isolytic Weapons",
+            "description": "Unlocks the Isolytic Burst for Borg Cubes and larger: a hit strikes every ship in the target's fleet."
+          },
+          "particle_beams": {
+            "name": "Heavy Cutting Beams",
+            "description": "Unlocks the Heavy Cutting Beam Array."
+          },
+          "phase_cannons": {
+            "name": "Pulse Cutting Beams",
+            "description": "Unlocks the Pulse Cutting Beam Cannon. +10% weapon damage."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Cutting Beam Lance",
+            "description": "Unlocks the Spinal Cutting Beam Lance for Borg Cubes and larger."
+          },
+          "planetary_defense": {
+            "name": "Planetary Defense",
+            "description": "+15% colony defenses. Unlocks Cutting Beam Emplacements."
+          },
+          "powered_armor": {
+            "name": "Cutting Beam Rifles",
+            "description": "+35% troop strength."
+          },
+          "officer_academy": {
+            "name": "Tactical Subroutines",
+            "description": "+1 officer for every naval command: one more fleet each."
+          },
+          "fleet_admiralty": {
+            "name": "Unimatrix Command",
+            "description": "+8 points for every naval command."
+          }
+        },
+        "components": {
+          "laser": {
+            "name": "Cutting Beam Bank",
+            "description": "3 damage, 75% accuracy, medium range."
+          },
+          "heavy_laser": {
+            "name": "Cutting Beam Array",
+            "description": "6 damage, 75% accuracy, medium range."
+          },
+          "fighter_bay": {
+            "name": "Attack Fighter Bay",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Borg Diamond or larger."
+          },
+          "drone_bay": {
+            "name": "Assimilation Drone Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Borg Cube or larger."
+          },
+          "point_defense": {
+            "name": "Point-Defense Cutting Beams",
+            "description": "Each mount gives a 15% chance to shoot down every missile or fighter aimed at its fleet (up to 60%)."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Torpedoes",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Borg Diamond or larger."
+          },
+          "plague_bomb": {
+            "name": "Biogenic Weapon",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a bomb bay does. A colony it wipes out leaves its planet blighted for 100 turns. Borg Diamond or larger."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Device",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Borg Tactical Cubes only."
+          },
+          "flak_battery": {
+            "name": "Spread Cutting Beams",
+            "description": "2 damage, 70% accuracy, short range; also counts as 2 point defense mounts against missiles and fighters."
+          },
+          "singularity_charge": {
+            "name": "Isolytic Burst",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Borg Cube or larger."
+          },
+          "command_network": {
+            "name": "Fleet Command Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Borg Cube or larger."
+          },
+          "particle_beam": {
+            "name": "Heavy Cutting Beam Array",
+            "description": "14 damage, 80% accuracy, medium range."
+          },
+          "phase_cannon": {
+            "name": "Pulse Cutting Beam Cannon",
+            "description": "20 damage, 80% accuracy, medium range."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Cutting Beam Lance",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Borg Cube or larger."
+          }
+        },
+        "buildings": {
+          "capitol": {
+            "name": "Central Plexus",
+            "description": "Seat of government."
+          },
+          "neural_institute": {
+            "name": "Assimilation Nexus",
+            "description": "+25% research here."
+          },
+          "ground_battery": {
+            "name": "Cutting Beam Emplacement",
+            "description": "Surface guns: 20 hp, one 7-damage gun."
+          },
+          "garrison": {
+            "name": "Maturation Chamber",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Tactical Node",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Cube Assembly Matrix",
+            "description": "+10 industry."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Fighter Wings",
+            "description": "Attack fighters and drone squadrons."
+          },
+          "beams": {
+            "name": "Cutting Beams",
+            "description": "Accurate medium-range energy weapons."
+          },
+          "kinetics": {
+            "name": "Disruptors",
+            "description": "Short-range, shield-piercing guns and the spinal cutting beam lance."
+          }
+        }
       }
     },
     "psyrrh": {
@@ -7739,12 +9066,25 @@
       },
       "startingDesigns": {
         "scout": "Suurok Scout",
-        "frigate": "Sh'Rath"
+        "frigate": "Sh'Rath",
+        "colony_ship": "Vulcan Colony Ship",
+        "habitat_ship": "Vulcan Habitat Ship",
+        "tanker": "Vulcan Fuel Tender",
+        "troop_transport": "Vulcan Defense Transport",
+        "minelayer": "Vulcan Minelayer",
+        "outpost_ship": "Vulcan Outpost Tender",
+        "infiltrator": "V'Shar Courier",
+        "supply_ship": "Vulcan Supply Ship"
       },
       "aiDesignNames": {
         "line": "D'Kyr Mk #",
         "raider": "Suurok Mk #",
-        "fortress": "Defense Cruiser Mk #"
+        "fortress": "Defense Cruiser Mk #",
+        "guard": "# Escort",
+        "siege": "D'Kyr Siege Mk #",
+        "blight": "Pa'nar Mk #",
+        "shade": "V'Shar Mk #",
+        "cracker": "Red Matter Mk #"
       },
       "officerNames": [
         "Sopek",
@@ -7779,6 +9119,24 @@
         },
         "header": "Vulcan High Command // logic"
       },
+      "voice": {
+        "battleWon": "The engagement at {system} concluded as calculated.",
+        "battleLost": "We were defeated at {system}. We will analyse our error.",
+        "battleDrawn": "{system}: the outcome is undetermined.",
+        "colonyFounded": "A colony at {system} is the logical next step.",
+        "colonyCaptured": "{colony} is now administered by Vulcan.",
+        "colonyLost": "The {empire} has taken {colony}. Regrettable.",
+        "techResearched": "{tech}: fascinating.",
+        "empireEliminated": "The {empire} has ceased to exist. We note it without satisfaction."
+      },
+      "neighbours": [
+        "T'Khut",
+        "P'Jem",
+        "40 Eridani",
+        "Paan Mokar",
+        "Ankaa",
+        "Mintaka"
+      ],
       "greetings": {
         "start": "Live long and prosper. Logic will guide us.",
         "victory": "The logical outcome has been achieved.",
@@ -8101,6 +9459,122 @@
           ],
           "half": []
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "D'Kyr Cruisers",
+            "description": "Unlocks the D'Kyr Cruiser hull."
+          },
+          "capital_ships": {
+            "name": "Vulcan Battle Cruisers",
+            "description": "Unlocks the Vulcan Battle Cruiser hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Vulcan Defense Cruisers",
+            "description": "Unlocks the Vulcan Defense Cruiser hull."
+          },
+          "microfabrication": {
+            "name": "Isolinear Microfabrication",
+            "description": "+1 slot on D'Kyr Cruisers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Attack Fighters",
+            "description": "Unlocks the Attack Fighter Bay for D'Kyr Cruisers and larger."
+          },
+          "strike_drones": {
+            "name": "Strike Fighters",
+            "description": "Unlocks the Strike Fighter Bay for Vulcan Battle Cruisers and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Fleet Command Uplink for Vulcan Battle Cruisers and Vulcan Defense Cruisers."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Torpedoes for D'Kyr Cruisers and larger."
+          },
+          "bioweapons": {
+            "name": "Biogenic Weapons",
+            "description": "Unlocks the Biogenic Weapon for D'Kyr Cruisers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Weapons",
+            "description": "Unlocks the Trilithium Device: a Vulcan Defense Cruiser weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "singularity_charges": {
+            "name": "Isolytic Weapons",
+            "description": "Unlocks the Isolytic Burst for Vulcan Battle Cruisers and larger: a hit strikes every ship in the target's fleet."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Phaser Lance",
+            "description": "Unlocks the Spinal Phaser Lance for Vulcan Battle Cruisers and larger."
+          },
+          "officer_academy": {
+            "name": "Vulcan Defense Academy",
+            "description": "+1 officer for every naval command: one more fleet each."
+          },
+          "fleet_admiralty": {
+            "name": "Vulcan High Command",
+            "description": "+8 points for every naval command."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "Attack Fighter Bay",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. D'Kyr Cruiser or larger."
+          },
+          "drone_bay": {
+            "name": "Strike Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Vulcan Battle Cruiser or larger."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Torpedoes",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. D'Kyr Cruiser or larger."
+          },
+          "plague_bomb": {
+            "name": "Biogenic Weapon",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a bomb bay does. A colony it wipes out leaves its planet blighted for 100 turns. D'Kyr Cruiser or larger."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Device",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Vulcan Defense Cruisers only."
+          },
+          "singularity_charge": {
+            "name": "Isolytic Burst",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Vulcan Battle Cruiser or larger."
+          },
+          "command_network": {
+            "name": "Fleet Command Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Vulcan Battle Cruiser or larger."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Phaser Lance",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Vulcan Battle Cruiser or larger."
+          }
+        },
+        "buildings": {
+          "capitol": {
+            "name": "High Council Chamber",
+            "description": "Seat of government."
+          },
+          "research_lab": {
+            "name": "Science Annex",
+            "description": "+2 research."
+          },
+          "neural_institute": {
+            "name": "Vulcan Science Academy",
+            "description": "+25% research here."
+          },
+          "military_academy": {
+            "name": "Mount Seleya",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Vulcan Shipyards",
+            "description": "+10 industry."
+          }
+        }
       }
     },
     "lithari": {
@@ -8118,12 +9592,25 @@
       },
       "startingDesigns": {
         "scout": "Tholian Scout",
-        "frigate": "Web Spinner"
+        "frigate": "Web Spinner",
+        "colony_ship": "Tholian Colony Ship",
+        "habitat_ship": "Tholian Heat Sphere",
+        "tanker": "Tholian Tender",
+        "troop_transport": "Tholian Troop Ship",
+        "minelayer": "Web Mine Spinner",
+        "outpost_ship": "Lattice Outpost Tender",
+        "infiltrator": "Interphase Scout",
+        "supply_ship": "Tholian Supply Ship"
       },
       "aiDesignNames": {
         "line": "Spinner Mk #",
         "raider": "Lancet Mk #",
-        "fortress": "Tower Ship Mk #"
+        "fortress": "Tower Ship Mk #",
+        "guard": "# Web Guard",
+        "siege": "Web Siege Mk #",
+        "blight": "Crystal Blight Mk #",
+        "shade": "Interphase Mk #",
+        "cracker": "Lattice Breaker Mk #"
       },
       "officerNames": [
         "Loskene",
@@ -8154,6 +9641,24 @@
         },
         "header": "Tholian Assembly // lattice"
       },
+      "voice": {
+        "battleWon": "{system}: the web closed on schedule.",
+        "battleLost": "{system}: the web was torn. Unacceptable delay.",
+        "battleDrawn": "{system}: the web holds, unfinished.",
+        "colonyFounded": "{system} is spun into the Assembly.",
+        "colonyCaptured": "{colony} lies inside the web.",
+        "colonyLost": "The {empire} has broken into {colony}.",
+        "techResearched": "{tech} has crystallised.",
+        "empireEliminated": "The {empire} is sealed away. The Assembly is punctual."
+      },
+      "neighbours": [
+        "Tholia Minor",
+        "Lattice Prime",
+        "Azure Web",
+        "Crystal Spire",
+        "Shard",
+        "Heatwell"
+      ],
       "greetings": {
         "start": "The Assembly is punctual. Your borders are now ours.",
         "victory": "The web is complete. The Assembly holds the galaxy.",
@@ -8355,6 +9860,188 @@
             }
           ],
           "half": []
+        }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Tholian Cruisers",
+            "description": "Unlocks the Tholian Cruiser hull."
+          },
+          "capital_ships": {
+            "name": "Tholian Tower Ships",
+            "description": "Unlocks the Tholian Tower Ship hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Tholian Dreadnoughts",
+            "description": "Unlocks the Tholian Dreadnought hull."
+          },
+          "microfabrication": {
+            "name": "Isolinear Microfabrication",
+            "description": "+1 slot on Tholian Cruisers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Attack Fighters",
+            "description": "Unlocks the Attack Fighter Bay for Tholian Cruisers and larger."
+          },
+          "strike_drones": {
+            "name": "Strike Fighters",
+            "description": "Unlocks the Strike Fighter Bay for Tholian Tower Ships and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Fleet Command Uplink for Tholian Tower Ships and Tholian Dreadnoughts."
+          },
+          "point_defense": {
+            "name": "Point-Defense Tholian Beams",
+            "description": "Unlocks Point-Defense Tholian Beams against missiles and fighters."
+          },
+          "heavy_lasers": {
+            "name": "Tholian Beam Arrays",
+            "description": "Unlocks the Tholian Beam Array."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Torpedoes for Tholian Cruisers and larger."
+          },
+          "bioweapons": {
+            "name": "Biogenic Weapons",
+            "description": "Unlocks the Biogenic Weapon for Tholian Cruisers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Weapons",
+            "description": "Unlocks the Trilithium Device: a Tholian Dreadnought weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "flak_batteries": {
+            "name": "Spread Tholian Beams",
+            "description": "Unlocks the Spread Tholian Beams: a short-range gun that doubles as point defense."
+          },
+          "singularity_charges": {
+            "name": "Isolytic Weapons",
+            "description": "Unlocks the Isolytic Burst for Tholian Tower Ships and larger: a hit strikes every ship in the target's fleet."
+          },
+          "particle_beams": {
+            "name": "Heavy Tholian Beams",
+            "description": "Unlocks the Heavy Tholian Beam Array."
+          },
+          "phase_cannons": {
+            "name": "Pulse Tholian Beams",
+            "description": "Unlocks the Pulse Tholian Beam Cannon. +10% weapon damage."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Tholian Beam Lance",
+            "description": "Unlocks the Spinal Tholian Beam Lance for Tholian Tower Ships and larger."
+          },
+          "planetary_defense": {
+            "name": "Planetary Defense",
+            "description": "+15% colony defenses. Unlocks Tholian Beam Emplacements."
+          },
+          "powered_armor": {
+            "name": "Tholian Beam Rifles",
+            "description": "+35% troop strength."
+          },
+          "officer_academy": {
+            "name": "Lattice Academy",
+            "description": "+1 officer for every naval command: one more fleet each."
+          },
+          "fleet_admiralty": {
+            "name": "Assembly Command",
+            "description": "+8 points for every naval command."
+          }
+        },
+        "components": {
+          "laser": {
+            "name": "Tholian Beam Bank",
+            "description": "3 damage, 75% accuracy, medium range."
+          },
+          "heavy_laser": {
+            "name": "Tholian Beam Array",
+            "description": "6 damage, 75% accuracy, medium range."
+          },
+          "fighter_bay": {
+            "name": "Attack Fighter Bay",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Tholian Cruiser or larger."
+          },
+          "drone_bay": {
+            "name": "Strike Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Tholian Tower Ship or larger."
+          },
+          "point_defense": {
+            "name": "Point-Defense Tholian Beams",
+            "description": "Each mount gives a 15% chance to shoot down every missile or fighter aimed at its fleet (up to 60%)."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Torpedoes",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Tholian Cruiser or larger."
+          },
+          "plague_bomb": {
+            "name": "Biogenic Weapon",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a bomb bay does. A colony it wipes out leaves its planet blighted for 100 turns. Tholian Cruiser or larger."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Device",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Tholian Dreadnoughts only."
+          },
+          "flak_battery": {
+            "name": "Spread Tholian Beams",
+            "description": "2 damage, 70% accuracy, short range; also counts as 2 point defense mounts against missiles and fighters."
+          },
+          "singularity_charge": {
+            "name": "Isolytic Burst",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Tholian Tower Ship or larger."
+          },
+          "command_network": {
+            "name": "Fleet Command Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Tholian Tower Ship or larger."
+          },
+          "particle_beam": {
+            "name": "Heavy Tholian Beam Array",
+            "description": "14 damage, 80% accuracy, medium range."
+          },
+          "phase_cannon": {
+            "name": "Pulse Tholian Beam Cannon",
+            "description": "20 damage, 80% accuracy, medium range."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Tholian Beam Lance",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Tholian Tower Ship or larger."
+          }
+        },
+        "buildings": {
+          "capitol": {
+            "name": "Assembly Spire",
+            "description": "Seat of government."
+          },
+          "neural_institute": {
+            "name": "Crystal Archive",
+            "description": "+25% research here."
+          },
+          "ground_battery": {
+            "name": "Tholian Beam Emplacement",
+            "description": "Surface guns: 20 hp, one 7-damage gun."
+          },
+          "minefield": {
+            "name": "Energy Web",
+            "description": "Keeps 30 mine strength in this system."
+          },
+          "military_academy": {
+            "name": "Lattice Hall",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Crystal Forge",
+            "description": "+10 industry."
+          }
+        },
+        "researchSchools": {
+          "beams": {
+            "name": "Tholian Beams",
+            "description": "Accurate medium-range energy weapons."
+          },
+          "kinetics": {
+            "name": "Disruptors",
+            "description": "Short-range, shield-piercing guns and the spinal Tholian beam lance."
+          }
         }
       }
     }

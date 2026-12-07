@@ -12,8 +12,8 @@ THEME = {
     "terms": {"tagline": "A long time ago in a galaxy far, far away…"},
     "officerRanks": ["Lieutenant", "Commander", "Captain", "Admiral"],
     "aiDesignNames": {
-        "line": "Victory Mk #", "raider": "Arquitens Mk #", "fortress": "Dreadnaught Mk #", "guard": "# Escort",
-        "siege": "Bombardment Cruiser Mk #", "blight": "Plague Ship Mk #", "shade": "Stealth Raider Mk #", "cracker": "Death Star Mk #",
+        "line": "Cruiser Mk #", "raider": "Corvette Mk #", "fortress": "Dreadnaught Mk #", "guard": "# Escort",
+        "siege": "Bombardment Cruiser Mk #", "blight": "Plague Ship Mk #", "shade": "Stealth Raider Mk #", "cracker": "Planet Killer Mk #",
     },
     "empires": [
         {"name": "Galactic Empire", "color": "#cfd8dc"},
@@ -57,7 +57,7 @@ THEME = {
             "cybernetics": {"name": "Cybernetics", "description": "Implants for scientists, soldiers and crews."},
             "heavy_industry": {"name": "Foundries", "description": "Industry and cheaper starships."},
             "ship_architecture": {"name": "Starship Engineering", "description": "Tougher hulls, compact systems and damage control."},
-            "carrier_doctrine": {"name": "Starfighter Corps", "description": "TIE wings and droid starfighters."},
+            "carrier_doctrine": {"name": "Starfighter Corps", "description": "Starfighter wings and strike fighters."},
             "artificial_intelligence": {"name": "Droid Intelligence", "description": "Droid brains for research and industry."},
             "command_control": {"name": "Fleet Command", "description": "Command ship networks."},
             "cyber_school": {"name": "Slicing", "description": "Slicing enemy ships, protecting your own, stealing secrets."},
@@ -74,7 +74,7 @@ THEME = {
             "missiles": {"name": "Ordnance", "description": "Long-range concussion missiles and proton torpedoes."},
             "kinetics": {"name": "Rail Guns", "description": "Short-range, shield-piercing guns and the axial turbolaser."},
             "fortress": {"name": "Fortifications", "description": "Planetary shields, battle stations, fortress worlds."},
-            "armor": {"name": "Armor", "description": "Beskar, ablative durasteel and self-repairing hulls."},
+            "armor": {"name": "Armor", "description": "Phrik, ablative durasteel and self-repairing hulls."},
             "shields_assault": {"name": "Shields & Assault", "description": "Strong shields, invasion doctrine and elite commandos."},
         },
         "species": {
@@ -110,10 +110,10 @@ THEME = {
             "colony_module": "Colony Module", "habitat_module": "Floating City Module", "fuel_tank": "Fuel Pod",
             "troop_bay": "Troop Bay", "mine_layer": "Mine Dispenser", "gauss_cannon": "Rail Gun",
             "hellfire_missile": "Proton Torpedo", "plasma_lance": "Blaster Cannon", "starburst_torpedo": "Heavy Proton Torpedo",
-            "disruptor": "Heavy Rail Gun", "fighter_bay": "TIE Fighter Hangar", "drone_bay": "Droid Starfighter Bay",
+            "disruptor": "Heavy Rail Gun", "fighter_bay": "Starfighter Hangar", "drone_bay": "Strike Fighter Bay",
             "point_defense": "Point-Defense Lasers", "targeting_computer": "Targeting Computer", "ecm_jammer": "Sensor Jammer",
             "cyber_suite": "Slicer Suite", "firewall": "Code Lock", "combat_thrusters": "Maneuvering Jets",
-            "crystalline_armor": "Beskar Plating", "deflector_v": "Military Deflector", "bomb_bay": "Bombardment Battery",
+            "crystalline_armor": "Phrik Plating", "deflector_v": "Military Deflector", "bomb_bay": "Bombardment Battery",
             "plague_bomb": "Candorian Plague", "planet_cracker": "Superlaser", "flak_battery": "Flak Cannon",
             "ion_cannon": "Ion Cannon", "emp_torpedo": "Ion Torpedo", "graviton_lance": "Gravity Well Projector",
             "nanite_swarm": "Buzz Droids", "phase_torpedo": "Shadow Bomb", "singularity_charge": "Seismic Charge",
@@ -135,7 +135,7 @@ THEME = {
         "techs": {
             # Biology
             "hydroponics": "Moisture Farming", "controlled_environments": "Sealed Domes", "subterranean_habitats": "Underground Cities",
-            "planetary_medicine": "Bacta Therapy", "terraforming": "Terraforming", "cloning_centers": "Kaminoan Cloning",
+            "planetary_medicine": "Bacta Therapy", "terraforming": "Terraforming", "cloning_centers": "Cloning Vats",
             "gene_tailoring": "Genetic Engineering", "adaptive_physiology": "Adaptive Physiology", "uplifted_workers": "Uplifted Workforce",
             "advanced_hydroponics": "Agricultural Domes", "soil_enrichment": "Soil Engineering", "gaia_transformation": "Garden Worlds",
             "living_worlds": "Living Worlds", "neural_implants": "Cyborg Implants", "augmented_soldiers": "Combat Stims",
@@ -144,16 +144,16 @@ THEME = {
             "automation": "Automation", "outpost_construction": "Prefab Outposts", "cruiser_hulls": "Light Cruisers",
             "field_repair": "Field Repair", "robotic_workforce": "Worker Droids", "capital_ships": "Star Destroyers",
             "nano_assembly": "Droid Foundries", "dreadnought_hulls": "Super Star Destroyers", "deep_core_mining": "Deep Core Mining",
-            "megafactories": "Starship Foundries", "orbital_shipyards": "Kuat Drive Yards", "reinforced_frames": "Reinforced Hulls",
+            "megafactories": "Starship Foundries", "orbital_shipyards": "Orbital Shipyards", "reinforced_frames": "Reinforced Hulls",
             "miniaturization": "Miniaturization", "microfabrication": "Microfabrication", "molecular_assembly": "Molecular Assembly",
-            "gas_giant_habitats": "Cloud Cities", "damage_control": "Damage Control", "fighter_squadrons": "TIE Squadrons",
-            "flight_operations": "Flight Operations", "strike_drones": "Droid Starfighters",
+            "gas_giant_habitats": "Cloud Cities", "damage_control": "Damage Control", "fighter_squadrons": "Starfighter Squadrons",
+            "flight_operations": "Flight Operations", "strike_drones": "Strike Fighters",
             # Computers & Droids
             "research_methods": "Research Methods", "battle_computers": "Targeting Computers", "neural_networks": "Droid Brains",
             "planetary_databanks": "HoloNet", "quantum_computing": "Fire-Control Computers", "expert_systems": "Expert Droids",
             "autonomous_factories": "Autonomous Foundries", "sentient_computers": "Thinking Droids", "fleet_command": "Fleet Command",
             "tactical_datalinks": "Tactical Datalinks", "battle_coordination": "Battle Meditation", "cyber_warfare": "Slicing",
-            "hardened_firewalls": "Code Locks", "data_theft": "Data Theft", "officer_academy": "Imperial Academy",
+            "hardened_firewalls": "Code Locks", "data_theft": "Data Theft", "officer_academy": "Naval Academy",
             "fleet_admiralty": "Admiralty", "combined_fleet_doctrine": "Combined Fleet Doctrine", "chain_of_command": "Chain of Command",
             # Hyperdrives
             "ion_drives": "Ion Engines", "combat_thrusters": "Maneuvering Jets", "fusion_drives": "Hyperdrives",
@@ -165,19 +165,19 @@ THEME = {
             "improved_scanners": "Long-Range Scanners", "point_defense": "Point-Defense Lasers", "electronic_warfare": "Electronic Warfare",
             "deep_space_arrays": "Deep Space Arrays", "long_range_probes": "Probe Droids", "cloaking": "Stygium Cloaks",
             "stealth_hulls": "Stealth Hulls", "holographic_decoys": "Holographic Decoys", "tachyon_scanners": "Cloak Detectors",
-            "spy_networks": "Bothan Spies", "galactic_survey": "Galactic Survey", "sensor_jamming": "Sensor Jamming",
+            "spy_networks": "Spy Networks", "galactic_survey": "Galactic Survey", "sensor_jamming": "Sensor Jamming",
             "sensor_spoofing": "False Transponders", "signal_masking": "Signal Masking", "command_ship_analysis": "Command Ship Analysis",
             "subspace_command": "HoloNet Command",
             # Trade & Smuggling
             "colonial_administration": "Colonial Administration", "extended_tanks": "Extended Supply", "mine_warfare": "Mine Warfare",
             "supply_lines": "Supply Lines", "trade_networks": "Trade Routes", "fleet_replenishment": "Fleet Replenishment",
             "forward_depots": "Forward Bases", "mobile_shipyards": "Mobile Shipyards", "asteroid_mining": "Asteroid Mining",
-            "gas_giant_harvesting": "Tibanna Gas Mining", "deep_space_habitats": "Mining Colonies", "interstellar_banking": "Banking Clan",
+            "gas_giant_harvesting": "Tibanna Gas Mining", "deep_space_habitats": "Mining Colonies", "interstellar_banking": "Interstellar Banking",
             "free_trade_zones": "Free Trade Zones", "corporate_charters": "Smugglers' Deals", "mass_accelerator_mines": "Heavy Space Mines",
             "naval_staff_college": "Naval Staff College",
             # Weapons
             "heavy_lasers": "Heavy Laser Cannons", "ground_forces": "Ground Forces", "special_operations": "Special Operations",
-            "guided_torpedoes": "Concussion Missiles", "orbital_bombardment": "Base Delta Zero", "planet_cracker": "Superlaser",
+            "guided_torpedoes": "Concussion Missiles", "orbital_bombardment": "Orbital Bombardment", "planet_cracker": "Superlaser",
             "flak_batteries": "Flak Cannons", "ion_cannons": "Ion Cannons", "emp_torpedoes": "Ion Torpedoes",
             "graviton_weapons": "Gravity Well Projectors", "nanite_weapons": "Buzz Droids", "phase_torpedoes": "Shadow Bombs",
             "singularity_charges": "Seismic Charges", "weapon_calibration": "Weapon Calibration", "plasma_lances": "Blaster Cannons",
@@ -186,9 +186,9 @@ THEME = {
             "spinal_mass_driver": "Axial Turbolaser", "disruptors": "Heavy Rail Guns",
             # Defense
             "hunter_killer_satellites": "Defense Satellites", "composite_armor": "Reinforced Durasteel", "planetary_defense": "Planetary Defense",
-            "deflector_shields": "Deflector Shields", "powered_armor": "Stormtrooper Armor", "hardened_shields": "Heavy Deflectors",
+            "deflector_shields": "Deflector Shields", "powered_armor": "Trooper Armor", "hardened_shields": "Heavy Deflectors",
             "orbital_fortresses": "Golan Platforms", "planetary_shields": "Planetary Shields", "star_fortresses": "Battle Stations",
-            "citadel_worlds": "Fortress Worlds", "crystalline_armor": "Beskar Armor", "reactive_armor": "Ablative Durasteel",
+            "citadel_worlds": "Fortress Worlds", "crystalline_armor": "Phrik Armor", "reactive_armor": "Ablative Durasteel",
             "self_repairing_hulls": "Self-Repairing Hulls", "assault_doctrine": "Assault Doctrine", "deflector_v": "Military Deflectors",
             "elite_commandos": "Elite Commandos",
         },
@@ -392,3 +392,156 @@ for species, ui in {
     "felari": {"style": "mandalore", "palette": {"ph": "#ffb07a", "text": "#e3ecf2", "muted": "#7d8891", "accent": "#e86a2a", "warn": "#ffb07a"}, "header": "Clan council // this is the way"},
 }.items():
     THEME["factions"][species]["ui"] = ui
+
+# The words theme descriptions use for hull classes ("Star Destroyers and larger"), swapped for each faction's own.
+THEME["hullWords"] = {"Super Star Destroyer": "dreadnought", "Star Destroyer": "battleship", "light cruiser": "cruiser", "Light cruiser": "cruiser", "Light Cruiser": "cruiser"}
+
+
+def fighters(name):
+    """A faction's own starfighters in hangars, squadrons and the carrier school."""
+    return {"Starfighter Hangar": f"{name} Hangar", "Starfighter Squadrons": f"{name} Squadrons", "Starfighter wings": f"{name} wings"}
+
+
+# Each faction's own starfighters and institutions: word swaps through every name and description, and renames.
+FACTION_NAMES = {
+    "terran": {"swaps": fighters("TIE Fighter") | {"TIE Fighter Squadrons": "TIE Squadrons", "Strike Fighter": "TIE Interceptor", "strike fighter": "TIE Interceptor"},
+               "rename": {"techs": {"officer_academy": "Imperial Academy", "orbital_shipyards": "Kuat Drive Yards", "orbital_bombardment": "Base Delta Zero", "powered_armor": "Stormtrooper Armor"}}},
+    "lithari": {"swaps": fighters("X-wing") | {"Strike Fighter": "B-wing", "strike fighter": "B-wing"},
+                "rename": {"techs": {"spy_networks": "Bothan Spies", "orbital_shipyards": "Mon Cala Shipyards", "officer_academy": "Alliance Officer Corps"}}},
+    "mekkan": {"swaps": fighters("Vulture Droid") | {"Strike Fighter": "Droid Tri-Fighter", "strike fighter": "droid tri-fighter"},
+               "rename": {"techs": {"interstellar_banking": "Banking Clan", "orbital_shipyards": "Foundry Shipyards", "officer_academy": "Tactical Droid Programming"}}},
+    "saurak": {"swaps": fighters("ARC-170") | {"Strike Fighter": "V-wing", "strike fighter": "V-wing"},
+               "rename": {"techs": {"cloning_centers": "Kaminoan Cloning", "powered_armor": "Clone Trooper Armor", "orbital_shipyards": "Kuat Drive Yards", "officer_academy": "Clone Officer Training"}}},
+    "felari": {"swaps": fighters("Fang Fighter") | {"Phrik": "Beskar", "Strike Fighter": "Kom'rk Fighter", "strike fighter": "Kom'rk fighter"},
+               "rename": {"techs": {"powered_armor": "Beskar'gam", "officer_academy": "Clan Training"}}},
+    "aviari": {"swaps": fighters("Headhunter"),
+               "rename": {"techs": {"spy_networks": "Kajidic Informants", "interstellar_banking": "Hutt Credit Houses"}}},
+    "psyrrh": {"swaps": fighters("Clawcraft"),
+               "rename": {"techs": {"officer_academy": "Taharim Academy", "spy_networks": "Expansionary Intelligence"}}},
+    "ursoni": {"swaps": fighters("Wookiee Fighter"),
+               "rename": {"techs": {"officer_academy": "Clan Warrior Training"}}},
+    "kraal": {"swaps": fighters("Nantex"),
+              "rename": {"techs": {"officer_academy": "Warrior Caste Training"}}},
+}
+for species, extra in FACTION_NAMES.items():
+    THEME["factions"][species].update(extra)
+
+# Each faction's whole starting fleet, every AI design line, its capital and key buildings, turn-report lines in its
+# own voice ({system}, {colony}, {tech}, {empire}) and the stars around its capital.
+TAILOR = {
+    "terran": {
+        "designs": {"colony_ship": "Imperial Colony Transport", "habitat_ship": "Imperial Habitat Barge", "tanker": "Imperial Fuel Tender",
+                    "troop_transport": "Sentinel Landing Craft", "minelayer": "Imperial Minelayer", "outpost_ship": "Imperial Outpost Hauler",
+                    "infiltrator": "ISB Stealth Courier", "supply_ship": "Imperial Supply Carrier"},
+        "ai": {"guard": "# Escort", "siege": "Bombardment Destroyer Mk #", "blight": "Base Delta Zero Mk #", "shade": "TIE Phantom Mk #"},
+        "buildings": {"capitol": "Imperial Palace", "megafactory": "Fondor Yards", "military_academy": "Carida Academy", "garrison": "Stormtrooper Garrison"},
+        "voice": {"battleWon": "Imperial forces are victorious at {system}.", "battleLost": "Defeat at {system}. Lord Vader will not be pleased.",
+                  "battleDrawn": "{system}: the enemy escaped. Again.", "colonyFounded": "{system} is brought under Imperial rule.",
+                  "colonyCaptured": "{colony} has been pacified.", "colonyLost": "The {empire} has seized {colony}. Find them.",
+                  "techResearched": "The Imperial Science Division delivers {tech}.", "empireEliminated": "The {empire} has been swept from the galaxy."},
+        "neighbours": ["Corulag", "Kuat", "Fondor", "Carida", "Brentaal", "Corellia"],
+    },
+    "saurak": {
+        "designs": {"colony_ship": "Republic Colony Transport", "habitat_ship": "Kaminoan Habitat Ship", "tanker": "Republic Fuel Tender",
+                    "troop_transport": "Clone Trooper Transport", "minelayer": "Republic Minelayer", "outpost_ship": "Republic Outpost Hauler",
+                    "infiltrator": "Jedi Infiltrator", "supply_ship": "Republic Supply Carrier"},
+        "ai": {"guard": "# Escort", "siege": "Acclamator Siege Mk #", "blight": "Kaminoan Vector Mk #", "shade": "Stealth Corvette Mk #", "cracker": "Planet Breaker Mk #"},
+        "buildings": {"capitol": "Galactic Senate", "megafactory": "Rothana Shipyards", "military_academy": "Jedi Temple", "garrison": "Clone Barracks"},
+        "voice": {"battleWon": "Republic forces hold {system}.", "battleLost": "We lost {system}. The clones fought bravely.",
+                  "battleDrawn": "{system}: the battle is undecided. Send reinforcements.", "colonyFounded": "{system} joins the Republic.",
+                  "colonyCaptured": "{colony} has been liberated by the Grand Army.", "colonyLost": "The {empire} has taken {colony}.",
+                  "techResearched": "The Kaminoans deliver {tech}.", "empireEliminated": "The {empire} has surrendered to the Republic."},
+        "neighbours": ["Rishi", "Abregado", "Ord Mantell", "Christophsis", "Ryloth", "Felucia"],
+    },
+    "felari": {
+        "designs": {"colony_ship": "Mandalorian Colony Ship", "habitat_ship": "Concordia Habitat Ship", "tanker": "Clan Fuel Tender",
+                    "troop_transport": "Clan Troop Ship", "minelayer": "Mandalorian Minelayer", "outpost_ship": "Clan Outpost Hauler",
+                    "infiltrator": "Death Watch Scout", "supply_ship": "Clan Supply Ship"},
+        "ai": {"guard": "# Clan Escort", "siege": "Kandosii Siege Mk #", "blight": "Death Watch Mk #", "shade": "Shadow Kom'rk Mk #", "cracker": "Mand'alor's Wrath Mk #"},
+        "buildings": {"capitol": "Throne of Mand'alor", "megafactory": "MandalMotors Yards", "military_academy": "Armorer's Forge", "garrison": "Clan Barracks"},
+        "voice": {"battleWon": "{system} is ours. This is the Way.", "battleLost": "We fell at {system}. Our clans will remember.",
+                  "battleDrawn": "{system}: the fight goes on.", "colonyFounded": "Clan settlers claim {system}.",
+                  "colonyCaptured": "{colony} has been taken in battle.", "colonyLost": "The {empire} has taken {colony}. We will take it back.",
+                  "techResearched": "The armorers have forged {tech}.", "empireEliminated": "The {empire} has fallen to Mandalore."},
+        "neighbours": ["Concordia", "Concord Dawn", "Krownest", "Kalevala", "Ordo", "Kast"],
+    },
+    "kraal": {
+        "designs": {"colony_ship": "Hive Colony Pod", "habitat_ship": "Hive Habitat Pod", "tanker": "Hive Fuel Pod",
+                    "troop_transport": "Warrior Drone Carrier", "minelayer": "Hive Minelayer", "outpost_ship": "Hive Outpost Pod",
+                    "infiltrator": "Drone Infiltrator", "supply_ship": "Hive Supply Pod"},
+        "ai": {"guard": "# Hive Guard", "siege": "Hive Siege Mk #", "blight": "Brain Worm Mk #", "shade": "Stealth Nantex Mk #", "cracker": "Ultimate Weapon Mk #"},
+        "buildings": {"capitol": "Archduke's Hive", "megafactory": "Hive Foundry", "military_academy": "Petranaki Arena", "garrison": "Warrior Caste Hive"},
+        "voice": {"battleWon": "The hive triumphs at {system}.", "battleLost": "{system}: the drones are lost. The hive will breed more.",
+                  "battleDrawn": "{system}: the swarm circles.", "colonyFounded": "A new hive rises at {system}.",
+                  "colonyCaptured": "{colony} now serves the hive.", "colonyLost": "The {empire} has overrun {colony}.",
+                  "techResearched": "The hive engineers have built {tech}.", "empireEliminated": "The {empire} has been devoured."},
+        "neighbours": ["Tatooine", "Arkanis", "Ohann", "Wakeelmui", "Bestine", "Ruusan"],
+    },
+    "ursoni": {
+        "designs": {"colony_ship": "Wookiee Colony Ship", "habitat_ship": "Wroshyr Habitat Ship", "tanker": "Wookiee Fuel Tender",
+                    "troop_transport": "Wookiee Warrior Transport", "minelayer": "Wookiee Minelayer", "outpost_ship": "Wookiee Outpost Hauler",
+                    "infiltrator": "Shadowlands Scout", "supply_ship": "Wookiee Supply Freighter"},
+        "ai": {"guard": "# Escort", "siege": "Kashyyyk Siege Mk #", "blight": "Shadowlands Mk #", "shade": "Stealth Gunship Mk #", "cracker": "Kashyyyk Fury Mk #"},
+        "buildings": {"capitol": "Great Tree", "megafactory": "Wroshyr Shipyards", "military_academy": "Warrior Lodge", "garrison": "Kachirho Barracks"},
+        "voice": {"battleWon": "Kashyyyk roars! {system} is won.", "battleLost": "Our warriors fell at {system}. We honour them.",
+                  "battleDrawn": "{system}: the hunt goes on.", "colonyFounded": "Wookiee settlers have put down roots at {system}.",
+                  "colonyCaptured": "{colony} is free of its masters.", "colonyLost": "The {empire} has taken {colony}. Its people are our life debt.",
+                  "techResearched": "{tech} is ready, crafted by Wookiee hands.", "empireEliminated": "The {empire} has fallen."},
+        "neighbours": ["Trandosha", "Alaris Prime", "Mytaranor", "Kerest", "Ruuria", "Belsavis"],
+    },
+    "aviari": {
+        "designs": {"colony_ship": "Hutt Colony Barge", "habitat_ship": "Hutt Pleasure Barge", "tanker": "Spice Tanker",
+                    "troop_transport": "Gamorrean Transport", "minelayer": "Hutt Minelayer", "outpost_ship": "Smuggler's Outpost Hauler",
+                    "infiltrator": "Smuggler's Courier", "supply_ship": "Hutt Supply Barge"},
+        "ai": {"guard": "# Enforcer", "siege": "Kajidic Siege Mk #", "blight": "Spice Blight Mk #", "shade": "Bounty Hunter Mk #", "cracker": "Hutt Vengeance Mk #"},
+        "buildings": {"capitol": "Hutt Palace", "trade_hub": "Spice Exchange", "megafactory": "Kajidic Shipyards", "military_academy": "Bounty Hunters' Guild", "garrison": "Gamorrean Barracks"},
+        "voice": {"battleWon": "Ho ho ho! {system} belongs to the Hutts.", "battleLost": "Defeat at {system}. Someone will pay for this.",
+                  "battleDrawn": "{system}: no winner. Bad for business.", "colonyFounded": "The kajidic stakes a claim on {system}.",
+                  "colonyCaptured": "{colony} now pays tribute.", "colonyLost": "The {empire} has taken {colony}. Put a bounty on them.",
+                  "techResearched": "{tech} acquired. The price was fair.", "empireEliminated": "The {empire} could not pay its debts."},
+        "neighbours": ["Nar Shaddaa", "Ylesia", "Kessel", "Toydaria", "Varl", "Sriluur"],
+    },
+    "mekkan": {
+        "designs": {"colony_ship": "Separatist Colony Transport", "habitat_ship": "Separatist Habitat Ship", "tanker": "Trade Federation Tanker",
+                    "troop_transport": "Battle Droid Carrier", "minelayer": "Droid Minelayer", "outpost_ship": "Techno Union Outpost Hauler",
+                    "infiltrator": "Droid Infiltrator", "supply_ship": "Trade Federation Supply Ship"},
+        "ai": {"guard": "# Escort Frigate", "siege": "Subjugator Mk #", "blight": "Defoliator Mk #", "shade": "Stealth Frigate Mk #", "cracker": "Malevolence Mk #"},
+        "buildings": {"capitol": "Separatist Parliament", "megafactory": "Techno Union Foundry", "military_academy": "Tactical Droid Core", "garrison": "Droid Depot"},
+        "voice": {"battleWon": "Roger, roger. {system} is secure.", "battleLost": "{system}: droid losses acceptable. Order more.",
+                  "battleDrawn": "{system}: recalculating.", "colonyFounded": "{system} joins the Confederacy.",
+                  "colonyCaptured": "{colony} has signed the Separatist charter.", "colonyLost": "The {empire} has seized {colony}.",
+                  "techResearched": "The Techno Union delivers {tech}.", "empireEliminated": "The {empire} has been eliminated. Profitable."},
+        "neighbours": ["Hypori", "Mustafar", "Muunilinst", "Skako", "Cato Neimoidia", "Serenno"],
+    },
+    "psyrrh": {
+        "designs": {"colony_ship": "Chiss Colony Ship", "habitat_ship": "Chiss Habitat Ship", "tanker": "Chiss Fuel Tender",
+                    "troop_transport": "Chiss Troop Transport", "minelayer": "Chiss Minelayer", "outpost_ship": "Chiss Outpost Hauler",
+                    "infiltrator": "Expansionary Scout", "supply_ship": "Chiss Supply Ship"},
+        "ai": {"guard": "# Picket", "siege": "Ascendancy Siege Mk #", "blight": "Nightfall Mk #", "shade": "Shadow Clawcraft Mk #", "cracker": "Ascendancy Wrath Mk #"},
+        "buildings": {"capitol": "Syndicure", "megafactory": "Ascendancy Shipyards", "military_academy": "Defense Hierarchy Hall", "garrison": "Phalanx Barracks"},
+        "voice": {"battleWon": "{system}: the threat has been removed, as anticipated.", "battleLost": "{system}: we underestimated them. It will not recur.",
+                  "battleDrawn": "{system}: the enemy withdrew. We will study their tactics.", "colonyFounded": "The Ascendancy expands to {system}.",
+                  "colonyCaptured": "{colony} is under Ascendancy protection.", "colonyLost": "The {empire} has taken {colony}. We will not forget.",
+                  "techResearched": "{tech} joins the Ascendancy's arsenal.", "empireEliminated": "The {empire} is no longer a threat."},
+        "neighbours": ["Rhigar", "Copero", "Sarvchi", "Naporar", "Avidich", "Crustai"],
+    },
+    "lithari": {
+        "designs": {"colony_ship": "Alliance Colony Transport", "habitat_ship": "Alliance Habitat Ship", "tanker": "Alliance Fuel Tender",
+                    "troop_transport": "Alliance Troop Transport", "minelayer": "Alliance Minelayer", "outpost_ship": "Hidden Base Hauler",
+                    "infiltrator": "Bothan Courier", "supply_ship": "Alliance Supply Ship"},
+        "ai": {"guard": "# Escort", "siege": "Liberator Siege Mk #", "blight": "Saboteur Mk #", "shade": "Ghost Mk #", "cracker": "Last Resort Mk #"},
+        "buildings": {"capitol": "War Room", "megafactory": "Alliance Shipyards", "military_academy": "Alliance High Command", "garrison": "Rebel Barracks"},
+        "voice": {"battleWon": "Victory at {system}! The Rebellion lives.", "battleLost": "We lost {system}. Regroup at the rendezvous point.",
+                  "battleDrawn": "{system}: we live to fight another day.", "colonyFounded": "A new Alliance base at {system}.",
+                  "colonyCaptured": "{colony} has been liberated!", "colonyLost": "The {empire} has taken {colony}. Evacuate who you can.",
+                  "techResearched": "{tech} is ready. Rebellions are built on hope.", "empireEliminated": "The {empire} has fallen."},
+        "neighbours": ["Dantooine", "Hoth", "Sullust", "Mon Cala", "Chandrila", "Alderaan"],
+    },
+}
+for species, extra in TAILOR.items():
+    f = THEME["factions"][species]
+    f["designs"].update(extra["designs"])
+    f["ai"].update(extra["ai"])
+    f.setdefault("rename", {}).setdefault("buildings", {}).update(extra["buildings"])
+    f["voice"] = extra["voice"]
+    f["neighbours"] = extra["neighbours"]

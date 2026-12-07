@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { Game, type ContentPack, type GameSettings } from "../src/core";
 import { defaultPack } from "../src/content/defaultPack";
-import { themedPack, themes } from "../src/content/themes";
+import { factionPack, themedPack, themes } from "../src/content/themes";
 import { loadSkin } from "../src/content/skin";
 import trekRaw from "../content/themes/trek.json";
 
@@ -109,6 +109,46 @@ describe("factions", () => {
     }
   });
 
+  it("names the stars around each capital from its faction's region, and changes nothing else", () => {
+    for (const id of ["trek", "starwars"]) {
+      const pack = themedPack(id);
+      for (const size of ["small", "medium"]) {
+        const settings = { seed: `neighbours-${size}`, galaxySize: size, aiCount: 5, playerEmpire: 1 } as GameSettings;
+        const state = Game.create(settings, pack).state;
+        const names = state.galaxy.systems.map((s) => s.name);
+        expect(new Set(names).size).toBe(names.length);
+        for (const empire of state.empires) {
+          const home = state.galaxy.systems[empire.homeSystemId]!;
+          const nearest = state.galaxy.systems
+            .filter((s) => s.id !== home.id && !state.empires.some((e) => e.homeSystemId === s.id))
+            .sort((a, b) => (a.x - home.x) ** 2 + (a.y - home.y) ** 2 - ((b.x - home.x) ** 2 + (b.y - home.y) ** 2))[0]!;
+          // The nearest star belongs to this capital unless it is nearer another; then it is someone's neighbour.
+          const all = state.empires.flatMap((e) => pack.factions[e.species]!.neighbours);
+          expect(all, `${id} ${size} ${empire.species}`).toContain(nearest.name);
+        }
+        // Same layout and rules as a game without neighbour names: only names differ.
+        const plain = { ...pack, factions: Object.fromEntries(Object.entries(pack.factions).map(([k, f]) => [k, { ...f, neighbours: [] }])) };
+        const other = Game.create(settings, plain).state;
+        const strip = (s: typeof state) => JSON.stringify({ ...s, galaxy: { ...s.galaxy, systems: s.galaxy.systems.map((x) => ({ ...x, name: "" })) } });
+        expect(strip(state)).toBe(strip(other));
+      }
+    }
+  });
+
+  it("every Star Trek and Star Wars faction names its whole fleet, every AI design line and its capital, and has a voice", () => {
+    for (const id of ["trek", "starwars"]) {
+      const pack = themedPack(id);
+      for (const s of pack.species) {
+        const f = pack.factions[s.id]!;
+        for (const d of pack.startingDesigns) expect(f.startingDesigns[d.id], `${id} ${s.id} ${d.id}`).toBeDefined();
+        for (const line of Object.keys(pack.aiDesignNames)) expect(f.aiDesignNames[line], `${id} ${s.id} ${line}`).toBeDefined();
+        expect(f.names.buildings?.capitol, `${id} ${s.id} capitol`).toBeDefined();
+        expect(Object.keys(f.voice).length, `${id} ${s.id} voice`).toBe(8);
+        expect(f.neighbours.length).toBeGreaterThanOrEqual(4);
+      }
+    }
+  });
+
   it("every Star Trek and Star Wars faction has its own screens: a custom style or a palette, and a header", () => {
     const custom: Record<string, string[]> = { trek: ["borg", "klingon", "romulan"], starwars: ["empire", "mandalore", "separatist"] };
     for (const id of ["trek", "starwars"]) {
@@ -123,6 +163,38 @@ describe("factions", () => {
       expect(styles.sort()).toEqual(custom[id]);
     }
     expect(Object.values(themedPack("classic").factions).every((f) => !f.ui.style && !f.ui.header)).toBe(true);
+  });
+
+  it("a faction's names never mention another faction's ship classes or branded items", () => {
+    // Branded words and the factions that own them.
+    const owners: Record<string, Record<string, string[]>> = {
+      trek: { Starfleet: ["terran"], Daystrom: ["terran"], Peregrine: ["terran"], Phaser: ["terran", "aviari", "psyrrh"] },
+      starwars: { TIE: ["terran"], Imperial: ["terran"], Stormtrooper: ["terran"], "Base Delta": ["terran"], Kuat: ["terran", "saurak"], Kaminoan: ["saurak"], Beskar: ["felari"], Bothan: ["lithari"], "Banking Clan": ["mekkan"], "X-wing": ["lithari"] },
+    };
+    for (const id of ["trek", "starwars"]) {
+      const base = themedPack(id);
+      for (const s of base.species) {
+        const pack = factionPack(base, s.id);
+        const own = pack.factions[s.id]!.hulls;
+        const foreign = new Set<string>();
+        for (const other of base.species) for (const [hull, name] of Object.entries(base.factions[other.id]!.hulls)) if (name !== own[hull]) foreign.add(name);
+        for (const hull of base.hulls) if (hull.name !== own[hull.id]) foreign.add(hull.name);
+        for (const name of [...foreign]) if (Object.values(own).some((mine) => mine.includes(name))) foreign.delete(name);
+        const texts = [...pack.techs, ...pack.components, ...pack.buildings, ...pack.researchSchools, ...(["combat", "mining", "depot"] as const).map((k) => pack.outposts[k])].flatMap((x) => [x.name, (x as { description?: string }).description ?? ""]);
+        for (const text of texts) {
+          for (const name of foreign) expect(text.includes(name), `${id} ${s.id}: "${text}" mentions ${name}`).toBe(false);
+          for (const [word, allowed] of Object.entries(owners[id]!)) {
+            if (!allowed.includes(s.id)) expect(text.includes(word), `${id} ${s.id}: "${text}" mentions ${word}`).toBe(false);
+          }
+        }
+      }
+    }
+  });
+
+  it("faction names change no rules", () => {
+    const base = themedPack("trek");
+    const strip = (p: ContentPack) => JSON.stringify([p.techs, p.components, p.buildings].map((list) => list.map((x) => ({ ...x, name: "", description: "" }))));
+    for (const s of base.species) expect(strip(factionPack(base, s.id))).toBe(strip(base));
   });
 
   it("Star Trek and Star Wars factions draw every class as vector art", () => {
@@ -149,4 +221,15 @@ describe("factions", () => {
     }
   });
 
+});
+
+describe("faction words in fixed text", () => {
+  it("names your own ship classes and parts", async () => {
+    const { say, useFactionWords } = await import("../src/web/words");
+    useFactionWords(classic);
+    expect(say("{transports} carry troops. Two {frigates}, {parts:bomb_bay}.")).toBe("Freighters carry troops. Two destroyers, Orbital Bomb Bays.");
+    const trek = themedPack("trek");
+    useFactionWords(factionPack(trek, "mekkan"), "mekkan");
+    expect(say("Two {frigates} and a {cruiser}.")).toBe("Two Borg Spheres and a Borg Diamond.");
+  });
 });

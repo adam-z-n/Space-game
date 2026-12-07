@@ -192,7 +192,7 @@
       },
       "carrier_doctrine": {
         "name": "Starfighter Corps",
-        "description": "TIE wings and droid starfighters."
+        "description": "Starfighter wings and strike fighters."
       },
       "artificial_intelligence": {
         "name": "Droid Intelligence",
@@ -260,7 +260,7 @@
       },
       "armor": {
         "name": "Armor",
-        "description": "Beskar, ablative durasteel and self-repairing hulls."
+        "description": "Phrik, ablative durasteel and self-repairing hulls."
       },
       "shields_assault": {
         "name": "Shields & Assault",
@@ -502,11 +502,11 @@
         "description": "16 damage, 70% accuracy, short range. Pierces shields."
       },
       "fighter_bay": {
-        "name": "TIE Fighter Hangar",
+        "name": "Starfighter Hangar",
         "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Light cruiser or larger."
       },
       "drone_bay": {
-        "name": "Droid Starfighter Bay",
+        "name": "Strike Fighter Bay",
         "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Star Destroyer or larger."
       },
       "point_defense": {
@@ -534,7 +534,7 @@
         "description": "+1 maneuver: helps the fleet set the battle range, +3% evasion."
       },
       "crystalline_armor": {
-        "name": "Beskar Plating",
+        "name": "Phrik Plating",
         "description": "+32 hit points."
       },
       "deflector_v": {
@@ -738,7 +738,7 @@
         "description": "Colonize Toxic and Lava worlds (minimum habitability -15). +10% max population."
       },
       "cloning_centers": {
-        "name": "Kaminoan Cloning",
+        "name": "Cloning Vats",
         "description": "+50% population growth."
       },
       "gene_tailoring": {
@@ -822,7 +822,7 @@
         "description": "Unlocks the Starship Foundry."
       },
       "orbital_shipyards": {
-        "name": "Kuat Drive Yards",
+        "name": "Orbital Shipyards",
         "description": "Ships cost 20% less to build."
       },
       "reinforced_frames": {
@@ -850,16 +850,16 @@
         "description": "Every ship repairs 10% of its hull each turn, anywhere."
       },
       "fighter_squadrons": {
-        "name": "TIE Squadrons",
-        "description": "Unlocks the TIE Fighter Hangar for light cruisers and larger."
+        "name": "Starfighter Squadrons",
+        "description": "Unlocks the Starfighter Hangar for light cruisers and larger."
       },
       "flight_operations": {
         "name": "Flight Operations",
         "description": "Every hangar launches one more craft."
       },
       "strike_drones": {
-        "name": "Droid Starfighters",
-        "description": "Unlocks the Droid Starfighter Bay for Star Destroyers and larger."
+        "name": "Strike Fighters",
+        "description": "Unlocks the Strike Fighter Bay for Star Destroyers and larger."
       },
       "research_methods": {
         "name": "Research Methods",
@@ -1014,7 +1014,7 @@
         "description": "See cloaked fleets at full sensor range."
       },
       "spy_networks": {
-        "name": "Bothan Spies",
+        "name": "Spy Networks",
         "description": "+20% sabotage odds."
       },
       "galactic_survey": {
@@ -1078,7 +1078,7 @@
         "description": "Mining stations earn twice as much."
       },
       "interstellar_banking": {
-        "name": "Banking Clan",
+        "name": "Interstellar Banking",
         "description": "+15% credits."
       },
       "free_trade_zones": {
@@ -1106,7 +1106,7 @@
         "description": "Unlocks the Concussion Missile."
       },
       "orbital_bombardment": {
-        "name": "Base Delta Zero",
+        "name": "Orbital Bombardment",
         "description": "Unlocks the Bombardment Battery for light cruisers and larger."
       },
       "bioweapons": {
@@ -1210,7 +1210,7 @@
         "description": "Unlocks the Deflector Shield and Shield Generators."
       },
       "powered_armor": {
-        "name": "Stormtrooper Armor",
+        "name": "Trooper Armor",
         "description": "+35% troop strength."
       },
       "hardened_shields": {
@@ -1234,8 +1234,8 @@
         "description": "+30% colony defenses."
       },
       "crystalline_armor": {
-        "name": "Beskar Armor",
-        "description": "Unlocks Beskar Plating."
+        "name": "Phrik Armor",
+        "description": "Unlocks Phrik Plating."
       },
       "reactive_armor": {
         "name": "Ablative Durasteel",
@@ -1262,7 +1262,7 @@
         "description": "+4 points for every naval command."
       },
       "officer_academy": {
-        "name": "Imperial Academy",
+        "name": "Naval Academy",
         "description": "+1 officer for every naval command: one more fleet each."
       },
       "command_ship_analysis": {
@@ -1496,14 +1496,14 @@
     "Admiral"
   ],
   "aiDesignNames": {
-    "line": "Victory Mk #",
-    "raider": "Arquitens Mk #",
+    "line": "Cruiser Mk #",
+    "raider": "Corvette Mk #",
     "fortress": "Dreadnaught Mk #",
     "guard": "# Escort",
     "siege": "Bombardment Cruiser Mk #",
     "blight": "Plague Ship Mk #",
     "shade": "Stealth Raider Mk #",
-    "cracker": "Death Star Mk #"
+    "cracker": "Planet Killer Mk #"
   },
   "terms": {
     "tagline": "A long time ago in a galaxy far, far away…"
@@ -1524,13 +1524,25 @@
       },
       "startingDesigns": {
         "scout": "Lambda Shuttle",
-        "frigate": "Arquitens"
+        "frigate": "Arquitens",
+        "colony_ship": "Imperial Colony Transport",
+        "habitat_ship": "Imperial Habitat Barge",
+        "tanker": "Imperial Fuel Tender",
+        "troop_transport": "Sentinel Landing Craft",
+        "minelayer": "Imperial Minelayer",
+        "outpost_ship": "Imperial Outpost Hauler",
+        "infiltrator": "ISB Stealth Courier",
+        "supply_ship": "Imperial Supply Carrier"
       },
       "aiDesignNames": {
         "line": "Victory Mk #",
         "raider": "Raider Mk #",
         "fortress": "Imperial Mk #",
-        "cracker": "Death Star Mk #"
+        "cracker": "Death Star Mk #",
+        "guard": "# Escort",
+        "siege": "Bombardment Destroyer Mk #",
+        "blight": "Base Delta Zero Mk #",
+        "shade": "TIE Phantom Mk #"
       },
       "officerNames": [
         "Veers",
@@ -1570,6 +1582,24 @@
         },
         "header": "IMP-NAV // secure terminal"
       },
+      "voice": {
+        "battleWon": "Imperial forces are victorious at {system}.",
+        "battleLost": "Defeat at {system}. Lord Vader will not be pleased.",
+        "battleDrawn": "{system}: the enemy escaped. Again.",
+        "colonyFounded": "{system} is brought under Imperial rule.",
+        "colonyCaptured": "{colony} has been pacified.",
+        "colonyLost": "The {empire} has seized {colony}. Find them.",
+        "techResearched": "The Imperial Science Division delivers {tech}.",
+        "empireEliminated": "The {empire} has been swept from the galaxy."
+      },
+      "neighbours": [
+        "Corulag",
+        "Kuat",
+        "Fondor",
+        "Carida",
+        "Brentaal",
+        "Corellia"
+      ],
       "greetings": {
         "start": "The Empire's will is law. The Rebellion will be crushed.",
         "victory": "The last remnants of the Old Republic have been swept away.",
@@ -2118,6 +2148,104 @@
             }
           ]
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Victory Star Destroyers",
+            "description": "Unlocks the Victory Star Destroyer hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Executor Super Star Destroyers",
+            "description": "Unlocks the Executor Super Star Destroyer hull."
+          },
+          "orbital_shipyards": {
+            "name": "Kuat Drive Yards",
+            "description": "Ships cost 20% less to build."
+          },
+          "microfabrication": {
+            "name": "Microfabrication",
+            "description": "+1 slot on Victory Star Destroyers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "TIE Fighter Squadrons",
+            "description": "Unlocks the TIE Fighter Hangar for Victory Star Destroyers and larger."
+          },
+          "strike_drones": {
+            "name": "TIE Interceptors",
+            "description": "Unlocks the TIE Interceptor Bay for Star Destroyers and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Command Ship Uplink for Star Destroyers and Executor Super Star Destroyers."
+          },
+          "orbital_bombardment": {
+            "name": "Base Delta Zero",
+            "description": "Unlocks the Bombardment Battery for Victory Star Destroyers and larger."
+          },
+          "bioweapons": {
+            "name": "Bioweapons",
+            "description": "Unlocks the Candorian Plague for Victory Star Destroyers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Unlocks the Superlaser: an Executor Super Star Destroyer weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "powered_armor": {
+            "name": "Stormtrooper Armor",
+            "description": "+35% troop strength."
+          },
+          "officer_academy": {
+            "name": "Imperial Academy",
+            "description": "+1 officer for every naval command: one more fleet each."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "TIE Fighter Hangar",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Victory Star Destroyer or larger."
+          },
+          "drone_bay": {
+            "name": "TIE Interceptor Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Star Destroyer or larger."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Battery",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Victory Star Destroyer or larger."
+          },
+          "plague_bomb": {
+            "name": "Candorian Plague",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a Bombardment Battery does. A colony it wipes out leaves its planet blighted for 100 turns. Victory Star Destroyer or larger."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Executor Super Star Destroyers only."
+          }
+        },
+        "buildings": {
+          "capitol": {
+            "name": "Imperial Palace",
+            "description": "Seat of government."
+          },
+          "garrison": {
+            "name": "Stormtrooper Garrison",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Carida Academy",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Fondor Yards",
+            "description": "+10 industry."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Starfighter Corps",
+            "description": "TIE Fighter wings and TIE Interceptors."
+          }
+        }
       }
     },
     "saurak": {
@@ -2135,12 +2263,25 @@
       },
       "startingDesigns": {
         "scout": "Consular Cruiser",
-        "frigate": "Pelta"
+        "frigate": "Pelta",
+        "colony_ship": "Republic Colony Transport",
+        "habitat_ship": "Kaminoan Habitat Ship",
+        "tanker": "Republic Fuel Tender",
+        "troop_transport": "Clone Trooper Transport",
+        "minelayer": "Republic Minelayer",
+        "outpost_ship": "Republic Outpost Hauler",
+        "infiltrator": "Jedi Infiltrator",
+        "supply_ship": "Republic Supply Carrier"
       },
       "aiDesignNames": {
         "line": "Venator Mk #",
         "raider": "Pelta Mk #",
-        "fortress": "Mandator Mk #"
+        "fortress": "Mandator Mk #",
+        "guard": "# Escort",
+        "siege": "Acclamator Siege Mk #",
+        "blight": "Kaminoan Vector Mk #",
+        "shade": "Stealth Corvette Mk #",
+        "cracker": "Planet Breaker Mk #"
       },
       "officerNames": [
         "Cody",
@@ -2175,6 +2316,24 @@
         },
         "header": "Tipoca City // clone command"
       },
+      "voice": {
+        "battleWon": "Republic forces hold {system}.",
+        "battleLost": "We lost {system}. The clones fought bravely.",
+        "battleDrawn": "{system}: the battle is undecided. Send reinforcements.",
+        "colonyFounded": "{system} joins the Republic.",
+        "colonyCaptured": "{colony} has been liberated by the Grand Army.",
+        "colonyLost": "The {empire} has taken {colony}.",
+        "techResearched": "The Kaminoans deliver {tech}.",
+        "empireEliminated": "The {empire} has surrendered to the Republic."
+      },
+      "neighbours": [
+        "Rishi",
+        "Abregado",
+        "Ord Mantell",
+        "Christophsis",
+        "Ryloth",
+        "Felucia"
+      ],
       "greetings": {
         "start": "The clone army is ready. Our clients will not be disappointed.",
         "victory": "Ten thousand worlds, and every one of them guarded by our clones.",
@@ -2593,6 +2752,132 @@
             }
           ]
         }
+      },
+      "names": {
+        "techs": {
+          "cloning_centers": {
+            "name": "Kaminoan Cloning",
+            "description": "+50% population growth."
+          },
+          "cruiser_hulls": {
+            "name": "Acclamators",
+            "description": "Unlocks the Acclamator hull."
+          },
+          "capital_ships": {
+            "name": "Venator Star Destroyers",
+            "description": "Unlocks the Venator Star Destroyer hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Mandator Dreadnoughts",
+            "description": "Unlocks the Mandator Dreadnought hull."
+          },
+          "orbital_shipyards": {
+            "name": "Kuat Drive Yards",
+            "description": "Ships cost 20% less to build."
+          },
+          "microfabrication": {
+            "name": "Microfabrication",
+            "description": "+1 slot on Acclamators and larger."
+          },
+          "fighter_squadrons": {
+            "name": "ARC-170 Squadrons",
+            "description": "Unlocks the ARC-170 Hangar for Acclamators and larger."
+          },
+          "strike_drones": {
+            "name": "V-wings",
+            "description": "Unlocks the V-wing Bay for Venator Star Destroyers and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Command Ship Uplink for Venator Star Destroyers and Mandator Dreadnoughts."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Battery for Acclamators and larger."
+          },
+          "bioweapons": {
+            "name": "Bioweapons",
+            "description": "Unlocks the Candorian Plague for Acclamators and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Unlocks the Superlaser: a Mandator Dreadnought weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "singularity_charges": {
+            "name": "Seismic Charges",
+            "description": "Unlocks the Seismic Charge for Venator Star Destroyers and larger: a hit strikes every ship in the target's fleet."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "Unlocks the Axial Turbolaser for Venator Star Destroyers and larger."
+          },
+          "powered_armor": {
+            "name": "Clone Trooper Armor",
+            "description": "+35% troop strength."
+          },
+          "officer_academy": {
+            "name": "Clone Officer Training",
+            "description": "+1 officer for every naval command: one more fleet each."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "ARC-170 Hangar",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Acclamator or larger."
+          },
+          "drone_bay": {
+            "name": "V-wing Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Venator Star Destroyer or larger."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Battery",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Acclamator or larger."
+          },
+          "plague_bomb": {
+            "name": "Candorian Plague",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a Bombardment Battery does. A colony it wipes out leaves its planet blighted for 100 turns. Acclamator or larger."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Mandator Dreadnoughts only."
+          },
+          "singularity_charge": {
+            "name": "Seismic Charge",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Venator Star Destroyer or larger."
+          },
+          "command_network": {
+            "name": "Command Ship Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Venator Star Destroyer or larger."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Venator Star Destroyer or larger."
+          }
+        },
+        "buildings": {
+          "capitol": {
+            "name": "Galactic Senate",
+            "description": "Seat of government."
+          },
+          "garrison": {
+            "name": "Clone Barracks",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Jedi Temple",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Rothana Shipyards",
+            "description": "+10 industry."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Starfighter Corps",
+            "description": "ARC-170 wings and V-wings."
+          }
+        }
       }
     },
     "felari": {
@@ -2610,12 +2895,25 @@
       },
       "startingDesigns": {
         "scout": "Kom'rk Scout",
-        "frigate": "Fang Cruiser"
+        "frigate": "Fang Cruiser",
+        "colony_ship": "Mandalorian Colony Ship",
+        "habitat_ship": "Concordia Habitat Ship",
+        "tanker": "Clan Fuel Tender",
+        "troop_transport": "Clan Troop Ship",
+        "minelayer": "Mandalorian Minelayer",
+        "outpost_ship": "Clan Outpost Hauler",
+        "infiltrator": "Death Watch Scout",
+        "supply_ship": "Clan Supply Ship"
       },
       "aiDesignNames": {
         "line": "Kandosii Mk #",
         "raider": "Kom'rk Mk #",
-        "fortress": "Keldabe Mk #"
+        "fortress": "Keldabe Mk #",
+        "guard": "# Clan Escort",
+        "siege": "Kandosii Siege Mk #",
+        "blight": "Death Watch Mk #",
+        "shade": "Shadow Kom'rk Mk #",
+        "cracker": "Mand'alor's Wrath Mk #"
       },
       "officerNames": [
         "Vizsla",
@@ -2653,6 +2951,24 @@
         },
         "header": "Clan council // this is the way"
       },
+      "voice": {
+        "battleWon": "{system} is ours. This is the Way.",
+        "battleLost": "We fell at {system}. Our clans will remember.",
+        "battleDrawn": "{system}: the fight goes on.",
+        "colonyFounded": "Clan settlers claim {system}.",
+        "colonyCaptured": "{colony} has been taken in battle.",
+        "colonyLost": "The {empire} has taken {colony}. We will take it back.",
+        "techResearched": "The armorers have forged {tech}.",
+        "empireEliminated": "The {empire} has fallen to Mandalore."
+      },
+      "neighbours": [
+        "Concordia",
+        "Concord Dawn",
+        "Krownest",
+        "Kalevala",
+        "Ordo",
+        "Kast"
+      ],
       "greetings": {
         "start": "This is the Way.",
         "victory": "The clans stand united across the galaxy. This is the Way.",
@@ -3011,6 +3327,136 @@
             }
           ]
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Kandosii Dreadnaughts",
+            "description": "Unlocks the Kandosii Dreadnaught hull."
+          },
+          "capital_ships": {
+            "name": "Keldabe Battleships",
+            "description": "Unlocks the Keldabe Battleship hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Mandalorian Supercruisers",
+            "description": "Unlocks the Mandalorian Supercruiser hull."
+          },
+          "microfabrication": {
+            "name": "Microfabrication",
+            "description": "+1 slot on Kandosii Dreadnaughts and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Fang Fighter Squadrons",
+            "description": "Unlocks the Fang Fighter Hangar for Kandosii Dreadnaughts and larger."
+          },
+          "strike_drones": {
+            "name": "Kom'rk Fighters",
+            "description": "Unlocks the Kom'rk Fighter Bay for Keldabe Battleships and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Command Ship Uplink for Keldabe Battleships and Mandalorian Supercruisers."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Battery for Kandosii Dreadnaughts and larger."
+          },
+          "bioweapons": {
+            "name": "Bioweapons",
+            "description": "Unlocks the Candorian Plague for Kandosii Dreadnaughts and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Unlocks the Superlaser: a Mandalorian Supercruiser weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "singularity_charges": {
+            "name": "Seismic Charges",
+            "description": "Unlocks the Seismic Charge for Keldabe Battleships and larger: a hit strikes every ship in the target's fleet."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "Unlocks the Axial Turbolaser for Keldabe Battleships and larger."
+          },
+          "powered_armor": {
+            "name": "Beskar'gam",
+            "description": "+35% troop strength."
+          },
+          "crystalline_armor": {
+            "name": "Beskar Armor",
+            "description": "Unlocks Beskar Plating."
+          },
+          "officer_academy": {
+            "name": "Clan Training",
+            "description": "+1 officer for every naval command: one more fleet each."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "Fang Fighter Hangar",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Kandosii Dreadnaught or larger."
+          },
+          "drone_bay": {
+            "name": "Kom'rk Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Keldabe Battleship or larger."
+          },
+          "crystalline_armor": {
+            "name": "Beskar Plating",
+            "description": "+32 hit points."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Battery",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Kandosii Dreadnaught or larger."
+          },
+          "plague_bomb": {
+            "name": "Candorian Plague",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a Bombardment Battery does. A colony it wipes out leaves its planet blighted for 100 turns. Kandosii Dreadnaught or larger."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Mandalorian Supercruisers only."
+          },
+          "singularity_charge": {
+            "name": "Seismic Charge",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Keldabe Battleship or larger."
+          },
+          "command_network": {
+            "name": "Command Ship Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Keldabe Battleship or larger."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Keldabe Battleship or larger."
+          }
+        },
+        "buildings": {
+          "capitol": {
+            "name": "Throne of Mand'alor",
+            "description": "Seat of government."
+          },
+          "garrison": {
+            "name": "Clan Barracks",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Armorer's Forge",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "MandalMotors Yards",
+            "description": "+10 industry."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Starfighter Corps",
+            "description": "Fang Fighter wings and Kom'rk fighters."
+          },
+          "armor": {
+            "name": "Armor",
+            "description": "Beskar, ablative durasteel and self-repairing hulls."
+          }
+        }
       }
     },
     "kraal": {
@@ -3028,12 +3474,25 @@
       },
       "startingDesigns": {
         "scout": "Nantex Scout",
-        "frigate": "Hive Frigate"
+        "frigate": "Hive Frigate",
+        "colony_ship": "Hive Colony Pod",
+        "habitat_ship": "Hive Habitat Pod",
+        "tanker": "Hive Fuel Pod",
+        "troop_transport": "Warrior Drone Carrier",
+        "minelayer": "Hive Minelayer",
+        "outpost_ship": "Hive Outpost Pod",
+        "infiltrator": "Drone Infiltrator",
+        "supply_ship": "Hive Supply Pod"
       },
       "aiDesignNames": {
         "line": "Hive Cruiser Mk #",
         "raider": "Nantex Mk #",
-        "fortress": "Hive Carrier Mk #"
+        "fortress": "Hive Carrier Mk #",
+        "guard": "# Hive Guard",
+        "siege": "Hive Siege Mk #",
+        "blight": "Brain Worm Mk #",
+        "shade": "Stealth Nantex Mk #",
+        "cracker": "Ultimate Weapon Mk #"
       },
       "officerNames": [
         "Poggle",
@@ -3062,6 +3521,24 @@
         },
         "header": "Stalgasin Hive // foundry"
       },
+      "voice": {
+        "battleWon": "The hive triumphs at {system}.",
+        "battleLost": "{system}: the drones are lost. The hive will breed more.",
+        "battleDrawn": "{system}: the swarm circles.",
+        "colonyFounded": "A new hive rises at {system}.",
+        "colonyCaptured": "{colony} now serves the hive.",
+        "colonyLost": "The {empire} has overrun {colony}.",
+        "techResearched": "The hive engineers have built {tech}.",
+        "empireEliminated": "The {empire} has been devoured."
+      },
+      "neighbours": [
+        "Tatooine",
+        "Arkanis",
+        "Ohann",
+        "Wakeelmui",
+        "Bestine",
+        "Ruusan"
+      ],
       "greetings": {
         "start": "The foundries never rest. Build, and conquer.",
         "victory": "Every world now hums with our droid foundries.",
@@ -3566,6 +4043,120 @@
           ],
           "half": []
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Hive Cruisers",
+            "description": "Unlocks the Hive Cruiser hull."
+          },
+          "capital_ships": {
+            "name": "Hive Carriers",
+            "description": "Unlocks the Hive Carrier hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Droid Control Ships",
+            "description": "Unlocks the Droid Control Ship hull."
+          },
+          "microfabrication": {
+            "name": "Microfabrication",
+            "description": "+1 slot on Hive Cruisers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Nantex Squadrons",
+            "description": "Unlocks the Nantex Hangar for Hive Cruisers and larger."
+          },
+          "strike_drones": {
+            "name": "Strike Fighters",
+            "description": "Unlocks the Strike Fighter Bay for Hive Carriers and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Command Ship Uplink for Hive Carriers and Droid Control Ships."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Battery for Hive Cruisers and larger."
+          },
+          "bioweapons": {
+            "name": "Bioweapons",
+            "description": "Unlocks the Candorian Plague for Hive Cruisers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Unlocks the Superlaser: a Droid Control Ship weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "singularity_charges": {
+            "name": "Seismic Charges",
+            "description": "Unlocks the Seismic Charge for Hive Carriers and larger: a hit strikes every ship in the target's fleet."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "Unlocks the Axial Turbolaser for Hive Carriers and larger."
+          },
+          "officer_academy": {
+            "name": "Warrior Caste Training",
+            "description": "+1 officer for every naval command: one more fleet each."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "Nantex Hangar",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Hive Cruiser or larger."
+          },
+          "drone_bay": {
+            "name": "Strike Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Hive Carrier or larger."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Battery",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Hive Cruiser or larger."
+          },
+          "plague_bomb": {
+            "name": "Candorian Plague",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a Bombardment Battery does. A colony it wipes out leaves its planet blighted for 100 turns. Hive Cruiser or larger."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Droid Control Ships only."
+          },
+          "singularity_charge": {
+            "name": "Seismic Charge",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Hive Carrier or larger."
+          },
+          "command_network": {
+            "name": "Command Ship Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Hive Carrier or larger."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Hive Carrier or larger."
+          }
+        },
+        "buildings": {
+          "capitol": {
+            "name": "Archduke's Hive",
+            "description": "Seat of government."
+          },
+          "garrison": {
+            "name": "Warrior Caste Hive",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Petranaki Arena",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Hive Foundry",
+            "description": "+10 industry."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Starfighter Corps",
+            "description": "Nantex wings and strike fighters."
+          }
+        }
       }
     },
     "ursoni": {
@@ -3583,12 +4174,25 @@
       },
       "startingDesigns": {
         "scout": "Wookiee Catamaran",
-        "frigate": "Kashyyyk Frigate"
+        "frigate": "Kashyyyk Frigate",
+        "colony_ship": "Wookiee Colony Ship",
+        "habitat_ship": "Wroshyr Habitat Ship",
+        "tanker": "Wookiee Fuel Tender",
+        "troop_transport": "Wookiee Warrior Transport",
+        "minelayer": "Wookiee Minelayer",
+        "outpost_ship": "Wookiee Outpost Hauler",
+        "infiltrator": "Shadowlands Scout",
+        "supply_ship": "Wookiee Supply Freighter"
       },
       "aiDesignNames": {
         "line": "Warship Mk #",
         "raider": "Gunship Mk #",
-        "fortress": "Flagship Mk #"
+        "fortress": "Flagship Mk #",
+        "guard": "# Escort",
+        "siege": "Kashyyyk Siege Mk #",
+        "blight": "Shadowlands Mk #",
+        "shade": "Stealth Gunship Mk #",
+        "cracker": "Kashyyyk Fury Mk #"
       },
       "officerNames": [
         "Tarfful",
@@ -3618,6 +4222,24 @@
         },
         "header": "Kashyyyk // clan war council"
       },
+      "voice": {
+        "battleWon": "Kashyyyk roars! {system} is won.",
+        "battleLost": "Our warriors fell at {system}. We honour them.",
+        "battleDrawn": "{system}: the hunt goes on.",
+        "colonyFounded": "Wookiee settlers have put down roots at {system}.",
+        "colonyCaptured": "{colony} is free of its masters.",
+        "colonyLost": "The {empire} has taken {colony}. Its people are our life debt.",
+        "techResearched": "{tech} is ready, crafted by Wookiee hands.",
+        "empireEliminated": "The {empire} has fallen."
+      },
+      "neighbours": [
+        "Trandosha",
+        "Alaris Prime",
+        "Mytaranor",
+        "Kerest",
+        "Ruuria",
+        "Belsavis"
+      ],
       "greetings": {
         "start": "Rrrraaaaugh! The Wookiees of Kashyyyk go to war.",
         "victory": "The forests of Kashyyyk sing of this victory.",
@@ -4042,6 +4664,120 @@
             }
           ]
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Kashyyyk Cruisers",
+            "description": "Unlocks the Kashyyyk Cruiser hull."
+          },
+          "capital_ships": {
+            "name": "Wookiee Warships",
+            "description": "Unlocks the Wookiee Warship hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Wookiee Flagships",
+            "description": "Unlocks the Wookiee Flagship hull."
+          },
+          "microfabrication": {
+            "name": "Microfabrication",
+            "description": "+1 slot on Kashyyyk Cruisers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Wookiee Fighter Squadrons",
+            "description": "Unlocks the Wookiee Fighter Hangar for Kashyyyk Cruisers and larger."
+          },
+          "strike_drones": {
+            "name": "Strike Fighters",
+            "description": "Unlocks the Strike Fighter Bay for Wookiee Warships and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Command Ship Uplink for Wookiee Warships and Wookiee Flagships."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Battery for Kashyyyk Cruisers and larger."
+          },
+          "bioweapons": {
+            "name": "Bioweapons",
+            "description": "Unlocks the Candorian Plague for Kashyyyk Cruisers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Unlocks the Superlaser: a Wookiee Flagship weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "singularity_charges": {
+            "name": "Seismic Charges",
+            "description": "Unlocks the Seismic Charge for Wookiee Warships and larger: a hit strikes every ship in the target's fleet."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "Unlocks the Axial Turbolaser for Wookiee Warships and larger."
+          },
+          "officer_academy": {
+            "name": "Clan Warrior Training",
+            "description": "+1 officer for every naval command: one more fleet each."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "Wookiee Fighter Hangar",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Kashyyyk Cruiser or larger."
+          },
+          "drone_bay": {
+            "name": "Strike Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Wookiee Warship or larger."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Battery",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Kashyyyk Cruiser or larger."
+          },
+          "plague_bomb": {
+            "name": "Candorian Plague",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a Bombardment Battery does. A colony it wipes out leaves its planet blighted for 100 turns. Kashyyyk Cruiser or larger."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Wookiee Flagships only."
+          },
+          "singularity_charge": {
+            "name": "Seismic Charge",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Wookiee Warship or larger."
+          },
+          "command_network": {
+            "name": "Command Ship Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Wookiee Warship or larger."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Wookiee Warship or larger."
+          }
+        },
+        "buildings": {
+          "capitol": {
+            "name": "Great Tree",
+            "description": "Seat of government."
+          },
+          "garrison": {
+            "name": "Kachirho Barracks",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Warrior Lodge",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Wroshyr Shipyards",
+            "description": "+10 industry."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Starfighter Corps",
+            "description": "Wookiee Fighter wings and strike fighters."
+          }
+        }
       }
     },
     "aviari": {
@@ -4059,12 +4795,25 @@
       },
       "startingDesigns": {
         "scout": "Smuggler's Freighter",
-        "frigate": "Szajin"
+        "frigate": "Szajin",
+        "colony_ship": "Hutt Colony Barge",
+        "habitat_ship": "Hutt Pleasure Barge",
+        "tanker": "Spice Tanker",
+        "troop_transport": "Gamorrean Transport",
+        "minelayer": "Hutt Minelayer",
+        "outpost_ship": "Smuggler's Outpost Hauler",
+        "infiltrator": "Smuggler's Courier",
+        "supply_ship": "Hutt Supply Barge"
       },
       "aiDesignNames": {
         "line": "Kaloth Mk #",
         "raider": "Smuggler Mk #",
-        "fortress": "Dreadnaught Mk #"
+        "fortress": "Dreadnaught Mk #",
+        "guard": "# Enforcer",
+        "siege": "Kajidic Siege Mk #",
+        "blight": "Spice Blight Mk #",
+        "shade": "Bounty Hunter Mk #",
+        "cracker": "Hutt Vengeance Mk #"
       },
       "officerNames": [
         "Bib Fortuna",
@@ -4097,6 +4846,24 @@
         },
         "header": "Hutt Council // kajidic ledger"
       },
+      "voice": {
+        "battleWon": "Ho ho ho! {system} belongs to the Hutts.",
+        "battleLost": "Defeat at {system}. Someone will pay for this.",
+        "battleDrawn": "{system}: no winner. Bad for business.",
+        "colonyFounded": "The kajidic stakes a claim on {system}.",
+        "colonyCaptured": "{colony} now pays tribute.",
+        "colonyLost": "The {empire} has taken {colony}. Put a bounty on them.",
+        "techResearched": "{tech} acquired. The price was fair.",
+        "empireEliminated": "The {empire} could not pay its debts."
+      },
+      "neighbours": [
+        "Nar Shaddaa",
+        "Ylesia",
+        "Kessel",
+        "Toydaria",
+        "Varl",
+        "Sriluur"
+      ],
       "greetings": {
         "start": "Every route in the galaxy pays tribute to the Hutts.",
         "victory": "The galaxy's spice, credits and secrets flow to Nal Hutta.",
@@ -4460,6 +5227,128 @@
             }
           ]
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Kaloth Battlecruisers",
+            "description": "Unlocks the Kaloth Battlecruiser hull."
+          },
+          "capital_ships": {
+            "name": "Hutt Dreadnaughts",
+            "description": "Unlocks the Hutt Dreadnaught hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Hutt Flagships",
+            "description": "Unlocks the Hutt Flagship hull."
+          },
+          "microfabrication": {
+            "name": "Microfabrication",
+            "description": "+1 slot on Kaloth Battlecruisers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Headhunter Squadrons",
+            "description": "Unlocks the Headhunter Hangar for Kaloth Battlecruisers and larger."
+          },
+          "strike_drones": {
+            "name": "Strike Fighters",
+            "description": "Unlocks the Strike Fighter Bay for Hutt Dreadnaughts and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Command Ship Uplink for Hutt Dreadnaughts and Hutt Flagships."
+          },
+          "spy_networks": {
+            "name": "Kajidic Informants",
+            "description": "+20% sabotage odds."
+          },
+          "interstellar_banking": {
+            "name": "Hutt Credit Houses",
+            "description": "+15% credits."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Battery for Kaloth Battlecruisers and larger."
+          },
+          "bioweapons": {
+            "name": "Bioweapons",
+            "description": "Unlocks the Candorian Plague for Kaloth Battlecruisers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Unlocks the Superlaser: a Hutt Flagship weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "singularity_charges": {
+            "name": "Seismic Charges",
+            "description": "Unlocks the Seismic Charge for Hutt Dreadnaughts and larger: a hit strikes every ship in the target's fleet."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "Unlocks the Axial Turbolaser for Hutt Dreadnaughts and larger."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "Headhunter Hangar",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Kaloth Battlecruiser or larger."
+          },
+          "drone_bay": {
+            "name": "Strike Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Hutt Dreadnaught or larger."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Battery",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Kaloth Battlecruiser or larger."
+          },
+          "plague_bomb": {
+            "name": "Candorian Plague",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a Bombardment Battery does. A colony it wipes out leaves its planet blighted for 100 turns. Kaloth Battlecruiser or larger."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Hutt Flagships only."
+          },
+          "singularity_charge": {
+            "name": "Seismic Charge",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Hutt Dreadnaught or larger."
+          },
+          "command_network": {
+            "name": "Command Ship Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Hutt Dreadnaught or larger."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Hutt Dreadnaught or larger."
+          }
+        },
+        "buildings": {
+          "capitol": {
+            "name": "Hutt Palace",
+            "description": "Seat of government."
+          },
+          "trade_hub": {
+            "name": "Spice Exchange",
+            "description": "+4 credits."
+          },
+          "garrison": {
+            "name": "Gamorrean Barracks",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Bounty Hunters' Guild",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Kajidic Shipyards",
+            "description": "+10 industry."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Starfighter Corps",
+            "description": "Headhunter wings and strike fighters."
+          }
+        }
       }
     },
     "mekkan": {
@@ -4477,12 +5366,25 @@
       },
       "startingDesigns": {
         "scout": "Droid Tri-Fighter",
-        "frigate": "Munificent"
+        "frigate": "Munificent",
+        "colony_ship": "Separatist Colony Transport",
+        "habitat_ship": "Separatist Habitat Ship",
+        "tanker": "Trade Federation Tanker",
+        "troop_transport": "Battle Droid Carrier",
+        "minelayer": "Droid Minelayer",
+        "outpost_ship": "Techno Union Outpost Hauler",
+        "infiltrator": "Droid Infiltrator",
+        "supply_ship": "Trade Federation Supply Ship"
       },
       "aiDesignNames": {
         "line": "Recusant Mk #",
         "raider": "Munificent Mk #",
-        "fortress": "Providence Mk #"
+        "fortress": "Providence Mk #",
+        "guard": "# Escort Frigate",
+        "siege": "Subjugator Mk #",
+        "blight": "Defoliator Mk #",
+        "shade": "Stealth Frigate Mk #",
+        "cracker": "Malevolence Mk #"
       },
       "officerNames": [
         "Grievous",
@@ -4520,6 +5422,24 @@
         },
         "header": "CIS tactical // roger roger"
       },
+      "voice": {
+        "battleWon": "Roger, roger. {system} is secure.",
+        "battleLost": "{system}: droid losses acceptable. Order more.",
+        "battleDrawn": "{system}: recalculating.",
+        "colonyFounded": "{system} joins the Confederacy.",
+        "colonyCaptured": "{colony} has signed the Separatist charter.",
+        "colonyLost": "The {empire} has seized {colony}.",
+        "techResearched": "The Techno Union delivers {tech}.",
+        "empireEliminated": "The {empire} has been eliminated. Profitable."
+      },
+      "neighbours": [
+        "Hypori",
+        "Mustafar",
+        "Muunilinst",
+        "Skako",
+        "Cato Neimoidia",
+        "Serenno"
+      ],
       "greetings": {
         "start": "Roger, roger. The droid armies are activated.",
         "victory": "The Confederacy of Independent Systems rules the galaxy.",
@@ -4894,6 +5814,128 @@
           ],
           "half": []
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Recusant Destroyers",
+            "description": "Unlocks the Recusant Destroyer hull."
+          },
+          "capital_ships": {
+            "name": "Providence Carriers",
+            "description": "Unlocks the Providence Carrier hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Lucrehulk Battleships",
+            "description": "Unlocks the Lucrehulk Battleship hull."
+          },
+          "orbital_shipyards": {
+            "name": "Foundry Shipyards",
+            "description": "Ships cost 20% less to build."
+          },
+          "microfabrication": {
+            "name": "Microfabrication",
+            "description": "+1 slot on Recusant Destroyers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Vulture Droid Squadrons",
+            "description": "Unlocks the Vulture Droid Hangar for Recusant Destroyers and larger."
+          },
+          "strike_drones": {
+            "name": "Droid Tri-Fighters",
+            "description": "Unlocks the Droid Tri-Fighter Bay for Providence Carriers and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Command Ship Uplink for Providence Carriers and Lucrehulk Battleships."
+          },
+          "interstellar_banking": {
+            "name": "Banking Clan",
+            "description": "+15% credits."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Battery for Recusant Destroyers and larger."
+          },
+          "bioweapons": {
+            "name": "Bioweapons",
+            "description": "Unlocks the Candorian Plague for Recusant Destroyers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Unlocks the Superlaser: a Lucrehulk Battleship weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "singularity_charges": {
+            "name": "Seismic Charges",
+            "description": "Unlocks the Seismic Charge for Providence Carriers and larger: a hit strikes every ship in the target's fleet."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "Unlocks the Axial Turbolaser for Providence Carriers and larger."
+          },
+          "officer_academy": {
+            "name": "Tactical Droid Programming",
+            "description": "+1 officer for every naval command: one more fleet each."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "Vulture Droid Hangar",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Recusant Destroyer or larger."
+          },
+          "drone_bay": {
+            "name": "Droid Tri-Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Providence Carrier or larger."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Battery",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Recusant Destroyer or larger."
+          },
+          "plague_bomb": {
+            "name": "Candorian Plague",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a Bombardment Battery does. A colony it wipes out leaves its planet blighted for 100 turns. Recusant Destroyer or larger."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Lucrehulk Battleships only."
+          },
+          "singularity_charge": {
+            "name": "Seismic Charge",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Providence Carrier or larger."
+          },
+          "command_network": {
+            "name": "Command Ship Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Providence Carrier or larger."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Providence Carrier or larger."
+          }
+        },
+        "buildings": {
+          "capitol": {
+            "name": "Separatist Parliament",
+            "description": "Seat of government."
+          },
+          "garrison": {
+            "name": "Droid Depot",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Tactical Droid Core",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Techno Union Foundry",
+            "description": "+10 industry."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Starfighter Corps",
+            "description": "Vulture Droid wings and droid tri-fighters."
+          }
+        }
       }
     },
     "psyrrh": {
@@ -4911,12 +5953,25 @@
       },
       "startingDesigns": {
         "scout": "Clawcraft Scout",
-        "frigate": "Chaf Destroyer"
+        "frigate": "Chaf Destroyer",
+        "colony_ship": "Chiss Colony Ship",
+        "habitat_ship": "Chiss Habitat Ship",
+        "tanker": "Chiss Fuel Tender",
+        "troop_transport": "Chiss Troop Transport",
+        "minelayer": "Chiss Minelayer",
+        "outpost_ship": "Chiss Outpost Hauler",
+        "infiltrator": "Expansionary Scout",
+        "supply_ship": "Chiss Supply Ship"
       },
       "aiDesignNames": {
         "line": "Heavy Cruiser Mk #",
         "raider": "Clawcraft Mk #",
-        "fortress": "Star Destroyer Mk #"
+        "fortress": "Star Destroyer Mk #",
+        "guard": "# Picket",
+        "siege": "Ascendancy Siege Mk #",
+        "blight": "Nightfall Mk #",
+        "shade": "Shadow Clawcraft Mk #",
+        "cracker": "Ascendancy Wrath Mk #"
       },
       "officerNames": [
         "Mitth'raw",
@@ -4949,6 +6004,24 @@
         },
         "header": "Chiss Ascendancy // Syndicure"
       },
+      "voice": {
+        "battleWon": "{system}: the threat has been removed, as anticipated.",
+        "battleLost": "{system}: we underestimated them. It will not recur.",
+        "battleDrawn": "{system}: the enemy withdrew. We will study their tactics.",
+        "colonyFounded": "The Ascendancy expands to {system}.",
+        "colonyCaptured": "{colony} is under Ascendancy protection.",
+        "colonyLost": "The {empire} has taken {colony}. We will not forget.",
+        "techResearched": "{tech} joins the Ascendancy's arsenal.",
+        "empireEliminated": "The {empire} is no longer a threat."
+      },
+      "neighbours": [
+        "Rhigar",
+        "Copero",
+        "Sarvchi",
+        "Naporar",
+        "Avidich",
+        "Crustai"
+      ],
       "greetings": {
         "start": "To defeat an enemy you must know them. The Ascendancy watches.",
         "victory": "The Ascendancy's order now extends far beyond the Chaos.",
@@ -5276,6 +6349,124 @@
             }
           ]
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Chiss Cruisers",
+            "description": "Unlocks the Chiss Cruiser hull."
+          },
+          "capital_ships": {
+            "name": "Chiss Heavy Cruisers",
+            "description": "Unlocks the Chiss Heavy Cruiser hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Chiss Star Destroyers",
+            "description": "Unlocks the Chiss Star Destroyer hull."
+          },
+          "microfabrication": {
+            "name": "Microfabrication",
+            "description": "+1 slot on Chiss Cruisers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Clawcraft Squadrons",
+            "description": "Unlocks the Clawcraft Hangar for Chiss Cruisers and larger."
+          },
+          "strike_drones": {
+            "name": "Strike Fighters",
+            "description": "Unlocks the Strike Fighter Bay for Chiss Heavy Cruisers and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Command Ship Uplink for Chiss Heavy Cruisers and Chiss Star Destroyers."
+          },
+          "spy_networks": {
+            "name": "Expansionary Intelligence",
+            "description": "+20% sabotage odds."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Battery for Chiss Cruisers and larger."
+          },
+          "bioweapons": {
+            "name": "Bioweapons",
+            "description": "Unlocks the Candorian Plague for Chiss Cruisers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Unlocks the Superlaser: a Chiss Star Destroyer weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "singularity_charges": {
+            "name": "Seismic Charges",
+            "description": "Unlocks the Seismic Charge for Chiss Heavy Cruisers and larger: a hit strikes every ship in the target's fleet."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "Unlocks the Axial Turbolaser for Chiss Heavy Cruisers and larger."
+          },
+          "officer_academy": {
+            "name": "Taharim Academy",
+            "description": "+1 officer for every naval command: one more fleet each."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "Clawcraft Hangar",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Chiss Cruiser or larger."
+          },
+          "drone_bay": {
+            "name": "Strike Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Chiss Heavy Cruiser or larger."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Battery",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Chiss Cruiser or larger."
+          },
+          "plague_bomb": {
+            "name": "Candorian Plague",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a Bombardment Battery does. A colony it wipes out leaves its planet blighted for 100 turns. Chiss Cruiser or larger."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Chiss Star Destroyers only."
+          },
+          "singularity_charge": {
+            "name": "Seismic Charge",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Chiss Heavy Cruiser or larger."
+          },
+          "command_network": {
+            "name": "Command Ship Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Chiss Heavy Cruiser or larger."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Chiss Heavy Cruiser or larger."
+          }
+        },
+        "buildings": {
+          "capitol": {
+            "name": "Syndicure",
+            "description": "Seat of government."
+          },
+          "garrison": {
+            "name": "Phalanx Barracks",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Defense Hierarchy Hall",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Ascendancy Shipyards",
+            "description": "+10 industry."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Starfighter Corps",
+            "description": "Clawcraft wings and strike fighters."
+          }
+        }
       }
     },
     "lithari": {
@@ -5293,12 +6484,25 @@
       },
       "startingDesigns": {
         "scout": "X-wing Scout",
-        "frigate": "Nebulon-B"
+        "frigate": "Nebulon-B",
+        "colony_ship": "Alliance Colony Transport",
+        "habitat_ship": "Alliance Habitat Ship",
+        "tanker": "Alliance Fuel Tender",
+        "troop_transport": "Alliance Troop Transport",
+        "minelayer": "Alliance Minelayer",
+        "outpost_ship": "Hidden Base Hauler",
+        "infiltrator": "Bothan Courier",
+        "supply_ship": "Alliance Supply Ship"
       },
       "aiDesignNames": {
         "line": "MC80 Mk #",
         "raider": "Blockade Runner Mk #",
-        "fortress": "Home One Mk #"
+        "fortress": "Home One Mk #",
+        "guard": "# Escort",
+        "siege": "Liberator Siege Mk #",
+        "blight": "Saboteur Mk #",
+        "shade": "Ghost Mk #",
+        "cracker": "Last Resort Mk #"
       },
       "officerNames": [
         "Ackbar",
@@ -5333,6 +6537,24 @@
         },
         "header": "Alliance High Command"
       },
+      "voice": {
+        "battleWon": "Victory at {system}! The Rebellion lives.",
+        "battleLost": "We lost {system}. Regroup at the rendezvous point.",
+        "battleDrawn": "{system}: we live to fight another day.",
+        "colonyFounded": "A new Alliance base at {system}.",
+        "colonyCaptured": "{colony} has been liberated!",
+        "colonyLost": "The {empire} has taken {colony}. Evacuate who you can.",
+        "techResearched": "{tech} is ready. Rebellions are built on hope.",
+        "empireEliminated": "The {empire} has fallen."
+      },
+      "neighbours": [
+        "Dantooine",
+        "Hoth",
+        "Sullust",
+        "Mon Cala",
+        "Chandrila",
+        "Alderaan"
+      ],
       "greetings": {
         "start": "Rebellions are built on hope. May the Force be with you.",
         "victory": "The Empire is defeated. The galaxy is free.",
@@ -6721,6 +7943,128 @@
               }
             }
           ]
+        }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "MC75 Cruisers",
+            "description": "Unlocks the MC75 Cruiser hull."
+          },
+          "capital_ships": {
+            "name": "MC80 Star Cruisers",
+            "description": "Unlocks the MC80 Star Cruiser hull."
+          },
+          "dreadnought_hulls": {
+            "name": "MC85 Star Cruisers",
+            "description": "Unlocks the MC85 Star Cruiser hull."
+          },
+          "orbital_shipyards": {
+            "name": "Mon Cala Shipyards",
+            "description": "Ships cost 20% less to build."
+          },
+          "microfabrication": {
+            "name": "Microfabrication",
+            "description": "+1 slot on MC75 Cruisers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "X-wing Squadrons",
+            "description": "Unlocks the X-wing Hangar for MC75 Cruisers and larger."
+          },
+          "strike_drones": {
+            "name": "B-wings",
+            "description": "Unlocks the B-wing Bay for MC80 Star Cruisers and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Command Ship Uplink for MC80 Star Cruisers and MC85 Star Cruisers."
+          },
+          "spy_networks": {
+            "name": "Bothan Spies",
+            "description": "+20% sabotage odds."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Battery for MC75 Cruisers and larger."
+          },
+          "bioweapons": {
+            "name": "Bioweapons",
+            "description": "Unlocks the Candorian Plague for MC75 Cruisers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Unlocks the Superlaser: a MC85 Star Cruiser weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "singularity_charges": {
+            "name": "Seismic Charges",
+            "description": "Unlocks the Seismic Charge for MC80 Star Cruisers and larger: a hit strikes every ship in the target's fleet."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "Unlocks the Axial Turbolaser for MC80 Star Cruisers and larger."
+          },
+          "officer_academy": {
+            "name": "Alliance Officer Corps",
+            "description": "+1 officer for every naval command: one more fleet each."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "X-wing Hangar",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. MC75 Cruiser or larger."
+          },
+          "drone_bay": {
+            "name": "B-wing Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. MC80 Star Cruiser or larger."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Battery",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. MC75 Cruiser or larger."
+          },
+          "plague_bomb": {
+            "name": "Candorian Plague",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a Bombardment Battery does. A colony it wipes out leaves its planet blighted for 100 turns. MC75 Cruiser or larger."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; MC85 Star Cruisers only."
+          },
+          "singularity_charge": {
+            "name": "Seismic Charge",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; MC80 Star Cruiser or larger."
+          },
+          "command_network": {
+            "name": "Command Ship Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. MC80 Star Cruiser or larger."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. MC80 Star Cruiser or larger."
+          }
+        },
+        "buildings": {
+          "capitol": {
+            "name": "War Room",
+            "description": "Seat of government."
+          },
+          "garrison": {
+            "name": "Rebel Barracks",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Alliance High Command",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Alliance Shipyards",
+            "description": "+10 industry."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Starfighter Corps",
+            "description": "X-wing wings and B-wings."
+          }
         }
       }
     }

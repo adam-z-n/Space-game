@@ -20,7 +20,7 @@ export const HELP_TOPICS: HelpTopic[] = [
     title: "Getting started",
     paragraphs: [
       "You lead one empire among several in a galaxy of star systems joined by lanes. Each turn you give orders, then tap End turn: everyone's orders resolve at once, and the turn report says what happened.",
-      "You start with a capital, a scout, a fleet of two destroyers and a colony ship. A good opening: pick a research project, send the scout exploring, and send the colony ship to the best planet nearby.",
+      "You start with a capital, a scout, a fleet of two {frigates} and a colony ship. A good opening: pick a research project, send the scout exploring, and send the colony ship to the best planet nearby.",
       "The yellow \"to do\" button walks you through anything waiting for a decision: research to pick, colonies with nothing to build, and fleets without orders.",
     ],
   },
@@ -74,8 +74,8 @@ export const HELP_TOPICS: HelpTopic[] = [
     id: "fleets",
     title: "Fleets and naval commands",
     paragraphs: [
-      "Ships move about in groups, but only a fleet can attack: enter a system with known enemies, invade, bomb or sabotage. Groups can always move between your own colonies and outposts, and defend them. Cloaked escorts or destroyers carrying commandos are the exception: they can sneak in and sabotage on their own.",
-      "Fleets form at the home of a naval command (⚑ on the map). You start with one at your capital and gain one per 5 colonies, placed at a colony you choose. Each command has points shared by its fleets (escort 1, destroyer 2, cruiser 4, battleship 8, dreadnought 12, support ships 1), more with population and research, and one officer per fleet.",
+      "Ships move about in groups, but only a fleet can attack: enter a system with known enemies, invade, bomb or sabotage. Groups can always move between your own colonies and outposts, and defend them. Cloaked {corvettes} or {frigates} carrying commandos are the exception: they can sneak in and sabotage on their own.",
+      "Fleets form at the home of a naval command (⚑ on the map). You start with one at your capital and gain one per 5 colonies, placed at a colony you choose. Each command has points shared by its fleets ({corvette} 1, {frigate} 2, {cruiser} 4, {battleship} 8, {dreadnought} 12, support ships 1), more with population and research, and one officer per fleet.",
       "A fleet commits to its course: it can't turn round in flight, and once stopped away from your colonies and outposts it can only head back to one, until you research Subspace Command. Plan the strike before you send it.",
       "Each fleet has a flagship and an officer. Lose the flagship and the officer dies with it, the fleet breaks up and falls back, and a new officer takes 5 turns. A new fleet starts at 50% cohesion and drills 10% a turn; officers gain ranks from battles. Ships in the Screen formation protect the flagship from enemies who target flagships.",
     ],
@@ -86,7 +86,7 @@ export const HELP_TOPICS: HelpTopic[] = [
     paragraphs: [
       "Battles happen when ships of rival empires meet and at least one side is armed and set to engage, or where a colony's guns can fire. Each fleet's orders set its stance, its favored targets and how much damage it takes before withdrawing.",
       "A beaten fleet retreats the way it came. No fleet can stay in orbit under a colony's working guns: knock them out in one battle, or pull back and try again with more.",
-      "Freighters (troop, colony, supply and outpost ships) caught by enemy warships without an escort are destroyed. Scouts usually get away. Ships gain experience from battles and rank up from Green to Ace.",
+      "{transports} (troop, colony, supply and outpost ships) caught by enemy warships without an escort are destroyed. Scouts usually get away. Ships gain experience from battles and rank up from Green to Ace.",
     ],
   },
   {
@@ -102,7 +102,7 @@ export const HELP_TOPICS: HelpTopic[] = [
     title: "Invasion and bombardment",
     paragraphs: [
       "To take a colony, first knock out its orbital defenses with warships. Then order troop ships in orbit to invade: they land only as many troops as a safe win needs (125% of the defenders) and the rest stay in orbit. Short of that they wait for more, unless you order an all-out landing.",
-      "Bomb bays (cruisers and larger) bombard a colony whose defenses are down, killing population, garrison and buildings. Kept up long enough, bombardment wipes a colony out. Later weapons can blight a planet or destroy a colony at once.",
+      "{parts:bomb_bay} ({cruisers} and larger) bombard a colony whose defenses are down, killing population, garrison and buildings. Kept up long enough, bombardment wipes a colony out. Later weapons can blight a planet or destroy a colony at once.",
       "Capturing a colony can teach you one of its owner's techs.",
     ],
   },
@@ -183,7 +183,7 @@ const TIPS: Tip[] = [
   {
     id: "fleetsOnly",
     topic: "fleets",
-    text: "Only fleets can attack. Your two destroyers start as a fleet; other warships are groups until you form them into a fleet at a naval command (⚑). Select a group there and tap Form fleet.",
+    text: "Only fleets can attack. Your two {frigates} start as a fleet; other warships are groups until you form them into a fleet at a naval command (⚑). Select a group there and tap Form fleet.",
     when: (game) => game.state.turn >= 3 && own(game).some((f) => !f.command && fleetHasWarships(game.pack, game.state, f)),
   },
   {
