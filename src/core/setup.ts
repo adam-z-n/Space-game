@@ -7,7 +7,7 @@ import { updateSightings } from "./vision";
 import { newColony } from "./economy";
 import { colonyDefense } from "./defense";
 import { newFleet, startingDesigns } from "./ships";
-import { STATE_VERSION, type Empire, type GameSettings, type GameState } from "./state";
+import { STATE_VERSION, type Empire, type GameSettings, type GameState, type StarSystem } from "./state";
 
 export const MIN_AI = 2;
 export const MAX_AI = 5;
@@ -108,6 +108,7 @@ export function createInitialState(settings: GameSettings, pack: ContentPack): G
   };
 
   for (const empire of empires) nameHomeworld(state, pack, empire);
+  nameNeighbours(state, pack, empires);
   for (const empire of empires) {
     const capital = newColony(state, empire, empire.homeSystemId, homeworldIds[empire.id]!, pack.economy.capitalPopulation, true);
     const home = faction(pack, empire.species).homeworld;
@@ -143,4 +144,35 @@ function nameHomeworld(state: GameState, pack: ContentPack, empire: Empire): voi
   const other = state.galaxy.systems.find((s) => s.name === home.system && s.id !== capital.id);
   if (other) other.name = capital.name;
   capital.name = home.system;
+}
+
+/**
+ * The stars around each capital take names from its faction's region (`neighbours`), nearest first: each star goes
+ * to the capital nearest it (ties to the lower empire id). A name dealt to another star swaps with it; names held by
+ * a capital or an already named neighbour are skipped. Names only: the layout, the rng and the rules are untouched.
+ */
+function nameNeighbours(state: GameState, pack: ContentPack, empires: Empire[]): void {
+  const systems = state.galaxy.systems;
+  const capitals = empires.map((e) => systems[e.homeSystemId]!);
+  const capitalIds = new Set(capitals.map((s) => s.id));
+  const dist = (a: StarSystem, b: StarSystem) => (a.x - b.x) * (a.x - b.x) + (a.y - b.y) * (a.y - b.y);
+  const near = new Map<number, StarSystem[]>(empires.map((e) => [e.id, []]));
+  for (const system of systems) {
+    if (capitalIds.has(system.id)) continue;
+    let best = 0;
+    for (let i = 1; i < capitals.length; i++) if (dist(system, capitals[i]!) < dist(system, capitals[best]!)) best = i;
+    near.get(empires[best]!.id)!.push(system);
+  }
+  const fixed = new Set(capitals.map((s) => s.name));
+  for (const [index, empire] of empires.entries()) {
+    const names = faction(pack, empire.species).neighbours.filter((n) => !fixed.has(n));
+    const around = near.get(empire.id)!.sort((a, b) => dist(a, capitals[index]!) - dist(b, capitals[index]!) || a.id - b.id);
+    for (const [i, system] of around.slice(0, names.length).entries()) {
+      const name = names[i]!;
+      const other = systems.find((s) => s.name === name && s.id !== system.id);
+      if (other) other.name = system.name;
+      system.name = name;
+      fixed.add(name);
+    }
+  }
 }

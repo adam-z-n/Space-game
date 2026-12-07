@@ -109,6 +109,46 @@ describe("factions", () => {
     }
   });
 
+  it("names the stars around each capital from its faction's region, and changes nothing else", () => {
+    for (const id of ["trek", "starwars"]) {
+      const pack = themedPack(id);
+      for (const size of ["small", "medium"]) {
+        const settings = { seed: `neighbours-${size}`, galaxySize: size, aiCount: 5, playerEmpire: 1 } as GameSettings;
+        const state = Game.create(settings, pack).state;
+        const names = state.galaxy.systems.map((s) => s.name);
+        expect(new Set(names).size).toBe(names.length);
+        for (const empire of state.empires) {
+          const home = state.galaxy.systems[empire.homeSystemId]!;
+          const nearest = state.galaxy.systems
+            .filter((s) => s.id !== home.id && !state.empires.some((e) => e.homeSystemId === s.id))
+            .sort((a, b) => (a.x - home.x) ** 2 + (a.y - home.y) ** 2 - ((b.x - home.x) ** 2 + (b.y - home.y) ** 2))[0]!;
+          // The nearest star belongs to this capital unless it is nearer another; then it is someone's neighbour.
+          const all = state.empires.flatMap((e) => pack.factions[e.species]!.neighbours);
+          expect(all, `${id} ${size} ${empire.species}`).toContain(nearest.name);
+        }
+        // Same layout and rules as a game without neighbour names: only names differ.
+        const plain = { ...pack, factions: Object.fromEntries(Object.entries(pack.factions).map(([k, f]) => [k, { ...f, neighbours: [] }])) };
+        const other = Game.create(settings, plain).state;
+        const strip = (s: typeof state) => JSON.stringify({ ...s, galaxy: { ...s.galaxy, systems: s.galaxy.systems.map((x) => ({ ...x, name: "" })) } });
+        expect(strip(state)).toBe(strip(other));
+      }
+    }
+  });
+
+  it("every Star Trek and Star Wars faction names its whole fleet, every AI design line and its capital, and has a voice", () => {
+    for (const id of ["trek", "starwars"]) {
+      const pack = themedPack(id);
+      for (const s of pack.species) {
+        const f = pack.factions[s.id]!;
+        for (const d of pack.startingDesigns) expect(f.startingDesigns[d.id], `${id} ${s.id} ${d.id}`).toBeDefined();
+        for (const line of Object.keys(pack.aiDesignNames)) expect(f.aiDesignNames[line], `${id} ${s.id} ${line}`).toBeDefined();
+        expect(f.names.buildings?.capitol, `${id} ${s.id} capitol`).toBeDefined();
+        expect(Object.keys(f.voice).length, `${id} ${s.id} voice`).toBe(8);
+        expect(f.neighbours.length).toBeGreaterThanOrEqual(4);
+      }
+    }
+  });
+
   it("every Star Trek and Star Wars faction has its own screens: a custom style or a palette, and a header", () => {
     const custom: Record<string, string[]> = { trek: ["borg", "klingon", "romulan"], starwars: ["empire", "mandalore", "separatist"] };
     for (const id of ["trek", "starwars"]) {

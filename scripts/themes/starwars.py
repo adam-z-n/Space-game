@@ -12,7 +12,7 @@ THEME = {
     "terms": {"tagline": "A long time ago in a galaxy far, far away…"},
     "officerRanks": ["Lieutenant", "Commander", "Captain", "Admiral"],
     "aiDesignNames": {
-        "line": "Victory Mk #", "raider": "Arquitens Mk #", "fortress": "Dreadnaught Mk #", "guard": "# Escort",
+        "line": "Cruiser Mk #", "raider": "Corvette Mk #", "fortress": "Dreadnaught Mk #", "guard": "# Escort",
         "siege": "Bombardment Cruiser Mk #", "blight": "Plague Ship Mk #", "shade": "Stealth Raider Mk #", "cracker": "Planet Killer Mk #",
     },
     "empires": [
@@ -425,3 +425,123 @@ FACTION_NAMES = {
 }
 for species, extra in FACTION_NAMES.items():
     THEME["factions"][species].update(extra)
+
+# Each faction's whole starting fleet, every AI design line, its capital and key buildings, turn-report lines in its
+# own voice ({system}, {colony}, {tech}, {empire}) and the stars around its capital.
+TAILOR = {
+    "terran": {
+        "designs": {"colony_ship": "Imperial Colony Transport", "habitat_ship": "Imperial Habitat Barge", "tanker": "Imperial Fuel Tender",
+                    "troop_transport": "Sentinel Landing Craft", "minelayer": "Imperial Minelayer", "outpost_ship": "Imperial Outpost Hauler",
+                    "infiltrator": "ISB Stealth Courier", "supply_ship": "Imperial Supply Carrier"},
+        "ai": {"guard": "# Escort", "siege": "Bombardment Destroyer Mk #", "blight": "Base Delta Zero Mk #", "shade": "TIE Phantom Mk #"},
+        "buildings": {"capitol": "Imperial Palace", "megafactory": "Fondor Yards", "military_academy": "Carida Academy", "garrison": "Stormtrooper Garrison"},
+        "voice": {"battleWon": "Imperial forces are victorious at {system}.", "battleLost": "Defeat at {system}. Lord Vader will not be pleased.",
+                  "battleDrawn": "{system}: the enemy escaped. Again.", "colonyFounded": "{system} is brought under Imperial rule.",
+                  "colonyCaptured": "{colony} has been pacified.", "colonyLost": "The {empire} has seized {colony}. Find them.",
+                  "techResearched": "The Imperial Science Division delivers {tech}.", "empireEliminated": "The {empire} has been swept from the galaxy."},
+        "neighbours": ["Corulag", "Kuat", "Fondor", "Carida", "Brentaal", "Corellia"],
+    },
+    "saurak": {
+        "designs": {"colony_ship": "Republic Colony Transport", "habitat_ship": "Kaminoan Habitat Ship", "tanker": "Republic Fuel Tender",
+                    "troop_transport": "Clone Trooper Transport", "minelayer": "Republic Minelayer", "outpost_ship": "Republic Outpost Hauler",
+                    "infiltrator": "Jedi Infiltrator", "supply_ship": "Republic Supply Carrier"},
+        "ai": {"guard": "# Escort", "siege": "Acclamator Siege Mk #", "blight": "Kaminoan Vector Mk #", "shade": "Stealth Corvette Mk #", "cracker": "Planet Breaker Mk #"},
+        "buildings": {"capitol": "Galactic Senate", "megafactory": "Rothana Shipyards", "military_academy": "Jedi Temple", "garrison": "Clone Barracks"},
+        "voice": {"battleWon": "Republic forces hold {system}.", "battleLost": "We lost {system}. The clones fought bravely.",
+                  "battleDrawn": "{system}: the battle is undecided. Send reinforcements.", "colonyFounded": "{system} joins the Republic.",
+                  "colonyCaptured": "{colony} has been liberated by the Grand Army.", "colonyLost": "The {empire} has taken {colony}.",
+                  "techResearched": "The Kaminoans deliver {tech}.", "empireEliminated": "The {empire} has surrendered to the Republic."},
+        "neighbours": ["Rishi", "Abregado", "Ord Mantell", "Christophsis", "Ryloth", "Felucia"],
+    },
+    "felari": {
+        "designs": {"colony_ship": "Mandalorian Colony Ship", "habitat_ship": "Concordia Habitat Ship", "tanker": "Clan Fuel Tender",
+                    "troop_transport": "Clan Troop Ship", "minelayer": "Mandalorian Minelayer", "outpost_ship": "Clan Outpost Hauler",
+                    "infiltrator": "Death Watch Scout", "supply_ship": "Clan Supply Ship"},
+        "ai": {"guard": "# Clan Escort", "siege": "Kandosii Siege Mk #", "blight": "Death Watch Mk #", "shade": "Shadow Kom'rk Mk #", "cracker": "Mand'alor's Wrath Mk #"},
+        "buildings": {"capitol": "Throne of Mand'alor", "megafactory": "MandalMotors Yards", "military_academy": "Armorer's Forge", "garrison": "Clan Barracks"},
+        "voice": {"battleWon": "{system} is ours. This is the Way.", "battleLost": "We fell at {system}. Our clans will remember.",
+                  "battleDrawn": "{system}: the fight goes on.", "colonyFounded": "Clan settlers claim {system}.",
+                  "colonyCaptured": "{colony} has been taken in battle.", "colonyLost": "The {empire} has taken {colony}. We will take it back.",
+                  "techResearched": "The armorers have forged {tech}.", "empireEliminated": "The {empire} has fallen to Mandalore."},
+        "neighbours": ["Concordia", "Concord Dawn", "Krownest", "Kalevala", "Ordo", "Kast"],
+    },
+    "kraal": {
+        "designs": {"colony_ship": "Hive Colony Pod", "habitat_ship": "Hive Habitat Pod", "tanker": "Hive Fuel Pod",
+                    "troop_transport": "Warrior Drone Carrier", "minelayer": "Hive Minelayer", "outpost_ship": "Hive Outpost Pod",
+                    "infiltrator": "Drone Infiltrator", "supply_ship": "Hive Supply Pod"},
+        "ai": {"guard": "# Hive Guard", "siege": "Hive Siege Mk #", "blight": "Brain Worm Mk #", "shade": "Stealth Nantex Mk #", "cracker": "Ultimate Weapon Mk #"},
+        "buildings": {"capitol": "Archduke's Hive", "megafactory": "Hive Foundry", "military_academy": "Petranaki Arena", "garrison": "Warrior Caste Hive"},
+        "voice": {"battleWon": "The hive triumphs at {system}.", "battleLost": "{system}: the drones are lost. The hive will breed more.",
+                  "battleDrawn": "{system}: the swarm circles.", "colonyFounded": "A new hive rises at {system}.",
+                  "colonyCaptured": "{colony} now serves the hive.", "colonyLost": "The {empire} has overrun {colony}.",
+                  "techResearched": "The hive engineers have built {tech}.", "empireEliminated": "The {empire} has been devoured."},
+        "neighbours": ["Tatooine", "Arkanis", "Ohann", "Wakeelmui", "Bestine", "Ruusan"],
+    },
+    "ursoni": {
+        "designs": {"colony_ship": "Wookiee Colony Ship", "habitat_ship": "Wroshyr Habitat Ship", "tanker": "Wookiee Fuel Tender",
+                    "troop_transport": "Wookiee Warrior Transport", "minelayer": "Wookiee Minelayer", "outpost_ship": "Wookiee Outpost Hauler",
+                    "infiltrator": "Shadowlands Scout", "supply_ship": "Wookiee Supply Freighter"},
+        "ai": {"guard": "# Escort", "siege": "Kashyyyk Siege Mk #", "blight": "Shadowlands Mk #", "shade": "Stealth Gunship Mk #", "cracker": "Kashyyyk Fury Mk #"},
+        "buildings": {"capitol": "Great Tree", "megafactory": "Wroshyr Shipyards", "military_academy": "Warrior Lodge", "garrison": "Kachirho Barracks"},
+        "voice": {"battleWon": "Kashyyyk roars! {system} is won.", "battleLost": "Our warriors fell at {system}. We honour them.",
+                  "battleDrawn": "{system}: the hunt goes on.", "colonyFounded": "Wookiee settlers have put down roots at {system}.",
+                  "colonyCaptured": "{colony} is free of its masters.", "colonyLost": "The {empire} has taken {colony}. Its people are our life debt.",
+                  "techResearched": "{tech} is ready, crafted by Wookiee hands.", "empireEliminated": "The {empire} has fallen."},
+        "neighbours": ["Trandosha", "Alaris Prime", "Mytaranor", "Kerest", "Ruuria", "Belsavis"],
+    },
+    "aviari": {
+        "designs": {"colony_ship": "Hutt Colony Barge", "habitat_ship": "Hutt Pleasure Barge", "tanker": "Spice Tanker",
+                    "troop_transport": "Gamorrean Transport", "minelayer": "Hutt Minelayer", "outpost_ship": "Smuggler's Outpost Hauler",
+                    "infiltrator": "Smuggler's Courier", "supply_ship": "Hutt Supply Barge"},
+        "ai": {"guard": "# Enforcer", "siege": "Kajidic Siege Mk #", "blight": "Spice Blight Mk #", "shade": "Bounty Hunter Mk #", "cracker": "Hutt Vengeance Mk #"},
+        "buildings": {"capitol": "Hutt Palace", "trade_hub": "Spice Exchange", "megafactory": "Kajidic Shipyards", "military_academy": "Bounty Hunters' Guild", "garrison": "Gamorrean Barracks"},
+        "voice": {"battleWon": "Ho ho ho! {system} belongs to the Hutts.", "battleLost": "Defeat at {system}. Someone will pay for this.",
+                  "battleDrawn": "{system}: no winner. Bad for business.", "colonyFounded": "The kajidic stakes a claim on {system}.",
+                  "colonyCaptured": "{colony} now pays tribute.", "colonyLost": "The {empire} has taken {colony}. Put a bounty on them.",
+                  "techResearched": "{tech} acquired. The price was fair.", "empireEliminated": "The {empire} could not pay its debts."},
+        "neighbours": ["Nar Shaddaa", "Ylesia", "Kessel", "Toydaria", "Varl", "Sriluur"],
+    },
+    "mekkan": {
+        "designs": {"colony_ship": "Separatist Colony Transport", "habitat_ship": "Separatist Habitat Ship", "tanker": "Trade Federation Tanker",
+                    "troop_transport": "Battle Droid Carrier", "minelayer": "Droid Minelayer", "outpost_ship": "Techno Union Outpost Hauler",
+                    "infiltrator": "Droid Infiltrator", "supply_ship": "Trade Federation Supply Ship"},
+        "ai": {"guard": "# Escort Frigate", "siege": "Subjugator Mk #", "blight": "Defoliator Mk #", "shade": "Stealth Frigate Mk #", "cracker": "Malevolence Mk #"},
+        "buildings": {"capitol": "Separatist Parliament", "megafactory": "Techno Union Foundry", "military_academy": "Tactical Droid Core", "garrison": "Droid Depot"},
+        "voice": {"battleWon": "Roger, roger. {system} is secure.", "battleLost": "{system}: droid losses acceptable. Order more.",
+                  "battleDrawn": "{system}: recalculating.", "colonyFounded": "{system} joins the Confederacy.",
+                  "colonyCaptured": "{colony} has signed the Separatist charter.", "colonyLost": "The {empire} has seized {colony}.",
+                  "techResearched": "The Techno Union delivers {tech}.", "empireEliminated": "The {empire} has been eliminated. Profitable."},
+        "neighbours": ["Hypori", "Mustafar", "Muunilinst", "Skako", "Cato Neimoidia", "Serenno"],
+    },
+    "psyrrh": {
+        "designs": {"colony_ship": "Chiss Colony Ship", "habitat_ship": "Chiss Habitat Ship", "tanker": "Chiss Fuel Tender",
+                    "troop_transport": "Chiss Troop Transport", "minelayer": "Chiss Minelayer", "outpost_ship": "Chiss Outpost Hauler",
+                    "infiltrator": "Expansionary Scout", "supply_ship": "Chiss Supply Ship"},
+        "ai": {"guard": "# Picket", "siege": "Ascendancy Siege Mk #", "blight": "Nightfall Mk #", "shade": "Shadow Clawcraft Mk #", "cracker": "Ascendancy Wrath Mk #"},
+        "buildings": {"capitol": "Syndicure", "megafactory": "Ascendancy Shipyards", "military_academy": "Defense Hierarchy Hall", "garrison": "Phalanx Barracks"},
+        "voice": {"battleWon": "{system}: the threat has been removed, as anticipated.", "battleLost": "{system}: we underestimated them. It will not recur.",
+                  "battleDrawn": "{system}: the enemy withdrew. We will study their tactics.", "colonyFounded": "The Ascendancy expands to {system}.",
+                  "colonyCaptured": "{colony} is under Ascendancy protection.", "colonyLost": "The {empire} has taken {colony}. We will not forget.",
+                  "techResearched": "{tech} joins the Ascendancy's arsenal.", "empireEliminated": "The {empire} is no longer a threat."},
+        "neighbours": ["Rhigar", "Copero", "Sarvchi", "Naporar", "Avidich", "Crustai"],
+    },
+    "lithari": {
+        "designs": {"colony_ship": "Alliance Colony Transport", "habitat_ship": "Alliance Habitat Ship", "tanker": "Alliance Fuel Tender",
+                    "troop_transport": "Alliance Troop Transport", "minelayer": "Alliance Minelayer", "outpost_ship": "Hidden Base Hauler",
+                    "infiltrator": "Bothan Courier", "supply_ship": "Alliance Supply Ship"},
+        "ai": {"guard": "# Escort", "siege": "Liberator Siege Mk #", "blight": "Saboteur Mk #", "shade": "Ghost Mk #", "cracker": "Last Resort Mk #"},
+        "buildings": {"capitol": "War Room", "megafactory": "Alliance Shipyards", "military_academy": "Alliance High Command", "garrison": "Rebel Barracks"},
+        "voice": {"battleWon": "Victory at {system}! The Rebellion lives.", "battleLost": "We lost {system}. Regroup at the rendezvous point.",
+                  "battleDrawn": "{system}: we live to fight another day.", "colonyFounded": "A new Alliance base at {system}.",
+                  "colonyCaptured": "{colony} has been liberated!", "colonyLost": "The {empire} has taken {colony}. Evacuate who you can.",
+                  "techResearched": "{tech} is ready. Rebellions are built on hope.", "empireEliminated": "The {empire} has fallen."},
+        "neighbours": ["Dantooine", "Hoth", "Sullust", "Mon Cala", "Chandrila", "Alderaan"],
+    },
+}
+for species, extra in TAILOR.items():
+    f = THEME["factions"][species]
+    f["designs"].update(extra["designs"])
+    f["ai"].update(extra["ai"])
+    f.setdefault("rename", {}).setdefault("buildings", {}).update(extra["buildings"])
+    f["voice"] = extra["voice"]
+    f["neighbours"] = extra["neighbours"]

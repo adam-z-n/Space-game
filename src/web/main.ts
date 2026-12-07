@@ -556,6 +556,13 @@ function startGame(game: Game): void {
     return `${fleet.holding ? "Holding" : "Idle"} at ${systemName(pos.systemId)}`;
   }
 
+  /** A turn-report line in your faction's own voice, or the plain line when it has none. */
+  const voiceLines = faction(pack, playerEmpire.species).voice;
+  function voiced(key: keyof typeof voiceLines, plain: string, words: Record<string, string>): string {
+    const line = voiceLines[key];
+    return line ? line.replace(/\{(\w+)\}/g, (all, w: string) => words[w] ?? all).replace(/\b([Tt]he) The /g, "$1 ") : plain;
+  }
+
   function describeEvent(e: GameEvent): string {
     switch (e.type) {
       case "fleetArrived":
@@ -567,13 +574,13 @@ function startGame(game: Game): void {
       case "colonySighted":
         return `Found a ${empire(e.ownerId).name} colony at ${systemName(e.systemId)}`;
       case "colonyFounded":
-        return `New colony at ${systemName(e.systemId)}`;
+        return voiced("colonyFounded", `New colony at ${systemName(e.systemId)}`, { system: systemName(e.systemId) });
       case "buildingCompleted":
         return `${pack.buildings.find((b) => b.id === e.buildingId)?.name} built at ${colonyName(e.colonyId)}`;
       case "shipCompleted":
         return `${fleetView(e.fleetId)?.name ?? "Ship"} launched at ${colonyName(e.colonyId)}`;
       case "techResearched":
-        return `Researched ${getTech(pack, e.techId).name}`;
+        return voiced("techResearched", `Researched ${getTech(pack, e.techId).name}`, { tech: getTech(pack, e.techId).name });
       case "techCaptured":
         return `Captured the secrets of ${getTech(pack, e.techId).name} from the ${empire(e.fromEmpireId).name}`;
       case "populationGrew":
@@ -583,7 +590,7 @@ function startGame(game: Game): void {
       case "inDebt":
         return `Treasury in debt (${e.credits}): industry and research reduced`;
       case "battle":
-        return `Battle at ${systemName(e.systemId)}: ${e.outcome === "won" ? "victory" : e.outcome === "lost" ? "defeat" : "inconclusive"}`;
+        return voiced(e.outcome === "won" ? "battleWon" : e.outcome === "lost" ? "battleLost" : "battleDrawn", `Battle at ${systemName(e.systemId)}: ${e.outcome === "won" ? "victory" : e.outcome === "lost" ? "defeat" : "inconclusive"}`, { system: systemName(e.systemId) });
       case "outOfSupply":
         return `${fleetView(e.fleetId)?.name ?? "A fleet"} ran out of supply near ${systemName(e.systemId)}`;
       case "attrition":
@@ -595,8 +602,9 @@ function startGame(game: Game): void {
       case "invasion": {
         const mine = e.attackerId === game.playerId;
         const name = colonyName(e.colonyId);
-        if (mine) return e.captured ? `Captured ${name}! (${e.attackingTroops} troops vs ${e.defendingTroops})` : `Invasion of ${name} repelled (${e.attackingTroops} troops vs ${e.defendingTroops})`;
-        return e.captured ? `${empire(e.attackerId).name} captured ${name}` : `Repelled ${empire(e.attackerId).name}'s landing on ${name}`;
+        const troops = `(${e.attackingTroops} troops vs ${e.defendingTroops})`;
+        if (mine) return e.captured ? `${voiced("colonyCaptured", `Captured ${name}!`, { colony: name })} ${troops}` : `Invasion of ${name} repelled ${troops}`;
+        return e.captured ? voiced("colonyLost", `${empire(e.attackerId).name} captured ${name}`, { colony: name, empire: empire(e.attackerId).name }) : `Repelled ${empire(e.attackerId).name}'s landing on ${name}`;
       }
       case "coalition":
         return e.active
@@ -643,7 +651,7 @@ function startGame(game: Game): void {
         return e.attackerId === game.playerId ? `Bombarded ${colonyName(e.colonyId)}: ${lost} lost` : `${empire(e.attackerId).name} bombarded ${colonyName(e.colonyId)}: ${lost} lost`;
       }
       case "empireEliminated":
-        return e.eliminatedId === game.playerId ? "Your empire has fallen" : `${empire(e.eliminatedId).name} has been eliminated`;
+        return e.eliminatedId === game.playerId ? "Your empire has fallen" : voiced("empireEliminated", `${empire(e.eliminatedId).name} has been eliminated`, { empire: empire(e.eliminatedId).name });
       case "gameOver":
         return e.winnerId === game.playerId ? "Victory!" : `${empire(e.winnerId).name} has won the game`;
     }

@@ -240,3 +240,14 @@ The middle option: six signature factions get a fully custom interface and map; 
 | Star Wars | Empire, Separatists, Mandalorians | Rebels | Kaminoans, Hutts, Chiss, Wookiees, Geonosians |
 
 The interface follows the faction you play; rival empires keep their own colours on your map.
+
+## 11. Revision 5: voice and region (approved as items 1 to 4 and 7 of the review; built in 1.8)
+
+- **Voice:** faction `voice` holds turn-report lines for eight events (battle won, lost, drawn; colony founded,
+  captured, lost; tech researched; rival eliminated) with `{system}`, `{colony}`, `{tech}`, `{empire}` placeholders.
+  Events without a line keep the plain report; troop counts stay appended to captures.
+- **Buildings:** each faction renames its capitol and two or three key buildings (`rename.buildings`).
+- **Fleets:** every starting design and every AI design line is named per faction; the theme's own names are neutral.
+- **Region:** faction `neighbours` lists star names. At setup each non-capital star goes to its nearest capital
+  (ties to the lower empire id); each capital's stars, nearest first, take the list's names. A name already dealt to
+  another star swaps with it; capital names are never taken. Only names change (tested against a game without them).

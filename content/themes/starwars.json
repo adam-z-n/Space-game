@@ -1496,8 +1496,8 @@
     "Admiral"
   ],
   "aiDesignNames": {
-    "line": "Victory Mk #",
-    "raider": "Arquitens Mk #",
+    "line": "Cruiser Mk #",
+    "raider": "Corvette Mk #",
     "fortress": "Dreadnaught Mk #",
     "guard": "# Escort",
     "siege": "Bombardment Cruiser Mk #",
@@ -1524,13 +1524,25 @@
       },
       "startingDesigns": {
         "scout": "Lambda Shuttle",
-        "frigate": "Arquitens"
+        "frigate": "Arquitens",
+        "colony_ship": "Imperial Colony Transport",
+        "habitat_ship": "Imperial Habitat Barge",
+        "tanker": "Imperial Fuel Tender",
+        "troop_transport": "Sentinel Landing Craft",
+        "minelayer": "Imperial Minelayer",
+        "outpost_ship": "Imperial Outpost Hauler",
+        "infiltrator": "ISB Stealth Courier",
+        "supply_ship": "Imperial Supply Carrier"
       },
       "aiDesignNames": {
         "line": "Victory Mk #",
         "raider": "Raider Mk #",
         "fortress": "Imperial Mk #",
-        "cracker": "Death Star Mk #"
+        "cracker": "Death Star Mk #",
+        "guard": "# Escort",
+        "siege": "Bombardment Destroyer Mk #",
+        "blight": "Base Delta Zero Mk #",
+        "shade": "TIE Phantom Mk #"
       },
       "officerNames": [
         "Veers",
@@ -1570,6 +1582,24 @@
         },
         "header": "IMP-NAV // secure terminal"
       },
+      "voice": {
+        "battleWon": "Imperial forces are victorious at {system}.",
+        "battleLost": "Defeat at {system}. Lord Vader will not be pleased.",
+        "battleDrawn": "{system}: the enemy escaped. Again.",
+        "colonyFounded": "{system} is brought under Imperial rule.",
+        "colonyCaptured": "{colony} has been pacified.",
+        "colonyLost": "The {empire} has seized {colony}. Find them.",
+        "techResearched": "The Imperial Science Division delivers {tech}.",
+        "empireEliminated": "The {empire} has been swept from the galaxy."
+      },
+      "neighbours": [
+        "Corulag",
+        "Kuat",
+        "Fondor",
+        "Carida",
+        "Brentaal",
+        "Corellia"
+      ],
       "greetings": {
         "start": "The Empire's will is law. The Rebellion will be crushed.",
         "victory": "The last remnants of the Old Republic have been swept away.",
@@ -2192,6 +2222,24 @@
             "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Executor Super Star Destroyers only."
           }
         },
+        "buildings": {
+          "capitol": {
+            "name": "Imperial Palace",
+            "description": "Seat of government."
+          },
+          "garrison": {
+            "name": "Stormtrooper Garrison",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Carida Academy",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Fondor Yards",
+            "description": "+10 industry."
+          }
+        },
         "researchSchools": {
           "carrier_doctrine": {
             "name": "Starfighter Corps",
@@ -2215,12 +2263,25 @@
       },
       "startingDesigns": {
         "scout": "Consular Cruiser",
-        "frigate": "Pelta"
+        "frigate": "Pelta",
+        "colony_ship": "Republic Colony Transport",
+        "habitat_ship": "Kaminoan Habitat Ship",
+        "tanker": "Republic Fuel Tender",
+        "troop_transport": "Clone Trooper Transport",
+        "minelayer": "Republic Minelayer",
+        "outpost_ship": "Republic Outpost Hauler",
+        "infiltrator": "Jedi Infiltrator",
+        "supply_ship": "Republic Supply Carrier"
       },
       "aiDesignNames": {
         "line": "Venator Mk #",
         "raider": "Pelta Mk #",
-        "fortress": "Mandator Mk #"
+        "fortress": "Mandator Mk #",
+        "guard": "# Escort",
+        "siege": "Acclamator Siege Mk #",
+        "blight": "Kaminoan Vector Mk #",
+        "shade": "Stealth Corvette Mk #",
+        "cracker": "Planet Breaker Mk #"
       },
       "officerNames": [
         "Cody",
@@ -2255,6 +2316,24 @@
         },
         "header": "Tipoca City // clone command"
       },
+      "voice": {
+        "battleWon": "Republic forces hold {system}.",
+        "battleLost": "We lost {system}. The clones fought bravely.",
+        "battleDrawn": "{system}: the battle is undecided. Send reinforcements.",
+        "colonyFounded": "{system} joins the Republic.",
+        "colonyCaptured": "{colony} has been liberated by the Grand Army.",
+        "colonyLost": "The {empire} has taken {colony}.",
+        "techResearched": "The Kaminoans deliver {tech}.",
+        "empireEliminated": "The {empire} has surrendered to the Republic."
+      },
+      "neighbours": [
+        "Rishi",
+        "Abregado",
+        "Ord Mantell",
+        "Christophsis",
+        "Ryloth",
+        "Felucia"
+      ],
       "greetings": {
         "start": "The clone army is ready. Our clients will not be disappointed.",
         "victory": "Ten thousand worlds, and every one of them guarded by our clones.",
@@ -2775,6 +2854,24 @@
             "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Venator Star Destroyer or larger."
           }
         },
+        "buildings": {
+          "capitol": {
+            "name": "Galactic Senate",
+            "description": "Seat of government."
+          },
+          "garrison": {
+            "name": "Clone Barracks",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Jedi Temple",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Rothana Shipyards",
+            "description": "+10 industry."
+          }
+        },
         "researchSchools": {
           "carrier_doctrine": {
             "name": "Starfighter Corps",
@@ -2798,12 +2895,25 @@
       },
       "startingDesigns": {
         "scout": "Kom'rk Scout",
-        "frigate": "Fang Cruiser"
+        "frigate": "Fang Cruiser",
+        "colony_ship": "Mandalorian Colony Ship",
+        "habitat_ship": "Concordia Habitat Ship",
+        "tanker": "Clan Fuel Tender",
+        "troop_transport": "Clan Troop Ship",
+        "minelayer": "Mandalorian Minelayer",
+        "outpost_ship": "Clan Outpost Hauler",
+        "infiltrator": "Death Watch Scout",
+        "supply_ship": "Clan Supply Ship"
       },
       "aiDesignNames": {
         "line": "Kandosii Mk #",
         "raider": "Kom'rk Mk #",
-        "fortress": "Keldabe Mk #"
+        "fortress": "Keldabe Mk #",
+        "guard": "# Clan Escort",
+        "siege": "Kandosii Siege Mk #",
+        "blight": "Death Watch Mk #",
+        "shade": "Shadow Kom'rk Mk #",
+        "cracker": "Mand'alor's Wrath Mk #"
       },
       "officerNames": [
         "Vizsla",
@@ -2841,6 +2951,24 @@
         },
         "header": "Clan council // this is the way"
       },
+      "voice": {
+        "battleWon": "{system} is ours. This is the Way.",
+        "battleLost": "We fell at {system}. Our clans will remember.",
+        "battleDrawn": "{system}: the fight goes on.",
+        "colonyFounded": "Clan settlers claim {system}.",
+        "colonyCaptured": "{colony} has been taken in battle.",
+        "colonyLost": "The {empire} has taken {colony}. We will take it back.",
+        "techResearched": "The armorers have forged {tech}.",
+        "empireEliminated": "The {empire} has fallen to Mandalore."
+      },
+      "neighbours": [
+        "Concordia",
+        "Concord Dawn",
+        "Krownest",
+        "Kalevala",
+        "Ordo",
+        "Kast"
+      ],
       "greetings": {
         "start": "This is the Way.",
         "victory": "The clans stand united across the galaxy. This is the Way.",
@@ -3301,6 +3429,24 @@
             "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Keldabe Battleship or larger."
           }
         },
+        "buildings": {
+          "capitol": {
+            "name": "Throne of Mand'alor",
+            "description": "Seat of government."
+          },
+          "garrison": {
+            "name": "Clan Barracks",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Armorer's Forge",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "MandalMotors Yards",
+            "description": "+10 industry."
+          }
+        },
         "researchSchools": {
           "carrier_doctrine": {
             "name": "Starfighter Corps",
@@ -3328,12 +3474,25 @@
       },
       "startingDesigns": {
         "scout": "Nantex Scout",
-        "frigate": "Hive Frigate"
+        "frigate": "Hive Frigate",
+        "colony_ship": "Hive Colony Pod",
+        "habitat_ship": "Hive Habitat Pod",
+        "tanker": "Hive Fuel Pod",
+        "troop_transport": "Warrior Drone Carrier",
+        "minelayer": "Hive Minelayer",
+        "outpost_ship": "Hive Outpost Pod",
+        "infiltrator": "Drone Infiltrator",
+        "supply_ship": "Hive Supply Pod"
       },
       "aiDesignNames": {
         "line": "Hive Cruiser Mk #",
         "raider": "Nantex Mk #",
-        "fortress": "Hive Carrier Mk #"
+        "fortress": "Hive Carrier Mk #",
+        "guard": "# Hive Guard",
+        "siege": "Hive Siege Mk #",
+        "blight": "Brain Worm Mk #",
+        "shade": "Stealth Nantex Mk #",
+        "cracker": "Ultimate Weapon Mk #"
       },
       "officerNames": [
         "Poggle",
@@ -3362,6 +3521,24 @@
         },
         "header": "Stalgasin Hive // foundry"
       },
+      "voice": {
+        "battleWon": "The hive triumphs at {system}.",
+        "battleLost": "{system}: the drones are lost. The hive will breed more.",
+        "battleDrawn": "{system}: the swarm circles.",
+        "colonyFounded": "A new hive rises at {system}.",
+        "colonyCaptured": "{colony} now serves the hive.",
+        "colonyLost": "The {empire} has overrun {colony}.",
+        "techResearched": "The hive engineers have built {tech}.",
+        "empireEliminated": "The {empire} has been devoured."
+      },
+      "neighbours": [
+        "Tatooine",
+        "Arkanis",
+        "Ohann",
+        "Wakeelmui",
+        "Bestine",
+        "Ruusan"
+      ],
       "greetings": {
         "start": "The foundries never rest. Build, and conquer.",
         "victory": "Every world now hums with our droid foundries.",
@@ -3956,6 +4133,24 @@
             "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Hive Carrier or larger."
           }
         },
+        "buildings": {
+          "capitol": {
+            "name": "Archduke's Hive",
+            "description": "Seat of government."
+          },
+          "garrison": {
+            "name": "Warrior Caste Hive",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Petranaki Arena",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Hive Foundry",
+            "description": "+10 industry."
+          }
+        },
         "researchSchools": {
           "carrier_doctrine": {
             "name": "Starfighter Corps",
@@ -3979,12 +4174,25 @@
       },
       "startingDesigns": {
         "scout": "Wookiee Catamaran",
-        "frigate": "Kashyyyk Frigate"
+        "frigate": "Kashyyyk Frigate",
+        "colony_ship": "Wookiee Colony Ship",
+        "habitat_ship": "Wroshyr Habitat Ship",
+        "tanker": "Wookiee Fuel Tender",
+        "troop_transport": "Wookiee Warrior Transport",
+        "minelayer": "Wookiee Minelayer",
+        "outpost_ship": "Wookiee Outpost Hauler",
+        "infiltrator": "Shadowlands Scout",
+        "supply_ship": "Wookiee Supply Freighter"
       },
       "aiDesignNames": {
         "line": "Warship Mk #",
         "raider": "Gunship Mk #",
-        "fortress": "Flagship Mk #"
+        "fortress": "Flagship Mk #",
+        "guard": "# Escort",
+        "siege": "Kashyyyk Siege Mk #",
+        "blight": "Shadowlands Mk #",
+        "shade": "Stealth Gunship Mk #",
+        "cracker": "Kashyyyk Fury Mk #"
       },
       "officerNames": [
         "Tarfful",
@@ -4014,6 +4222,24 @@
         },
         "header": "Kashyyyk // clan war council"
       },
+      "voice": {
+        "battleWon": "Kashyyyk roars! {system} is won.",
+        "battleLost": "Our warriors fell at {system}. We honour them.",
+        "battleDrawn": "{system}: the hunt goes on.",
+        "colonyFounded": "Wookiee settlers have put down roots at {system}.",
+        "colonyCaptured": "{colony} is free of its masters.",
+        "colonyLost": "The {empire} has taken {colony}. Its people are our life debt.",
+        "techResearched": "{tech} is ready, crafted by Wookiee hands.",
+        "empireEliminated": "The {empire} has fallen."
+      },
+      "neighbours": [
+        "Trandosha",
+        "Alaris Prime",
+        "Mytaranor",
+        "Kerest",
+        "Ruuria",
+        "Belsavis"
+      ],
       "greetings": {
         "start": "Rrrraaaaugh! The Wookiees of Kashyyyk go to war.",
         "victory": "The forests of Kashyyyk sing of this victory.",
@@ -4528,6 +4754,24 @@
             "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Wookiee Warship or larger."
           }
         },
+        "buildings": {
+          "capitol": {
+            "name": "Great Tree",
+            "description": "Seat of government."
+          },
+          "garrison": {
+            "name": "Kachirho Barracks",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Warrior Lodge",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Wroshyr Shipyards",
+            "description": "+10 industry."
+          }
+        },
         "researchSchools": {
           "carrier_doctrine": {
             "name": "Starfighter Corps",
@@ -4551,12 +4795,25 @@
       },
       "startingDesigns": {
         "scout": "Smuggler's Freighter",
-        "frigate": "Szajin"
+        "frigate": "Szajin",
+        "colony_ship": "Hutt Colony Barge",
+        "habitat_ship": "Hutt Pleasure Barge",
+        "tanker": "Spice Tanker",
+        "troop_transport": "Gamorrean Transport",
+        "minelayer": "Hutt Minelayer",
+        "outpost_ship": "Smuggler's Outpost Hauler",
+        "infiltrator": "Smuggler's Courier",
+        "supply_ship": "Hutt Supply Barge"
       },
       "aiDesignNames": {
         "line": "Kaloth Mk #",
         "raider": "Smuggler Mk #",
-        "fortress": "Dreadnaught Mk #"
+        "fortress": "Dreadnaught Mk #",
+        "guard": "# Enforcer",
+        "siege": "Kajidic Siege Mk #",
+        "blight": "Spice Blight Mk #",
+        "shade": "Bounty Hunter Mk #",
+        "cracker": "Hutt Vengeance Mk #"
       },
       "officerNames": [
         "Bib Fortuna",
@@ -4589,6 +4846,24 @@
         },
         "header": "Hutt Council // kajidic ledger"
       },
+      "voice": {
+        "battleWon": "Ho ho ho! {system} belongs to the Hutts.",
+        "battleLost": "Defeat at {system}. Someone will pay for this.",
+        "battleDrawn": "{system}: no winner. Bad for business.",
+        "colonyFounded": "The kajidic stakes a claim on {system}.",
+        "colonyCaptured": "{colony} now pays tribute.",
+        "colonyLost": "The {empire} has taken {colony}. Put a bounty on them.",
+        "techResearched": "{tech} acquired. The price was fair.",
+        "empireEliminated": "The {empire} could not pay its debts."
+      },
+      "neighbours": [
+        "Nar Shaddaa",
+        "Ylesia",
+        "Kessel",
+        "Toydaria",
+        "Varl",
+        "Sriluur"
+      ],
       "greetings": {
         "start": "Every route in the galaxy pays tribute to the Hutts.",
         "victory": "The galaxy's spice, credits and secrets flow to Nal Hutta.",
@@ -5046,6 +5321,28 @@
             "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Hutt Dreadnaught or larger."
           }
         },
+        "buildings": {
+          "capitol": {
+            "name": "Hutt Palace",
+            "description": "Seat of government."
+          },
+          "trade_hub": {
+            "name": "Spice Exchange",
+            "description": "+4 credits."
+          },
+          "garrison": {
+            "name": "Gamorrean Barracks",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Bounty Hunters' Guild",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Kajidic Shipyards",
+            "description": "+10 industry."
+          }
+        },
         "researchSchools": {
           "carrier_doctrine": {
             "name": "Starfighter Corps",
@@ -5069,12 +5366,25 @@
       },
       "startingDesigns": {
         "scout": "Droid Tri-Fighter",
-        "frigate": "Munificent"
+        "frigate": "Munificent",
+        "colony_ship": "Separatist Colony Transport",
+        "habitat_ship": "Separatist Habitat Ship",
+        "tanker": "Trade Federation Tanker",
+        "troop_transport": "Battle Droid Carrier",
+        "minelayer": "Droid Minelayer",
+        "outpost_ship": "Techno Union Outpost Hauler",
+        "infiltrator": "Droid Infiltrator",
+        "supply_ship": "Trade Federation Supply Ship"
       },
       "aiDesignNames": {
         "line": "Recusant Mk #",
         "raider": "Munificent Mk #",
-        "fortress": "Providence Mk #"
+        "fortress": "Providence Mk #",
+        "guard": "# Escort Frigate",
+        "siege": "Subjugator Mk #",
+        "blight": "Defoliator Mk #",
+        "shade": "Stealth Frigate Mk #",
+        "cracker": "Malevolence Mk #"
       },
       "officerNames": [
         "Grievous",
@@ -5112,6 +5422,24 @@
         },
         "header": "CIS tactical // roger roger"
       },
+      "voice": {
+        "battleWon": "Roger, roger. {system} is secure.",
+        "battleLost": "{system}: droid losses acceptable. Order more.",
+        "battleDrawn": "{system}: recalculating.",
+        "colonyFounded": "{system} joins the Confederacy.",
+        "colonyCaptured": "{colony} has signed the Separatist charter.",
+        "colonyLost": "The {empire} has seized {colony}.",
+        "techResearched": "The Techno Union delivers {tech}.",
+        "empireEliminated": "The {empire} has been eliminated. Profitable."
+      },
+      "neighbours": [
+        "Hypori",
+        "Mustafar",
+        "Muunilinst",
+        "Skako",
+        "Cato Neimoidia",
+        "Serenno"
+      ],
       "greetings": {
         "start": "Roger, roger. The droid armies are activated.",
         "victory": "The Confederacy of Independent Systems rules the galaxy.",
@@ -5584,6 +5912,24 @@
             "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Providence Carrier or larger."
           }
         },
+        "buildings": {
+          "capitol": {
+            "name": "Separatist Parliament",
+            "description": "Seat of government."
+          },
+          "garrison": {
+            "name": "Droid Depot",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Tactical Droid Core",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Techno Union Foundry",
+            "description": "+10 industry."
+          }
+        },
         "researchSchools": {
           "carrier_doctrine": {
             "name": "Starfighter Corps",
@@ -5607,12 +5953,25 @@
       },
       "startingDesigns": {
         "scout": "Clawcraft Scout",
-        "frigate": "Chaf Destroyer"
+        "frigate": "Chaf Destroyer",
+        "colony_ship": "Chiss Colony Ship",
+        "habitat_ship": "Chiss Habitat Ship",
+        "tanker": "Chiss Fuel Tender",
+        "troop_transport": "Chiss Troop Transport",
+        "minelayer": "Chiss Minelayer",
+        "outpost_ship": "Chiss Outpost Hauler",
+        "infiltrator": "Expansionary Scout",
+        "supply_ship": "Chiss Supply Ship"
       },
       "aiDesignNames": {
         "line": "Heavy Cruiser Mk #",
         "raider": "Clawcraft Mk #",
-        "fortress": "Star Destroyer Mk #"
+        "fortress": "Star Destroyer Mk #",
+        "guard": "# Picket",
+        "siege": "Ascendancy Siege Mk #",
+        "blight": "Nightfall Mk #",
+        "shade": "Shadow Clawcraft Mk #",
+        "cracker": "Ascendancy Wrath Mk #"
       },
       "officerNames": [
         "Mitth'raw",
@@ -5645,6 +6004,24 @@
         },
         "header": "Chiss Ascendancy // Syndicure"
       },
+      "voice": {
+        "battleWon": "{system}: the threat has been removed, as anticipated.",
+        "battleLost": "{system}: we underestimated them. It will not recur.",
+        "battleDrawn": "{system}: the enemy withdrew. We will study their tactics.",
+        "colonyFounded": "The Ascendancy expands to {system}.",
+        "colonyCaptured": "{colony} is under Ascendancy protection.",
+        "colonyLost": "The {empire} has taken {colony}. We will not forget.",
+        "techResearched": "{tech} joins the Ascendancy's arsenal.",
+        "empireEliminated": "The {empire} is no longer a threat."
+      },
+      "neighbours": [
+        "Rhigar",
+        "Copero",
+        "Sarvchi",
+        "Naporar",
+        "Avidich",
+        "Crustai"
+      ],
       "greetings": {
         "start": "To defeat an enemy you must know them. The Ascendancy watches.",
         "victory": "The Ascendancy's order now extends far beyond the Chaos.",
@@ -6066,6 +6443,24 @@
             "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Chiss Heavy Cruiser or larger."
           }
         },
+        "buildings": {
+          "capitol": {
+            "name": "Syndicure",
+            "description": "Seat of government."
+          },
+          "garrison": {
+            "name": "Phalanx Barracks",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Defense Hierarchy Hall",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Ascendancy Shipyards",
+            "description": "+10 industry."
+          }
+        },
         "researchSchools": {
           "carrier_doctrine": {
             "name": "Starfighter Corps",
@@ -6089,12 +6484,25 @@
       },
       "startingDesigns": {
         "scout": "X-wing Scout",
-        "frigate": "Nebulon-B"
+        "frigate": "Nebulon-B",
+        "colony_ship": "Alliance Colony Transport",
+        "habitat_ship": "Alliance Habitat Ship",
+        "tanker": "Alliance Fuel Tender",
+        "troop_transport": "Alliance Troop Transport",
+        "minelayer": "Alliance Minelayer",
+        "outpost_ship": "Hidden Base Hauler",
+        "infiltrator": "Bothan Courier",
+        "supply_ship": "Alliance Supply Ship"
       },
       "aiDesignNames": {
         "line": "MC80 Mk #",
         "raider": "Blockade Runner Mk #",
-        "fortress": "Home One Mk #"
+        "fortress": "Home One Mk #",
+        "guard": "# Escort",
+        "siege": "Liberator Siege Mk #",
+        "blight": "Saboteur Mk #",
+        "shade": "Ghost Mk #",
+        "cracker": "Last Resort Mk #"
       },
       "officerNames": [
         "Ackbar",
@@ -6129,6 +6537,24 @@
         },
         "header": "Alliance High Command"
       },
+      "voice": {
+        "battleWon": "Victory at {system}! The Rebellion lives.",
+        "battleLost": "We lost {system}. Regroup at the rendezvous point.",
+        "battleDrawn": "{system}: we live to fight another day.",
+        "colonyFounded": "A new Alliance base at {system}.",
+        "colonyCaptured": "{colony} has been liberated!",
+        "colonyLost": "The {empire} has taken {colony}. Evacuate who you can.",
+        "techResearched": "{tech} is ready. Rebellions are built on hope.",
+        "empireEliminated": "The {empire} has fallen."
+      },
+      "neighbours": [
+        "Dantooine",
+        "Hoth",
+        "Sullust",
+        "Mon Cala",
+        "Chandrila",
+        "Alderaan"
+      ],
       "greetings": {
         "start": "Rebellions are built on hope. May the Force be with you.",
         "victory": "The Empire is defeated. The galaxy is free.",
@@ -7614,6 +8040,24 @@
           "spinal_mass_driver": {
             "name": "Axial Turbolaser",
             "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. MC80 Star Cruiser or larger."
+          }
+        },
+        "buildings": {
+          "capitol": {
+            "name": "War Room",
+            "description": "Seat of government."
+          },
+          "garrison": {
+            "name": "Rebel Barracks",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Alliance High Command",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Alliance Shipyards",
+            "description": "+10 industry."
           }
         },
         "researchSchools": {

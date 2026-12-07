@@ -1511,9 +1511,9 @@
     "Admiral"
   ],
   "aiDesignNames": {
-    "line": "Akira Mk #",
-    "raider": "Defiant Mk #",
-    "fortress": "Nebula Mk #",
+    "line": "Cruiser Mk #",
+    "raider": "Escort Mk #",
+    "fortress": "Battleship Mk #",
     "guard": "# Escort",
     "siege": "Bombardment Ship Mk #",
     "blight": "Biogenic Ship Mk #",
@@ -1541,12 +1541,25 @@
       },
       "startingDesigns": {
         "scout": "Danube Runabout",
-        "frigate": "Miranda"
+        "frigate": "Miranda",
+        "colony_ship": "Sydney Colony Transport",
+        "habitat_ship": "Olympic Habitat Ship",
+        "tanker": "Oberth Fuel Tender",
+        "troop_transport": "Steamrunner Assault Transport",
+        "minelayer": "Saber Minelayer",
+        "outpost_ship": "Constellation Outpost Tender",
+        "infiltrator": "Section 31 Runabout",
+        "supply_ship": "Nebula Support Ship"
       },
       "aiDesignNames": {
         "line": "Akira Mk #",
         "raider": "Defiant Mk #",
-        "fortress": "Sovereign Mk #"
+        "fortress": "Sovereign Mk #",
+        "guard": "# Escort",
+        "siege": "Nebula Siege Mk #",
+        "blight": "Section 31 Vector Mk #",
+        "shade": "Pegasus Mk #",
+        "cracker": "Genesis Mk #"
       },
       "officerNames": [
         "Shelby",
@@ -1583,6 +1596,24 @@
         },
         "header": "Stellar cartography"
       },
+      "voice": {
+        "battleWon": "Starfleet prevails at {system}.",
+        "battleLost": "Starfleet withdraws from {system}. Casualties are heavy.",
+        "battleDrawn": "Engagement at {system}: no decisive result.",
+        "colonyFounded": "A new Federation colony at {system}.",
+        "colonyCaptured": "{colony} is under Federation protection.",
+        "colonyLost": "{colony} has fallen to the {empire}.",
+        "techResearched": "Starfleet engineering reports: {tech} is ready.",
+        "empireEliminated": "The {empire} is no more. Starfleet offers humanitarian aid."
+      },
+      "neighbours": [
+        "Alpha Centauri",
+        "Andoria",
+        "Tellar Prime",
+        "Wolf 359",
+        "Betazed",
+        "Deneva"
+      ],
       "greetings": {
         "start": "Space: the final frontier. These are the voyages of your Federation.",
         "victory": "The Federation endures, and the galaxy is at peace.",
@@ -2473,9 +2504,25 @@
           }
         },
         "buildings": {
+          "capitol": {
+            "name": "Palais de la Concorde",
+            "description": "Seat of government."
+          },
           "neural_institute": {
             "name": "Daystrom Institute",
             "description": "+25% research here."
+          },
+          "military_academy": {
+            "name": "Starfleet Tactical",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Utopia Planitia Fleet Yards",
+            "description": "+10 industry."
+          },
+          "star_fortress": {
+            "name": "Starbase",
+            "description": "300 hp, four 12-damage guns."
           }
         },
         "researchSchools": {
@@ -2505,12 +2552,25 @@
       },
       "startingDesigns": {
         "scout": "Jem'Hadar Scout",
-        "frigate": "Jem'Hadar Attack Ship"
+        "frigate": "Jem'Hadar Attack Ship",
+        "colony_ship": "Vorta Colony Transport",
+        "habitat_ship": "Karemma Habitat Ship",
+        "tanker": "Ketracel Tender",
+        "troop_transport": "Jem'Hadar Troop Ship",
+        "minelayer": "Dominion Minelayer",
+        "outpost_ship": "Dominion Outpost Tender",
+        "infiltrator": "Changeling Courier",
+        "supply_ship": "Ketracel Supply Ship"
       },
       "aiDesignNames": {
         "line": "Battle Cruiser Mk #",
         "raider": "Attack Ship Mk #",
-        "fortress": "Dreadnought Mk #"
+        "fortress": "Dreadnought Mk #",
+        "guard": "# Jem'Hadar Escort",
+        "siege": "Siege Cruiser Mk #",
+        "blight": "Vorta Bioweapon Mk #",
+        "shade": "Shrouded Attack Ship Mk #",
+        "cracker": "Founders' Wrath Mk #"
       },
       "officerNames": [
         "Weyoun",
@@ -2543,6 +2603,24 @@
         },
         "header": "Vorta command // obedience"
       },
+      "voice": {
+        "battleWon": "The Jem'Hadar have won at {system}. Victory is life.",
+        "battleLost": "The Jem'Hadar fell at {system}. They died obedient.",
+        "battleDrawn": "{system}: the battle continues. The Founders are patient.",
+        "colonyFounded": "{system} is brought into the Dominion.",
+        "colonyCaptured": "{colony} now serves the Founders.",
+        "colonyLost": "The {empire} has taken {colony}. The Founders are displeased.",
+        "techResearched": "The Vorta present {tech} to the Founders.",
+        "empireEliminated": "The {empire} has been brought to order."
+      },
+      "neighbours": [
+        "Karemma",
+        "Dosi",
+        "Kurill Prime",
+        "Rondac",
+        "Vandros",
+        "Teplan"
+      ],
       "greetings": {
         "start": "Obedience brings victory. Victory is life.",
         "victory": "The Dominion brings order to the galaxy.",
@@ -3101,6 +3179,10 @@
           }
         },
         "buildings": {
+          "capitol": {
+            "name": "Great Link",
+            "description": "Seat of government."
+          },
           "neural_institute": {
             "name": "Founders' Archive",
             "description": "+25% research here."
@@ -3108,6 +3190,18 @@
           "ground_battery": {
             "name": "Polaron Emplacement",
             "description": "Surface guns: 20 hp, one 7-damage gun."
+          },
+          "garrison": {
+            "name": "Jem'Hadar Barracks",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Jem'Hadar Training Grounds",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Dominion Shipyards",
+            "description": "+10 industry."
           }
         },
         "researchSchools": {
@@ -3141,12 +3235,25 @@
       },
       "startingDesigns": {
         "scout": "Talon Scout",
-        "frigate": "Shrike Warbird"
+        "frigate": "Shrike Warbird",
+        "colony_ship": "Romulan Colony Ship",
+        "habitat_ship": "Remus Habitat Ship",
+        "tanker": "Singularity Tender",
+        "troop_transport": "Reman Troop Ship",
+        "minelayer": "Cloaked Minelayer",
+        "outpost_ship": "Neutral Zone Outpost Tender",
+        "infiltrator": "Tal Shiar Scout",
+        "supply_ship": "Romulan Supply Ship"
       },
       "aiDesignNames": {
         "line": "Warbird Mk #",
         "raider": "Shrike Mk #",
-        "fortress": "D'deridex Mk #"
+        "fortress": "D'deridex Mk #",
+        "guard": "# Shield Warbird",
+        "siege": "Valdore Mk #",
+        "blight": "Thalaron Mk #",
+        "shade": "Tal Shiar Mk #",
+        "cracker": "Singularity Mk #"
       },
       "officerNames": [
         "Tomalak",
@@ -3186,6 +3293,24 @@
         },
         "header": "Tal Shiar // restricted"
       },
+      "voice": {
+        "battleWon": "Our warbirds decloaked at {system}. The enemy never saw us.",
+        "battleLost": "Defeat at {system}. The Praetor will want names.",
+        "battleDrawn": "{system}: both fleets withdraw. We will be patient.",
+        "colonyFounded": "The Empire extends its reach to {system}.",
+        "colonyCaptured": "{colony} belongs to Romulus.",
+        "colonyLost": "The {empire} has taken {colony}. They will regret it.",
+        "techResearched": "The Tal Shiar delivers {tech}.",
+        "empireEliminated": "The {empire} is gone. Romulus remembers."
+      },
+      "neighbours": [
+        "Remus",
+        "Galorndon Core",
+        "Algeron",
+        "Abraxas",
+        "Nelvana",
+        "Rator"
+      ],
       "greetings": {
         "start": "The Romulan Star Empire watches, and waits.",
         "victory": "The galaxy bows to Romulus.",
@@ -3728,6 +3853,10 @@
           }
         },
         "buildings": {
+          "capitol": {
+            "name": "Romulan Senate",
+            "description": "Seat of government."
+          },
           "neural_institute": {
             "name": "Tal Shiar Institute",
             "description": "+25% research here."
@@ -3735,6 +3864,18 @@
           "ground_battery": {
             "name": "Disruptor Emplacement",
             "description": "Surface guns: 20 hp, one 7-damage gun."
+          },
+          "garrison": {
+            "name": "Reman Barracks",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Tal Shiar Training Center",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Imperial Shipyards",
+            "description": "+10 industry."
           }
         },
         "researchSchools": {
@@ -3768,12 +3909,25 @@
       },
       "startingDesigns": {
         "scout": "Hideki Scout",
-        "frigate": "Hutet"
+        "frigate": "Hutet",
+        "colony_ship": "Cardassian Colony Ship",
+        "habitat_ship": "Cardassian Habitat Ship",
+        "tanker": "Groumall Tender",
+        "troop_transport": "Cardassian Troop Transport",
+        "minelayer": "Cardassian Minelayer",
+        "outpost_ship": "Ore Station Tender",
+        "infiltrator": "Obsidian Order Courier",
+        "supply_ship": "Groumall Supply Ship"
       },
       "aiDesignNames": {
         "line": "Galor Mk #",
         "raider": "Hideki Mk #",
-        "fortress": "Keldon Mk #"
+        "fortress": "Keldon Mk #",
+        "guard": "# Guard Galor",
+        "siege": "Keldon Siege Mk #",
+        "blight": "Obsidian Plague Mk #",
+        "shade": "Obsidian Order Mk #",
+        "cracker": "Dreadnought Missile Mk #"
       },
       "officerNames": [
         "Dukat",
@@ -3808,6 +3962,24 @@
         },
         "header": "Central command // Obsidian Order"
       },
+      "voice": {
+        "battleWon": "Victory at {system}, for the glory of Cardassia.",
+        "battleLost": "Defeat at {system}. Central Command will hold an inquiry.",
+        "battleDrawn": "{system}: the fighting is undecided.",
+        "colonyFounded": "{system} is annexed to the Union.",
+        "colonyCaptured": "{colony} has been annexed. Order will be restored.",
+        "colonyLost": "The {empire} has occupied {colony}.",
+        "techResearched": "The Obsidian Order reports: {tech} is ours.",
+        "empireEliminated": "The {empire} has been crushed. Cardassia is served."
+      },
+      "neighbours": [
+        "Bajor",
+        "Chin'toka",
+        "Septimus",
+        "Kelvas",
+        "Trelka",
+        "Loval"
+      ],
       "greetings": {
         "start": "The State is everything. Cardassia will be served.",
         "victory": "Cardassia's order reaches every star.",
@@ -4355,6 +4527,10 @@
           }
         },
         "buildings": {
+          "capitol": {
+            "name": "Detapa Council Chamber",
+            "description": "Seat of government."
+          },
           "neural_institute": {
             "name": "Obsidian Order Archive",
             "description": "+25% research here."
@@ -4362,6 +4538,18 @@
           "ground_battery": {
             "name": "Disruptor Emplacement",
             "description": "Surface guns: 20 hp, one 7-damage gun."
+          },
+          "military_academy": {
+            "name": "Cardassian Institute of War",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Cardassian Shipyards",
+            "description": "+10 industry."
+          },
+          "star_fortress": {
+            "name": "Nor Station",
+            "description": "300 hp, four 12-damage guns."
           }
         },
         "researchSchools": {
@@ -4395,13 +4583,25 @@
       },
       "startingDesigns": {
         "scout": "B'rel Scout",
-        "frigate": "Bird-of-Prey"
+        "frigate": "Bird-of-Prey",
+        "colony_ship": "Klingon Colony Ship",
+        "habitat_ship": "Klingon Habitat Ship",
+        "tanker": "Toron Fuel Tender",
+        "troop_transport": "Warrior Transport",
+        "minelayer": "Klingon Minelayer",
+        "outpost_ship": "Klingon Outpost Tender",
+        "infiltrator": "Cloaked Scout",
+        "supply_ship": "Toron Supply Ship"
       },
       "aiDesignNames": {
         "line": "Vor'cha Mk #",
         "raider": "Bird-of-Prey Mk #",
         "fortress": "Negh'Var Mk #",
-        "guard": "# Warrior"
+        "guard": "# Warrior",
+        "siege": "K't'inga Siege Mk #",
+        "blight": "Augment Virus Mk #",
+        "shade": "Cloaked Bird-of-Prey Mk #",
+        "cracker": "Praxis Mk #"
       },
       "officerNames": [
         "Martok",
@@ -4443,6 +4643,24 @@
         },
         "header": "House of Martok // war room"
       },
+      "voice": {
+        "battleWon": "Glorious victory at {system}! Qapla'!",
+        "battleLost": "Our warriors died well at {system}. Sto-vo-kor awaits them.",
+        "battleDrawn": "{system}: the battle is not yet won. Return and finish it!",
+        "colonyFounded": "{system} is claimed for the Empire.",
+        "colonyCaptured": "{colony} is conquered! Their songs end today.",
+        "colonyLost": "The {empire} has taken {colony}. Vengeance will be ours.",
+        "techResearched": "Our engineers have mastered {tech}. It will serve in battle.",
+        "empireEliminated": "The {empire} has fallen. A worthy kill."
+      },
+      "neighbours": [
+        "Boreth",
+        "Rura Penthe",
+        "Khitomer",
+        "Ty'Gokor",
+        "Narendra",
+        "Mempa"
+      ],
       "greetings": {
         "start": "Today is a good day to die. Qapla'!",
         "victory": "The songs of this victory will be sung in Sto-vo-kor.",
@@ -5130,6 +5348,10 @@
           }
         },
         "buildings": {
+          "capitol": {
+            "name": "Great Hall",
+            "description": "Seat of government."
+          },
           "neural_institute": {
             "name": "Imperial Science Institute",
             "description": "+25% research here."
@@ -5137,6 +5359,18 @@
           "ground_battery": {
             "name": "Disruptor Emplacement",
             "description": "Surface guns: 20 hp, one 7-damage gun."
+          },
+          "garrison": {
+            "name": "Warrior Barracks",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Hall of Warriors",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Ty'Gokor Shipyards",
+            "description": "+10 industry."
           }
         },
         "researchSchools": {
@@ -5170,12 +5404,25 @@
       },
       "startingDesigns": {
         "scout": "Ferengi Shuttle",
-        "frigate": "D'Kora Raider"
+        "frigate": "D'Kora Raider",
+        "colony_ship": "Ferengi Colony Shuttle",
+        "habitat_ship": "Ferengi Habitat Ship",
+        "tanker": "Latinum Tanker",
+        "troop_transport": "Liquidator Transport",
+        "minelayer": "Ferengi Minelayer",
+        "outpost_ship": "Trading Post Tender",
+        "infiltrator": "Smuggler's Shuttle",
+        "supply_ship": "Ferengi Supply Trader"
       },
       "aiDesignNames": {
         "line": "Marauder Mk #",
         "raider": "Raider Mk #",
-        "fortress": "Flagship Mk #"
+        "fortress": "Flagship Mk #",
+        "guard": "# Bodyguard",
+        "siege": "Debt Collector Mk #",
+        "blight": "Liquidator Mk #",
+        "shade": "Smuggler Mk #",
+        "cracker": "Total Liquidation Mk #"
       },
       "officerNames": [
         "Bok",
@@ -5210,6 +5457,24 @@
         },
         "header": "Rules of Acquisition // ledger"
       },
+      "voice": {
+        "battleWon": "Profitable engagement at {system}. Salvage rights are ours.",
+        "battleLost": "Losses at {system}. Write it off and move on.",
+        "battleDrawn": "{system}: no profit, no loss. Bad business either way.",
+        "colonyFounded": "New market opened at {system}.",
+        "colonyCaptured": "{colony} has been acquired. At a discount.",
+        "colonyLost": "The {empire} seized {colony}. Send them the bill.",
+        "techResearched": "{tech} acquired. Patent pending.",
+        "empireEliminated": "The {empire} has gone out of business."
+      },
+      "neighbours": [
+        "Volchok Prime",
+        "Barradas",
+        "Clarus",
+        "Irtok",
+        "Dessica",
+        "Kotawa"
+      ],
       "greetings": {
         "start": "Rule of Acquisition #34: War is good for business.",
         "victory": "Rule of Acquisition #10: Greed is eternal. Every world is now a customer.",
@@ -5629,9 +5894,25 @@
           }
         },
         "buildings": {
+          "capitol": {
+            "name": "Tower of Commerce",
+            "description": "Seat of government."
+          },
           "neural_institute": {
             "name": "Ferengi Commerce Institute",
             "description": "+25% research here."
+          },
+          "trade_hub": {
+            "name": "Ferengi Exchange",
+            "description": "+4 latinums."
+          },
+          "military_academy": {
+            "name": "DaiMon School",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Nagal Shipyards",
+            "description": "+10 industry."
           }
         }
       }
@@ -5651,13 +5932,25 @@
       },
       "startingDesigns": {
         "scout": "Borg Probe",
-        "frigate": "Borg Sphere"
+        "frigate": "Borg Sphere",
+        "colony_ship": "Assimilation Vessel",
+        "habitat_ship": "Borg Habitat Sphere",
+        "tanker": "Borg Tender",
+        "troop_transport": "Drone Carrier",
+        "minelayer": "Borg Minelayer",
+        "outpost_ship": "Borg Outpost Probe",
+        "infiltrator": "Borg Infiltration Probe",
+        "supply_ship": "Borg Supply Sphere"
       },
       "aiDesignNames": {
         "line": "Cube #",
         "raider": "Sphere #",
         "fortress": "Tactical Cube #",
-        "guard": "# Escort Sphere"
+        "guard": "# Escort Sphere",
+        "siege": "Assimilation Cube #",
+        "blight": "Nanoprobe Sphere #",
+        "shade": "Shadow Probe #",
+        "cracker": "Annihilation Cube #"
       },
       "officerNames": [
         "One of Nine",
@@ -5693,6 +5986,24 @@
         },
         "header": "Unimatrix 01 // subcommand"
       },
+      "voice": {
+        "battleWon": "Resistance at {system} has ceased.",
+        "battleLost": "Vessels lost at {system}. Adapting.",
+        "battleDrawn": "{system}: resistance continues. It is futile.",
+        "colonyFounded": "{system} has been added to the Collective.",
+        "colonyCaptured": "{colony} has been assimilated.",
+        "colonyLost": "The {empire} has severed {colony} from the Collective.",
+        "techResearched": "{tech} has been assimilated.",
+        "empireEliminated": "The {empire} has been assimilated."
+      },
+      "neighbours": [
+        "Unimatrix 325",
+        "Grid 986",
+        "Unimatrix 424",
+        "Grid 152",
+        "Unimatrix 12",
+        "Sector 9"
+      ],
       "greetings": {
         "start": "We are the Borg. Resistance is futile.",
         "victory": "All are assimilated. The Collective is complete.",
@@ -8699,6 +9010,10 @@
           }
         },
         "buildings": {
+          "capitol": {
+            "name": "Central Plexus",
+            "description": "Seat of government."
+          },
           "neural_institute": {
             "name": "Assimilation Nexus",
             "description": "+25% research here."
@@ -8706,6 +9021,18 @@
           "ground_battery": {
             "name": "Cutting Beam Emplacement",
             "description": "Surface guns: 20 hp, one 7-damage gun."
+          },
+          "garrison": {
+            "name": "Maturation Chamber",
+            "description": "+8 ground troops."
+          },
+          "military_academy": {
+            "name": "Tactical Node",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Cube Assembly Matrix",
+            "description": "+10 industry."
           }
         },
         "researchSchools": {
@@ -8739,12 +9066,25 @@
       },
       "startingDesigns": {
         "scout": "Suurok Scout",
-        "frigate": "Sh'Rath"
+        "frigate": "Sh'Rath",
+        "colony_ship": "Vulcan Colony Ship",
+        "habitat_ship": "Vulcan Habitat Ship",
+        "tanker": "Vulcan Fuel Tender",
+        "troop_transport": "Vulcan Defense Transport",
+        "minelayer": "Vulcan Minelayer",
+        "outpost_ship": "Vulcan Outpost Tender",
+        "infiltrator": "V'Shar Courier",
+        "supply_ship": "Vulcan Supply Ship"
       },
       "aiDesignNames": {
         "line": "D'Kyr Mk #",
         "raider": "Suurok Mk #",
-        "fortress": "Defense Cruiser Mk #"
+        "fortress": "Defense Cruiser Mk #",
+        "guard": "# Escort",
+        "siege": "D'Kyr Siege Mk #",
+        "blight": "Pa'nar Mk #",
+        "shade": "V'Shar Mk #",
+        "cracker": "Red Matter Mk #"
       },
       "officerNames": [
         "Sopek",
@@ -8779,6 +9119,24 @@
         },
         "header": "Vulcan High Command // logic"
       },
+      "voice": {
+        "battleWon": "The engagement at {system} concluded as calculated.",
+        "battleLost": "We were defeated at {system}. We will analyse our error.",
+        "battleDrawn": "{system}: the outcome is undetermined.",
+        "colonyFounded": "A colony at {system} is the logical next step.",
+        "colonyCaptured": "{colony} is now administered by Vulcan.",
+        "colonyLost": "The {empire} has taken {colony}. Regrettable.",
+        "techResearched": "{tech}: fascinating.",
+        "empireEliminated": "The {empire} has ceased to exist. We note it without satisfaction."
+      },
+      "neighbours": [
+        "T'Khut",
+        "P'Jem",
+        "40 Eridani",
+        "Paan Mokar",
+        "Ankaa",
+        "Mintaka"
+      ],
       "greetings": {
         "start": "Live long and prosper. Logic will guide us.",
         "victory": "The logical outcome has been achieved.",
@@ -9196,9 +9554,25 @@
           }
         },
         "buildings": {
+          "capitol": {
+            "name": "High Council Chamber",
+            "description": "Seat of government."
+          },
+          "research_lab": {
+            "name": "Science Annex",
+            "description": "+2 research."
+          },
           "neural_institute": {
             "name": "Vulcan Science Academy",
             "description": "+25% research here."
+          },
+          "military_academy": {
+            "name": "Mount Seleya",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Vulcan Shipyards",
+            "description": "+10 industry."
           }
         }
       }
@@ -9218,12 +9592,25 @@
       },
       "startingDesigns": {
         "scout": "Tholian Scout",
-        "frigate": "Web Spinner"
+        "frigate": "Web Spinner",
+        "colony_ship": "Tholian Colony Ship",
+        "habitat_ship": "Tholian Heat Sphere",
+        "tanker": "Tholian Tender",
+        "troop_transport": "Tholian Troop Ship",
+        "minelayer": "Web Mine Spinner",
+        "outpost_ship": "Lattice Outpost Tender",
+        "infiltrator": "Interphase Scout",
+        "supply_ship": "Tholian Supply Ship"
       },
       "aiDesignNames": {
         "line": "Spinner Mk #",
         "raider": "Lancet Mk #",
-        "fortress": "Tower Ship Mk #"
+        "fortress": "Tower Ship Mk #",
+        "guard": "# Web Guard",
+        "siege": "Web Siege Mk #",
+        "blight": "Crystal Blight Mk #",
+        "shade": "Interphase Mk #",
+        "cracker": "Lattice Breaker Mk #"
       },
       "officerNames": [
         "Loskene",
@@ -9254,6 +9641,24 @@
         },
         "header": "Tholian Assembly // lattice"
       },
+      "voice": {
+        "battleWon": "{system}: the web closed on schedule.",
+        "battleLost": "{system}: the web was torn. Unacceptable delay.",
+        "battleDrawn": "{system}: the web holds, unfinished.",
+        "colonyFounded": "{system} is spun into the Assembly.",
+        "colonyCaptured": "{colony} lies inside the web.",
+        "colonyLost": "The {empire} has broken into {colony}.",
+        "techResearched": "{tech} has crystallised.",
+        "empireEliminated": "The {empire} is sealed away. The Assembly is punctual."
+      },
+      "neighbours": [
+        "Tholia Minor",
+        "Lattice Prime",
+        "Azure Web",
+        "Crystal Spire",
+        "Shard",
+        "Heatwell"
+      ],
       "greetings": {
         "start": "The Assembly is punctual. Your borders are now ours.",
         "victory": "The web is complete. The Assembly holds the galaxy.",
@@ -9603,6 +10008,10 @@
           }
         },
         "buildings": {
+          "capitol": {
+            "name": "Assembly Spire",
+            "description": "Seat of government."
+          },
           "neural_institute": {
             "name": "Crystal Archive",
             "description": "+25% research here."
@@ -9610,6 +10019,18 @@
           "ground_battery": {
             "name": "Tholian Beam Emplacement",
             "description": "Surface guns: 20 hp, one 7-damage gun."
+          },
+          "minefield": {
+            "name": "Energy Web",
+            "description": "Keeps 30 mine strength in this system."
+          },
+          "military_academy": {
+            "name": "Lattice Hall",
+            "description": "Ships built here start as Regulars."
+          },
+          "megafactory": {
+            "name": "Crystal Forge",
+            "description": "+10 industry."
           }
         },
         "researchSchools": {

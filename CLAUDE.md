@@ -81,7 +81,9 @@ state, all changes through commands); the rules data lives in `content/default/p
   `main.ts` uses for the game it starts or loads (`basePack` is the theme's). build.py derives them: hull names and
   the theme's `hullWords` swapped for the faction's classes, hull techs named after them, then the faction's own
   `swaps` and `rename`. Keep theme-level names neutral; put branded names on the factions that own them. Fixed text
-  uses `{frigates}`, `{part:bomb_bay}` placeholders via `say()` (`useFactionWords`).
+  uses `{frigates}`, `{part:bomb_bay}` placeholders via `say()` (`useFactionWords`). Faction `voice` (turn-report
+  lines by event, `VOICE_EVENTS` in `schema.ts`, used by `voiced()` in `describeEvent`) and `neighbours` (star names
+  given around each capital by `nameNeighbours` in `setup.ts`; names only). Theme files hold these in `TAILOR`.
 - **Next ideas** (`docs/ROADMAP.md`): diplomacy, espionage, trade, pass-and-play multiplayer; combat terrain,
   ambush, admirals, boarding.
 

@@ -632,6 +632,9 @@ const FactionNames = z.record(z.string(), z.object({ name: z.string().min(1), de
  * One species' own flavour in a theme: its homeworld, ship class names and sprites, design and officer names, ranks,
  * leader title and greetings. Names and art only; the rules never read it except to name things.
  */
+/** Turn-report events a faction can voice. */
+export const VOICE_EVENTS = ["battleWon", "battleLost", "battleDrawn", "colonyFounded", "colonyCaptured", "colonyLost", "techResearched", "empireEliminated"] as const;
+
 export const Faction = z.object({
   /** The capital's star system and colony names. */
   homeworld: z.object({ system: z.string().min(1), colony: z.string().min(1) }).optional(),
@@ -676,6 +679,13 @@ export const Faction = z.object({
     })
     .partial()
     .prefault({}),
+  /**
+   * Turn-report lines in the faction's voice, by event: placeholders {system}, {colony}, {tech} and {empire}.
+   * Events without a line use the plain report.
+   */
+  voice: z.partialRecord(z.enum(VOICE_EVENTS), z.string().min(1)).default({}),
+  /** Star names for the systems around the capital, nearest first (names only; taken when not already in use). */
+  neighbours: z.array(z.string().min(1)).default([]),
   /** Lines in the faction's voice for the first turn, and for winning and losing. */
   greetings: z.object({ start: z.string().optional(), victory: z.string().optional(), defeat: z.string().optional() }).default({}),
 });
@@ -1085,6 +1095,14 @@ export function factionIssues(pack: {
       const width = sprite.rows[0]!.length;
       if (sprite.rows.some((r) => r.length !== width)) out.push(`${id}: sprite "${hull}" rows must all be the same width`);
       for (const ch of new Set(sprite.rows.join("").replace(/\./g, ""))) if (!sprite.palette[ch]) out.push(`${id}: sprite "${hull}" uses "${ch}" without a palette entry`);
+    }
+  }
+  // Neighbour stars are named once: not twice in the theme, and never another faction's home system.
+  const seen = new Set<string>();
+  for (const [id, f] of Object.entries(pack.factions)) {
+    for (const name of f.neighbours) {
+      if (seen.has(name) || homes.has(name)) out.push(`${id}: neighbour star "${name}" is used elsewhere`);
+      seen.add(name);
     }
   }
   return out;
