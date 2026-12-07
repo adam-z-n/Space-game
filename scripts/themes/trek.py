@@ -384,3 +384,17 @@ THEME["factions"] = {
         "greetings": ("The Assembly is punctual. Your borders are now ours.", "The web is complete. The Assembly holds the galaxy.", "The Assembly's lattice is shattered."),
     },
 }
+
+# Each faction's own screens: a custom style (Borg, Romulans, Klingons) or LCARS in its own colours.
+for species, ui in {
+    "terran": {"palette": {"c1": "#ff9c00", "c2": "#cc99cc", "c3": "#9999ff"}, "header": "Stellar cartography"},
+    "saurak": {"palette": {"c1": "#8e5ab8", "c2": "#b8a8d0", "c3": "#4f8f7a"}, "header": "Vorta command // obedience"},
+    "kraal": {"palette": {"c1": "#c08a4a", "c2": "#a89a80", "c3": "#6b5a48"}, "header": "Central command // Obsidian Order"},
+    "aviari": {"palette": {"c1": "#f0b030", "c2": "#d9a46a", "c3": "#7a5a2a"}, "header": "Rules of Acquisition // ledger"},
+    "psyrrh": {"palette": {"c1": "#d67a3a", "c2": "#d9c08a", "c3": "#8a5a3a"}, "header": "Vulcan High Command // logic"},
+    "lithari": {"palette": {"c1": "#ff6fb5", "c2": "#ffb08a", "c3": "#9a4a7a"}, "header": "Tholian Assembly // lattice"},
+    "mekkan": {"style": "borg", "palette": {"c1": "#3fdc6a", "c2": "#5f8a6a", "c3": "#2f7a52", "text": "#9fffb8", "muted": "#5f8a6a", "accent": "#3fdc6a", "warn": "#c8ff7a"}, "header": "Unimatrix 01 // subcommand"},
+    "felari": {"style": "romulan", "palette": {"c1": "#e4cd7a", "c2": "#6fae8c", "c3": "#3aa57a", "text": "#d8f0e2", "muted": "#6fae8c", "accent": "#e4cd7a", "warn": "#e4cd7a"}, "header": "Tal Shiar // restricted"},
+    "ursoni": {"style": "klingon", "palette": {"c1": "#ff5a4a", "c2": "#c08a4a", "c3": "#d1453b", "text": "#f1d6c8", "muted": "#c08a4a", "accent": "#ff5a4a", "warn": "#ff8a6a"}, "header": "House of Martok // war room"},
+}.items():
+    THEME["factions"][species]["ui"] = ui

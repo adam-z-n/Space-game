@@ -137,7 +137,7 @@ function themePicker(game?: Game): HTMLElement {
 // ---------- setup screen ----------
 
 async function showSetup(message?: string): Promise<void> {
-  document.documentElement.style.removeProperty("--faction");
+  clearFactionLook();
   root.replaceChildren();
   const saved = await store.read(AUTOSAVE);
 
@@ -308,6 +308,8 @@ function startGame(game: Game): void {
   // The player's faction colour heads the screens, and a new game opens with the faction's greeting.
   const playerEmpire = game.state.empires[game.playerId]!;
   document.documentElement.style.setProperty("--faction", playerEmpire.color);
+  const look = faction(pack, playerEmpire.species).ui;
+  applyFactionLook(look);
   const greeting = faction(pack, playerEmpire.species).greetings.start;
   if (greeting && !lastReport && game.state.turn === 1) {
     const banner = h("div", { className: "greeting", textContent: `“${greeting}”` });
@@ -362,10 +364,10 @@ function startGame(game: Game): void {
   });
 
   // Theme map furniture: the LCARS frame (Star Trek) or the navicomputer readout (Star Wars), under the HUD.
-  if (pack.presentation.style === "trek") {
-    root.append(h("div", { className: "lcars-frame", ariaHidden: "true" }, h("div", { className: "elbow" }), h("div", { className: "bar-top" }, h("span", { textContent: "Stellar cartography" })), h("div", { className: "bar-side" }, h("i", { textContent: "02" }), h("i", { className: "l", textContent: "47" }), h("i", { className: "b", textContent: "113" }))));
-  } else if (pack.presentation.style === "starwars") {
-    root.append(h("div", { className: "navi-readout", ariaHidden: "true", textContent: "NAVCOMP ▸ HYPERLANE CHART" }));
+  if (pack.presentation.style === "trek" && !look.style) {
+    root.append(h("div", { className: "lcars-frame", ariaHidden: "true" }, h("div", { className: "elbow" }), h("div", { className: "bar-top" }, h("span", { textContent: look.header ?? "Stellar cartography" })), h("div", { className: "bar-side" }, h("i", { textContent: "02" }), h("i", { className: "l", textContent: "47" }), h("i", { className: "b", textContent: "113" }))));
+  } else if (pack.presentation.style === "trek" || pack.presentation.style === "starwars") {
+    root.append(h("div", { className: "navi-readout", ariaHidden: "true", textContent: look.header ?? "NAVCOMP ▸ HYPERLANE CHART" }));
   }
   const hud = h("div", { className: "hud" });
   root.append(hud);
@@ -1322,4 +1324,27 @@ if (readStored(() => sessionStorage, RESUME_KEY)) {
 
 function capitalize(text: string): string {
   return text.charAt(0).toUpperCase() + text.slice(1);
+}
+
+/**
+ * Your faction's own screens: its palette as CSS variables (LCARS bars, Star Wars screen colour) and, for the
+ * factions with a fully custom interface, `data-faction` on the page for their CSS.
+ */
+function applyFactionLook(look: ReturnType<typeof faction>["ui"]): void {
+  clearFactionLook();
+  const root = document.documentElement;
+  for (const key of ["c1", "c2", "c3", "ph", "text", "muted", "accent", "warn"] as const) {
+    const value = look.palette[key];
+    if (value) root.style.setProperty(`--${key}`, value);
+  }
+  if (look.style) root.dataset.faction = look.style;
+}
+
+function clearFactionLook(): void {
+  const root = document.documentElement;
+  root.style.removeProperty("--faction");
+  for (const key of ["c1", "c2", "c3", "ph"]) root.style.removeProperty(`--${key}`);
+  // The theme's own text, muted, accent and warning colours come back (a custom faction may have replaced them).
+  applyTheme(pack);
+  delete root.dataset.faction;
 }

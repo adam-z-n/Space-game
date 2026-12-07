@@ -1559,6 +1559,17 @@
         "Grand Admiral"
       ],
       "leaderTitle": "Emperor",
+      "ui": {
+        "style": "empire",
+        "palette": {
+          "ph": "#e8ecf2",
+          "text": "#d8dde4",
+          "muted": "#8a9099",
+          "accent": "#ff3b2f",
+          "warn": "#ff6a5a"
+        },
+        "header": "IMP-NAV // secure terminal"
+      },
       "greetings": {
         "start": "The Empire's will is law. The Rebellion will be crushed.",
         "victory": "The last remnants of the Old Republic have been swept away.",
@@ -2158,6 +2169,12 @@
         "Marshal Commander"
       ],
       "leaderTitle": "Prime Minister of Kamino",
+      "ui": {
+        "palette": {
+          "ph": "#9fe0e8"
+        },
+        "header": "Tipoca City // clone command"
+      },
       "greetings": {
         "start": "The clone army is ready. Our clients will not be disappointed.",
         "victory": "Ten thousand worlds, and every one of them guarded by our clones.",
@@ -2625,6 +2642,17 @@
         "Mand'alor's Hand"
       ],
       "leaderTitle": "Mand'alor",
+      "ui": {
+        "style": "mandalore",
+        "palette": {
+          "ph": "#ffb07a",
+          "text": "#e3ecf2",
+          "muted": "#7d8891",
+          "accent": "#e86a2a",
+          "warn": "#ffb07a"
+        },
+        "header": "Clan council // this is the way"
+      },
       "greetings": {
         "start": "This is the Way.",
         "victory": "The clans stand united across the galaxy. This is the Way.",
@@ -3028,6 +3056,12 @@
         "Archduke"
       ],
       "leaderTitle": "Archduke",
+      "ui": {
+        "palette": {
+          "ph": "#ff7a3c"
+        },
+        "header": "Stalgasin Hive // foundry"
+      },
       "greetings": {
         "start": "The foundries never rest. Build, and conquer.",
         "victory": "Every world now hums with our droid foundries.",
@@ -3578,6 +3612,12 @@
         "General"
       ],
       "leaderTitle": "Chieftain",
+      "ui": {
+        "palette": {
+          "ph": "#9be07a"
+        },
+        "header": "Kashyyyk // clan war council"
+      },
       "greetings": {
         "start": "Rrrraaaaugh! The Wookiees of Kashyyyk go to war.",
         "victory": "The forests of Kashyyyk sing of this victory.",
@@ -4051,6 +4091,12 @@
         "Kajidic Lord"
       ],
       "leaderTitle": "Grand Council of the Hutts",
+      "ui": {
+        "palette": {
+          "ph": "#d8d060"
+        },
+        "header": "Hutt Council // kajidic ledger"
+      },
       "greetings": {
         "start": "Every route in the galaxy pays tribute to the Hutts.",
         "victory": "The galaxy's spice, credits and secrets flow to Nal Hutta.",
@@ -4463,6 +4509,17 @@
         "Supreme Commander"
       ],
       "leaderTitle": "Head of State of the Confederacy",
+      "ui": {
+        "style": "separatist",
+        "palette": {
+          "ph": "#7cc4ff",
+          "text": "#cfe8ff",
+          "muted": "#5a8ab8",
+          "accent": "#7cc4ff",
+          "warn": "#ffd08a"
+        },
+        "header": "CIS tactical // roger roger"
+      },
       "greetings": {
         "start": "Roger, roger. The droid armies are activated.",
         "victory": "The Confederacy of Independent Systems rules the galaxy.",
@@ -4886,6 +4943,12 @@
         "Admiral"
       ],
       "leaderTitle": "Syndic of the Nine Ruling Families",
+      "ui": {
+        "palette": {
+          "ph": "#ff6a6a"
+        },
+        "header": "Chiss Ascendancy // Syndicure"
+      },
       "greetings": {
         "start": "To defeat an enemy you must know them. The Ascendancy watches.",
         "victory": "The Ascendancy's order now extends far beyond the Chaos.",
@@ -5264,6 +5327,12 @@
         "General"
       ],
       "leaderTitle": "Chancellor of the Alliance",
+      "ui": {
+        "palette": {
+          "ph": "#ffb347"
+        },
+        "header": "Alliance High Command"
+      },
       "greetings": {
         "start": "Rebellions are built on hope. May the Force be with you.",
         "victory": "The Empire is defeated. The galaxy is free.",

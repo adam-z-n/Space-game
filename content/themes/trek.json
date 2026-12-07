@@ -1575,6 +1575,14 @@
         "Admiral"
       ],
       "leaderTitle": "Federation President",
+      "ui": {
+        "palette": {
+          "c1": "#ff9c00",
+          "c2": "#cc99cc",
+          "c3": "#9999ff"
+        },
+        "header": "Stellar cartography"
+      },
       "greetings": {
         "start": "Space: the final frontier. These are the voyages of your Federation.",
         "victory": "The Federation endures, and the galaxy is at peace.",
@@ -2485,6 +2493,14 @@
         "Vorta Overseer"
       ],
       "leaderTitle": "Female Changeling",
+      "ui": {
+        "palette": {
+          "c1": "#8e5ab8",
+          "c2": "#b8a8d0",
+          "c3": "#4f8f7a"
+        },
+        "header": "Vorta command // obedience"
+      },
       "greetings": {
         "start": "Obedience brings victory. Victory is life.",
         "victory": "The Dominion brings order to the galaxy.",
@@ -2945,6 +2961,19 @@
         "Fleet Admiral"
       ],
       "leaderTitle": "Praetor",
+      "ui": {
+        "style": "romulan",
+        "palette": {
+          "c1": "#e4cd7a",
+          "c2": "#6fae8c",
+          "c3": "#3aa57a",
+          "text": "#d8f0e2",
+          "muted": "#6fae8c",
+          "accent": "#e4cd7a",
+          "warn": "#e4cd7a"
+        },
+        "header": "Tal Shiar // restricted"
+      },
       "greetings": {
         "start": "The Romulan Star Empire watches, and waits.",
         "victory": "The galaxy bows to Romulus.",
@@ -3381,6 +3410,14 @@
         "Central Command"
       ],
       "leaderTitle": "Legate of Central Command",
+      "ui": {
+        "palette": {
+          "c1": "#c08a4a",
+          "c2": "#a89a80",
+          "c3": "#6b5a48"
+        },
+        "header": "Central command // Obsidian Order"
+      },
       "greetings": {
         "start": "The State is everything. Cardassia will be served.",
         "victory": "Cardassia's order reaches every star.",
@@ -3833,6 +3870,19 @@
         "General"
       ],
       "leaderTitle": "Chancellor",
+      "ui": {
+        "style": "klingon",
+        "palette": {
+          "c1": "#ff5a4a",
+          "c2": "#c08a4a",
+          "c3": "#d1453b",
+          "text": "#f1d6c8",
+          "muted": "#c08a4a",
+          "accent": "#ff5a4a",
+          "warn": "#ff8a6a"
+        },
+        "header": "House of Martok // war room"
+      },
       "greetings": {
         "start": "Today is a good day to die. Qapla'!",
         "victory": "The songs of this victory will be sung in Sto-vo-kor.",
@@ -4422,6 +4472,14 @@
         "Grand Nagus's Envoy"
       ],
       "leaderTitle": "Grand Nagus",
+      "ui": {
+        "palette": {
+          "c1": "#f0b030",
+          "c2": "#d9a46a",
+          "c3": "#7a5a2a"
+        },
+        "header": "Rules of Acquisition // ledger"
+      },
       "greetings": {
         "start": "Rule of Acquisition #34: War is good for business.",
         "victory": "Rule of Acquisition #10: Greed is eternal. Every world is now a customer.",
@@ -4792,6 +4850,19 @@
         "Unimatrix Prime"
       ],
       "leaderTitle": "Borg Queen",
+      "ui": {
+        "style": "borg",
+        "palette": {
+          "c1": "#3fdc6a",
+          "c2": "#5f8a6a",
+          "c3": "#2f7a52",
+          "text": "#9fffb8",
+          "muted": "#5f8a6a",
+          "accent": "#3fdc6a",
+          "warn": "#c8ff7a"
+        },
+        "header": "Unimatrix 01 // subcommand"
+      },
       "greetings": {
         "start": "We are the Borg. Resistance is futile.",
         "victory": "All are assimilated. The Collective is complete.",
@@ -7700,6 +7771,14 @@
         "Admiral"
       ],
       "leaderTitle": "First Minister",
+      "ui": {
+        "palette": {
+          "c1": "#d67a3a",
+          "c2": "#d9c08a",
+          "c3": "#8a5a3a"
+        },
+        "header": "Vulcan High Command // logic"
+      },
       "greetings": {
         "start": "Live long and prosper. Logic will guide us.",
         "victory": "The logical outcome has been achieved.",
@@ -8067,6 +8146,14 @@
         "Assembly Voice"
       ],
       "leaderTitle": "Voice of the Assembly",
+      "ui": {
+        "palette": {
+          "c1": "#ff6fb5",
+          "c2": "#ffb08a",
+          "c3": "#9a4a7a"
+        },
+        "header": "Tholian Assembly // lattice"
+      },
       "greetings": {
         "start": "The Assembly is punctual. Your borders are now ours.",
         "victory": "The web is complete. The Assembly holds the galaxy.",

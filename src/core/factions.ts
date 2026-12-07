@@ -4,7 +4,7 @@
  */
 import type { ContentPack, FactionData } from "../content/schema";
 
-const NONE: FactionData = { hulls: {}, sprites: {}, art: {}, startingDesigns: {}, aiDesignNames: {}, greetings: {} };
+const NONE: FactionData = { hulls: {}, sprites: {}, art: {}, startingDesigns: {}, aiDesignNames: {}, greetings: {}, ui: { palette: {} } };
 
 export function faction(pack: ContentPack, species: string): FactionData {
   return pack.factions[species] ?? NONE;
