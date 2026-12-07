@@ -229,3 +229,14 @@ Chosen from mock-ups by the owner:
 - **Star Wars interface:** "tech plus grit", options D + F combined: Imperial-bridge gunmetal hardware (ribbed,
   scratched, greebles and status lights) holding Corellian amber CRT screens with scanlines; the main action is a lit
   amber key.
+
+## 10. Revision 4: faction interfaces (approved, built in 1.8)
+
+The middle option: six signature factions get a fully custom interface and map; the rest recolour the theme base.
+
+| Theme | Fully custom | Theme base as built | Accents (palette and header) |
+|---|---|---|---|
+| Star Trek | Borg, Romulans, Klingons | Federation | Dominion, Cardassians, Ferengi, Vulcans, Tholians |
+| Star Wars | Empire, Separatists, Mandalorians | Rebels | Kaminoans, Hutts, Chiss, Wookiees, Geonosians |
+
+The interface follows the faction you play; rival empires keep their own colours on your map.
