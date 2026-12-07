@@ -73,6 +73,10 @@ state, all changes through commands); the rules data lives in `content/default/p
   `src/web/sprites.ts`, styled by `.ship-art .sa-*` CSS), generated from `scripts/themes/vector_fleet.py`. Theme maps
   in `map.ts` branch on `presentation.style` (`themeGrid`, `ownerMarker`, `navCode`); the LCARS frame and navicomputer
   readout are added in `startGame`. Star Wars screens: gunmetal + amber CRT CSS in the Star Wars block of `style.css`.
+  Faction screens: faction `ui` {style, palette, header}; `applyFactionLook` in `main.ts` sets the palette as CSS
+  variables (`--c1..--c3` LCARS, `--ph` Star Wars screen colour, and text/muted/accent/warn for custom styles) and
+  `data-faction` for the six custom styles (CSS generated into `src/web/factions.css` by
+  `scripts/themes/faction_css.py`); map looks per style in `LOOKS` in `map.ts`.
 - **Next ideas** (`docs/ROADMAP.md`): diplomacy, espionage, trade, pass-and-play multiplayer; combat terrain,
   ambush, admirals, boarding.
 

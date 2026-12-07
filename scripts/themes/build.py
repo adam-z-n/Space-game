@@ -71,6 +71,8 @@ def build_factions(spec):
             entry["officerRanks"] = f["ranks"]
         if f.get("leader"):
             entry["leaderTitle"] = f["leader"]
+        if f.get("ui"):
+            entry["ui"] = f["ui"]
         g = f.get("greetings")
         entry["greetings"] = {"start": g[0], "victory": g[1], "defeat": g[2]} if g else {}
         out[species] = entry

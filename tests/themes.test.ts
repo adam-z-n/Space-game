@@ -109,6 +109,22 @@ describe("factions", () => {
     }
   });
 
+  it("every Star Trek and Star Wars faction has its own screens: a custom style or a palette, and a header", () => {
+    const custom: Record<string, string[]> = { trek: ["borg", "klingon", "romulan"], starwars: ["empire", "mandalore", "separatist"] };
+    for (const id of ["trek", "starwars"]) {
+      const pack = themedPack(id);
+      const styles: string[] = [];
+      for (const s of pack.species) {
+        const ui = pack.factions[s.id]!.ui;
+        expect(ui.header, `${id} ${s.id}`).toBeTruthy();
+        expect(Object.keys(ui.palette).length, `${id} ${s.id}`).toBeGreaterThan(0);
+        if (ui.style) styles.push(ui.style);
+      }
+      expect(styles.sort()).toEqual(custom[id]);
+    }
+    expect(Object.values(themedPack("classic").factions).every((f) => !f.ui.style && !f.ui.header)).toBe(true);
+  });
+
   it("Star Trek and Star Wars factions draw every class as vector art", () => {
     for (const id of ["trek", "starwars"]) {
       const pack = themedPack(id);

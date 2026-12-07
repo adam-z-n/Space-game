@@ -377,3 +377,18 @@ THEME["factions"] = {
         "greetings": ("Rebellions are built on hope. May the Force be with you.", "The Empire is defeated. The galaxy is free.", "The Rebellion is crushed. But hope never truly dies."),
     },
 }
+
+# Each faction's own screens: a custom style (Empire, Separatists, Mandalorians) or the gunmetal hardware with its
+# own screen colour.
+for species, ui in {
+    "lithari": {"palette": {"ph": "#ffb347"}, "header": "Alliance High Command"},
+    "saurak": {"palette": {"ph": "#9fe0e8"}, "header": "Tipoca City // clone command"},
+    "aviari": {"palette": {"ph": "#d8d060"}, "header": "Hutt Council // kajidic ledger"},
+    "psyrrh": {"palette": {"ph": "#ff6a6a"}, "header": "Chiss Ascendancy // Syndicure"},
+    "ursoni": {"palette": {"ph": "#9be07a"}, "header": "Kashyyyk // clan war council"},
+    "kraal": {"palette": {"ph": "#ff7a3c"}, "header": "Stalgasin Hive // foundry"},
+    "terran": {"style": "empire", "palette": {"ph": "#e8ecf2", "text": "#d8dde4", "muted": "#8a9099", "accent": "#ff3b2f", "warn": "#ff6a5a"}, "header": "IMP-NAV // secure terminal"},
+    "mekkan": {"style": "separatist", "palette": {"ph": "#7cc4ff", "text": "#cfe8ff", "muted": "#5a8ab8", "accent": "#7cc4ff", "warn": "#ffd08a"}, "header": "CIS tactical // roger roger"},
+    "felari": {"style": "mandalore", "palette": {"ph": "#ffb07a", "text": "#e3ecf2", "muted": "#7d8891", "accent": "#e86a2a", "warn": "#ffb07a"}, "header": "Clan council // this is the way"},
+}.items():
+    THEME["factions"][species]["ui"] = ui

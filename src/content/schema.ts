@@ -648,6 +648,18 @@ export const Faction = z.object({
   officerRanks: z.array(z.string().min(1)).optional(),
   /** What the empire's ruler is called. */
   leaderTitle: z.string().min(1).optional(),
+  /**
+   * The faction's own screens when you play it: `style` names a fully custom interface and map (the web client's
+   * `data-faction` CSS and map looks); `palette` recolours the theme's base (LCARS bars c1 to c3, Star Wars screen
+   * colour ph); `header` is the line on the map frame.
+   */
+  ui: z
+    .object({
+      style: z.enum(["borg", "romulan", "klingon", "empire", "separatist", "mandalore"]).optional(),
+      palette: z.partialRecord(z.enum(["c1", "c2", "c3", "ph", "text", "muted", "accent", "warn"]), color).default({}),
+      header: z.string().min(1).optional(),
+    })
+    .prefault({}),
   /** Lines in the faction's voice for the first turn, and for winning and losing. */
   greetings: z.object({ start: z.string().optional(), victory: z.string().optional(), defeat: z.string().optional() }).default({}),
 });
