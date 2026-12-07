@@ -13,7 +13,7 @@ THEME = {
     "officerRanks": ["Lieutenant Commander", "Commander", "Captain", "Admiral"],
     "aiDesignNames": {
         "line": "Akira Mk #", "raider": "Defiant Mk #", "fortress": "Nebula Mk #", "guard": "# Escort",
-        "siege": "Bombardment Ship Mk #", "blight": "Biogenic Ship Mk #", "shade": "Bird-of-Prey Mk #", "cracker": "Trilithium Ship Mk #",
+        "siege": "Bombardment Ship Mk #", "blight": "Biogenic Ship Mk #", "shade": "Cloaked Raider Mk #", "cracker": "Trilithium Ship Mk #",
     },
     "empires": [
         {"name": "United Federation of Planets", "color": "#4fa3ff"},
@@ -60,7 +60,7 @@ THEME = {
             "cybernetics": {"name": "Cybernetics", "description": "Implants for scientists, soldiers and crews."},
             "heavy_industry": {"name": "Fleet Yards", "description": "Industry and cheaper starships."},
             "ship_architecture": {"name": "Starship Design", "description": "Structural integrity, miniaturized systems and damage control."},
-            "carrier_doctrine": {"name": "Fighter Wings", "description": "Attack fighters and Peregrine squadrons."},
+            "carrier_doctrine": {"name": "Fighter Wings", "description": "Attack fighters and strike fighter squadrons."},
             "artificial_intelligence": {"name": "Positronics", "description": "Thinking machines for research and industry."},
             "command_control": {"name": "Tactical Command", "description": "Fleet command uplinks."},
             "cyber_school": {"name": "Computer Warfare", "description": "Invasive programs against enemy ships, lockouts for your own, stolen secrets."},
@@ -70,7 +70,7 @@ THEME = {
             "stealth": {"name": "Cloaking", "description": "Cloaks for any ship, and decoys."},
             "surveillance": {"name": "Intelligence", "description": "See cloaked ships, spy, chart the galaxy."},
             "countermeasures": {"name": "Countermeasures", "description": "Jamming and sensor ghosts to make your fleets hard to hit and hard to read."},
-            "supply_chain": {"name": "Starfleet Logistics", "description": "Supply ships, forward bases and mobile repair docks."},
+            "supply_chain": {"name": "Fleet Logistics", "description": "Supply ships, forward bases and mobile repair docks."},
             "mining": {"name": "Mining Operations", "description": "Dilithium mines and their income."},
             "mercantile": {"name": "Commerce", "description": "Latinum, trade and cheaper buying."},
             "beams": {"name": "Phasers", "description": "Accurate medium-range energy weapons."},
@@ -113,7 +113,7 @@ THEME = {
             "colony_module": "Colony Module", "habitat_module": "Gas Giant Habitat", "fuel_tank": "Deuterium Tank",
             "troop_bay": "Assault Team Bay", "mine_layer": "Mine Dispenser", "gauss_cannon": "Disruptor",
             "hellfire_missile": "Quantum Torpedo", "plasma_lance": "Plasma Cannon", "starburst_torpedo": "Transphasic Torpedo",
-            "disruptor": "Heavy Disruptor", "fighter_bay": "Attack Fighter Bay", "drone_bay": "Peregrine Fighter Bay",
+            "disruptor": "Heavy Disruptor", "fighter_bay": "Attack Fighter Bay", "drone_bay": "Strike Fighter Bay",
             "point_defense": "Point-Defense Phasers", "targeting_computer": "Targeting Scanners", "ecm_jammer": "Sensor Scrambler",
             "cyber_suite": "Invasive Program Suite", "firewall": "Command Lockout", "combat_thrusters": "Maneuvering Thrusters",
             "crystalline_armor": "Ablative Armor", "deflector_v": "Metaphasic Shield", "bomb_bay": "Bombardment Torpedoes",
@@ -128,7 +128,7 @@ THEME = {
         "buildings": {
             "capitol": "Seat of Government", "factory": "Industrial Replicator", "research_lab": "Science Station",
             "hydroponic_farm": "Hydroponic Bay", "hydroponic_complex": "Food Replicator Network", "habitat_dome": "Habitat Dome",
-            "automated_factory": "Automated Assembly Plant", "neural_institute": "Daystrom Institute", "warp_gate": "Transwarp Conduit",
+            "automated_factory": "Automated Assembly Plant", "neural_institute": "Science Institute", "warp_gate": "Transwarp Conduit",
             "hunter_killer_satellites": "Orbital Weapon Platforms", "nano_forge": "Nanite Foundry", "trade_hub": "Trading Post",
             "defense_platform": "Defense Perimeter", "ground_battery": "Phaser Emplacement", "shield_generator": "Shield Grid",
             "garrison": "Security Garrison", "minefield": "Self-Replicating Minefield", "sensor_station": "Listening Post",
@@ -150,14 +150,14 @@ THEME = {
             "orbital_shipyards": "Starship Yards", "reinforced_frames": "Structural Integrity Fields", "miniaturization": "Miniaturization",
             "microfabrication": "Isolinear Microfabrication", "molecular_assembly": "Replicator Fabrication", "gas_giant_habitats": "Gas Giant Colonies",
             "damage_control": "Damage Control", "fighter_squadrons": "Attack Fighters", "flight_operations": "Shuttlebay Operations",
-            "strike_drones": "Peregrine Fighters",
+            "strike_drones": "Strike Fighters",
             # Computers
             "research_methods": "Research Methods", "battle_computers": "Tactical Computers", "neural_networks": "Bio-Neural Gel Packs",
             "planetary_databanks": "Memory Alpha", "quantum_computing": "Isolinear Targeting", "expert_systems": "Expert Systems",
             "autonomous_factories": "Autonomous Fabricators", "sentient_computers": "Positronic Brains", "fleet_command": "Fleet Command",
             "tactical_datalinks": "Tactical Datalinks", "battle_coordination": "Tactical Coordination", "cyber_warfare": "Invasive Programs",
-            "hardened_firewalls": "Security Lockouts", "data_theft": "Data Theft", "officer_academy": "Starfleet Academy",
-            "fleet_admiralty": "Starfleet Command", "combined_fleet_doctrine": "Combined Fleet Operations", "chain_of_command": "Chain of Command",
+            "hardened_firewalls": "Security Lockouts", "data_theft": "Data Theft", "officer_academy": "Officer Academy",
+            "fleet_admiralty": "Fleet Admiralty", "combined_fleet_doctrine": "Combined Fleet Operations", "chain_of_command": "Chain of Command",
             # Warp Propulsion
             "ion_drives": "Impulse Drives", "combat_thrusters": "Maneuvering Thrusters", "fusion_drives": "Warp Drive",
             "inertial_dampers": "Inertial Dampers", "antimatter_drives": "Improved Warp Cores", "warp_gates": "Transwarp Conduits",
@@ -398,3 +398,29 @@ for species, ui in {
     "ursoni": {"style": "klingon", "palette": {"c1": "#ff5a4a", "c2": "#c08a4a", "c3": "#d1453b", "text": "#f1d6c8", "muted": "#c08a4a", "accent": "#ff5a4a", "warn": "#ff8a6a"}, "header": "House of Martok // war room"},
 }.items():
     THEME["factions"][species]["ui"] = ui
+
+# The words theme descriptions use for hull classes ("explorers and larger"), swapped for each faction's own class.
+THEME["hullWords"] = {"cruiser": "cruiser", "Cruiser": "cruiser", "explorer": "battleship", "Explorer": "battleship", "battleship": "dreadnought", "Battleship": "dreadnought"}
+
+# Each faction's own weapons and institutions: word swaps through every name and description, and renames.
+DISRUPTORS = {"Type-X Phaser": "Advanced Disruptor", "Phaser": "Disruptor", "phaser": "disruptor"}
+FACTION_NAMES = {
+    "terran": {"swaps": {"Strike Fighter": "Peregrine Fighter", "strike fighter": "Peregrine fighter", "Science Institute": "Daystrom Institute"},
+               "rename": {"techs": {"officer_academy": "Starfleet Academy", "fleet_admiralty": "Starfleet Command"}, "researchSchools": {"supply_chain": "Starfleet Logistics"}}},
+    "ursoni": {"swaps": dict(DISRUPTORS, **{"Strike Fighter": "Raptor Fighter", "strike fighter": "Raptor fighter"}),
+               "rename": {"techs": {"officer_academy": "Warrior Academy", "fleet_admiralty": "Klingon High Command"}, "buildings": {"neural_institute": "Imperial Science Institute"}}},
+    "felari": {"swaps": dict(DISRUPTORS, **{"Photon Torpedo": "Plasma Torpedo", "photon": "plasma"}),
+               "rename": {"techs": {"officer_academy": "Imperial Fleet Academy", "fleet_admiralty": "Imperial Fleet Command"}, "buildings": {"neural_institute": "Tal Shiar Institute"}}},
+    "kraal": {"swaps": dict(DISRUPTORS, **{"Type-X Phaser": "Spiral-Wave Disruptor", "Strike Fighter": "Hideki Fighter", "strike fighter": "Hideki fighter"}),
+              "rename": {"techs": {"officer_academy": "War College", "fleet_admiralty": "Central Command"}, "buildings": {"neural_institute": "Obsidian Order Archive"}}},
+    "saurak": {"swaps": {"Type-X Phaser": "Heavy Polaron", "Phaser": "Polaron", "phaser": "polaron", "Strike Fighter": "Jem'Hadar Fighter", "strike fighter": "Jem'Hadar fighter"},
+               "rename": {"techs": {"officer_academy": "Vorta Training", "fleet_admiralty": "Vorta Command"}, "buildings": {"neural_institute": "Founders' Archive"}}},
+    "mekkan": {"swaps": {"Type-X Phaser": "Heavy Cutting Beam", "Phaser": "Cutting Beam", "phaser": "cutting beam", "Strike Fighter": "Assimilation Drone", "strike fighter": "drone"},
+               "rename": {"techs": {"officer_academy": "Tactical Subroutines", "fleet_admiralty": "Unimatrix Command"}, "buildings": {"neural_institute": "Assimilation Nexus"}}},
+    "aviari": {"rename": {"techs": {"officer_academy": "DaiMon Academy", "fleet_admiralty": "Nagal Admiralty"}, "buildings": {"neural_institute": "Ferengi Commerce Institute"}}},
+    "psyrrh": {"rename": {"techs": {"officer_academy": "Vulcan Defense Academy", "fleet_admiralty": "Vulcan High Command"}, "buildings": {"neural_institute": "Vulcan Science Academy"}}},
+    "lithari": {"swaps": {"Phaser": "Tholian Beam", "phaser": "Tholian beam", "Type-X Phaser": "Heavy Tholian Beam"},
+                "rename": {"techs": {"officer_academy": "Lattice Academy", "fleet_admiralty": "Assembly Command"}, "buildings": {"neural_institute": "Crystal Archive"}}},
+}
+for species, extra in FACTION_NAMES.items():
+    THEME["factions"][species].update(extra)

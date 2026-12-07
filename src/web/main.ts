@@ -41,7 +41,7 @@ import {
   type GameSettings,
   type SystemId,
 } from "../core";
-import { DEFAULT_THEME, term, themedPack, themes } from "../content/themes";
+import { DEFAULT_THEME, factionPack, term, themedPack, themes } from "../content/themes";
 import { onAppBackground } from "../platform/lifecycle";
 import { LocalSaveStore } from "../platform/storage";
 import { GalaxyMap, type MapTarget, type RoutePreview } from "./map";
@@ -51,7 +51,7 @@ import { button, h, turnsText } from "./dom";
 import { colonyPanel, empirePanel, gameOverPanel, planetsPanel, queueEverywhere, researchPanel, resourceBar, type PanelContext } from "./economyPanels";
 import { planetPlans, plannerLabels, plannerPanel, techTreePanel } from "./planningPanels";
 import { Coach, coachCard, helpPanel } from "./help";
-import { say, useThemeWords } from "./words";
+import { say, useFactionWords, useThemeWords } from "./words";
 import { battlePanel, designerPanel, designsPanel, fleetDetail, startDraft, type ShipContext } from "./shipPanels";
 import { commandLine, commandSites, commandsList, fleetCommandSection, markLabel, outpostHp, outpostMarkControl, placingText, type CommandContext } from "./commandPanels";
 
@@ -69,9 +69,12 @@ const readStored = (storage: () => Storage, key: string): string | null => {
   }
 };
 const themeId = themes().some((t) => t.id === readStored(() => localStorage, THEME_KEY)) ? readStored(() => localStorage, THEME_KEY)! : DEFAULT_THEME;
-const pack = themedPack(themeId);
+/** The theme's pack; `pack` is it as the faction you play sees it (its own names for techs, parts, buildings). */
+const basePack = themedPack(themeId);
+let pack = basePack;
 applyTheme(pack);
 useThemeWords(themeId);
+useFactionWords(basePack);
 // Archived releases (served at /vX.Y/) keep their own saves, so playing an old
 // version never upgrades or overwrites the save of the current one.
 const store = new LocalSaveStore(ARCHIVE ? `space4x:v${ARCHIVE}:save:` : undefined);
@@ -137,6 +140,8 @@ function themePicker(game?: Game): HTMLElement {
 // ---------- setup screen ----------
 
 async function showSetup(message?: string): Promise<void> {
+  pack = basePack;
+  useFactionWords(basePack);
   clearFactionLook();
   root.replaceChildren();
   const saved = await store.read(AUTOSAVE);
@@ -202,6 +207,7 @@ async function showSetup(message?: string): Promise<void> {
     () => {
       const settings: GameSettings = { seed: seed.value.trim(), galaxySize: size.value, galaxyType: galaxyType.value, aiCount: Number(ai.value), difficulty: difficulty.value, victory: victory.value, playerEmpire: chosen };
       try {
+        pack = factionPack(basePack, basePack.empires[settings.playerEmpire ?? 0]!.species);
         startGame(Game.create(settings, pack));
       } catch (e) {
         error.textContent = (e as Error).message;
@@ -245,6 +251,8 @@ async function showSetup(message?: string): Promise<void> {
 
 function loadAndStart(json: string): void {
   try {
+    const probe = deserializeSave(json, basePack);
+    pack = factionPack(basePack, probe.state.empires[probe.playerId]!.species);
     startGame(deserializeSave(json, pack));
   } catch (e) {
     void showSetup(`Could not load save: ${(e as Error).message}`);
@@ -308,6 +316,7 @@ function startGame(game: Game): void {
   // The player's faction colour heads the screens, and a new game opens with the faction's greeting.
   const playerEmpire = game.state.empires[game.playerId]!;
   document.documentElement.style.setProperty("--faction", playerEmpire.color);
+  useFactionWords(pack, playerEmpire.species);
   const look = faction(pack, playerEmpire.species).ui;
   applyFactionLook(look);
   const greeting = faction(pack, playerEmpire.species).greetings.start;

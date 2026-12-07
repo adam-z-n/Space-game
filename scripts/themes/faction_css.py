@@ -108,6 +108,7 @@ TEMPLATE = """
 :root[data-faction="{name}"] .topbar .title small {{ color: {subtitle}; }}
 :root[data-faction="{name}"] button,
 :root[data-faction="{name}"] select,
+:root[data-faction="{name}"] input,
 :root[data-faction="{name}"] .resources .chip {{ background: {btn_bg}; color: {btn_fg}; border: {btn_border}; border-radius: {btn_radius};
   box-shadow: {btn_shadow}; clip-path: {btn_clip}; font-family: {btn_font}; text-shadow: none; }}
 :root[data-faction="{name}"] button.on {{ background: {primary_bg}; color: {primary_fg}; box-shadow: none; }}
@@ -125,6 +126,8 @@ TEMPLATE = """
 :root[data-faction="{name}"] .bar {{ background: #0006; border: 1px solid {line}; border-radius: 0; }}
 :root[data-faction="{name}"] .bar-fill {{ background: {fill}; box-shadow: none; border-radius: 0; }}
 :root[data-faction="{name}"] .empire-card {{ background: {sheet_bg}; color: {sheet_fg}; }}
+:root[data-faction="{name}"] input {{ color: {sheet_fg}; }}
+:root[data-faction="{name}"] .designer-preview {{ background: radial-gradient(circle, color-mix(in srgb, {accent} 16%, transparent) 0%, transparent 70%); }}
 :root[data-faction="{name}"] .lane {{ stroke: {lane}; stroke-opacity: {lane_op}; }}
 :root[data-faction="{name}"] .star-label {{ fill: {label}; font-family: {label_font}; text-transform: uppercase; letter-spacing: 0.08em; }}
 :root[data-faction="{name}"] .star-label.own {{ fill: {label_own}; }}

@@ -76,7 +76,12 @@ state, all changes through commands); the rules data lives in `content/default/p
   Faction screens: faction `ui` {style, palette, header}; `applyFactionLook` in `main.ts` sets the palette as CSS
   variables (`--c1..--c3` LCARS, `--ph` Star Wars screen colour, and text/muted/accent/warn for custom styles) and
   `data-faction` for the six custom styles (CSS generated into `src/web/factions.css` by
-  `scripts/themes/faction_css.py`); map looks per style in `LOOKS` in `map.ts`.
+  `scripts/themes/faction_css.py`); map looks per style in `LOOKS` in `map.ts`. Faction `names` (techs, parts,
+  buildings, schools, outposts) are applied by `factionPack(pack, species)` (`src/content/themes.ts`), which
+  `main.ts` uses for the game it starts or loads (`basePack` is the theme's). build.py derives them: hull names and
+  the theme's `hullWords` swapped for the faction's classes, hull techs named after them, then the faction's own
+  `swaps` and `rename`. Keep theme-level names neutral; put branded names on the factions that own them. Fixed text
+  uses `{frigates}`, `{part:bomb_bay}` placeholders via `say()` (`useFactionWords`).
 - **Next ideas** (`docs/ROADMAP.md`): diplomacy, espionage, trade, pass-and-play multiplayer; combat terrain,
   ambush, admirals, boarding.
 

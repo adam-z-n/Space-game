@@ -626,6 +626,8 @@ const ArtElement = z.object({
 export const ShipArt = z.object({ center: z.array(ArtElement), half: z.array(ArtElement).default([]) });
 export type ShipArtData = z.infer<typeof ShipArt>;
 
+const FactionNames = z.record(z.string(), z.object({ name: z.string().min(1), description: z.string().min(1).optional() }));
+
 /**
  * One species' own flavour in a theme: its homeworld, ship class names and sprites, design and officer names, ranks,
  * leader title and greetings. Names and art only; the rules never read it except to name things.
@@ -659,6 +661,20 @@ export const Faction = z.object({
       palette: z.partialRecord(z.enum(["c1", "c2", "c3", "ph", "text", "muted", "accent", "warn"]), color).default({}),
       header: z.string().min(1).optional(),
     })
+    .prefault({}),
+  /**
+   * The faction's own names for techs, parts, buildings, research schools and outposts (and their descriptions),
+   * shown when you play it: its own ship classes, weapons and institutions. Names only.
+   */
+  names: z
+    .object({
+      techs: FactionNames,
+      components: FactionNames,
+      buildings: FactionNames,
+      researchSchools: FactionNames,
+      outposts: FactionNames,
+    })
+    .partial()
     .prefault({}),
   /** Lines in the faction's voice for the first turn, and for winning and losing. */
   greetings: z.object({ start: z.string().optional(), victory: z.string().optional(), defeat: z.string().optional() }).default({}),
@@ -1034,7 +1050,18 @@ export function loadContentPack(raw: unknown): ContentPack {
 }
 
 /** Problems with a pack's factions: unknown ids, bad sprites, the wrong number of rank names. */
-export function factionIssues(pack: { factions: Record<string, FactionData>; species: { id: string }[]; hulls: { id: string }[]; startingDesigns: { id: string }[]; aiDesignNames: Record<string, string>; combat: { command: { officerRanks: unknown[] } } }): string[] {
+export function factionIssues(pack: {
+  factions: Record<string, FactionData>;
+  species: { id: string }[];
+  hulls: { id: string }[];
+  startingDesigns: { id: string }[];
+  aiDesignNames: Record<string, string>;
+  combat: { command: { officerRanks: unknown[] } };
+  techs: { id: string }[];
+  components: { id: string }[];
+  buildings: { id: string }[];
+  researchSchools: { id: string }[];
+}): string[] {
   const out: string[] = [];
   const species = new Set(pack.species.map((s) => s.id));
   const hulls = new Set(pack.hulls.map((h) => h.id));
@@ -1045,6 +1072,10 @@ export function factionIssues(pack: { factions: Record<string, FactionData>; spe
     for (const hull of [...Object.keys(f.hulls), ...Object.keys(f.sprites), ...Object.keys(f.art)]) if (!hulls.has(hull)) out.push(`${id}: unknown hull "${hull}"`);
     for (const d of Object.keys(f.startingDesigns)) if (!designs.has(d)) out.push(`${id}: unknown starting design "${d}"`);
     for (const line of Object.keys(f.aiDesignNames)) if (!(line in pack.aiDesignNames)) out.push(`${id}: unknown AI design line "${line}"`);
+    const known = { techs: pack.techs, components: pack.components, buildings: pack.buildings, researchSchools: pack.researchSchools, outposts: ["combat", "mining", "depot"].map((k) => ({ id: k })) };
+    for (const [list, entries] of Object.entries(f.names) as [keyof typeof known, Record<string, unknown>][]) {
+      for (const key of Object.keys(entries ?? {})) if (!known[list].some((x) => x.id === key)) out.push(`${id}: names.${list}.${key}: no such id`);
+    }
     if (f.officerRanks && f.officerRanks.length !== pack.combat.command.officerRanks.length) out.push(`${id}: needs ${pack.combat.command.officerRanks.length} officer ranks`);
     if (f.homeworld) {
       if (homes.has(f.homeworld.system)) out.push(`${id}: homeworld system "${f.homeworld.system}" used twice`);

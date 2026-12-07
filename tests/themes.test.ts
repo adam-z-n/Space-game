@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { Game, type ContentPack, type GameSettings } from "../src/core";
 import { defaultPack } from "../src/content/defaultPack";
-import { themedPack, themes } from "../src/content/themes";
+import { factionPack, themedPack, themes } from "../src/content/themes";
 import { loadSkin } from "../src/content/skin";
 import trekRaw from "../content/themes/trek.json";
 
@@ -125,6 +125,38 @@ describe("factions", () => {
     expect(Object.values(themedPack("classic").factions).every((f) => !f.ui.style && !f.ui.header)).toBe(true);
   });
 
+  it("a faction's names never mention another faction's ship classes or branded items", () => {
+    // Branded words and the factions that own them.
+    const owners: Record<string, Record<string, string[]>> = {
+      trek: { Starfleet: ["terran"], Daystrom: ["terran"], Peregrine: ["terran"], Phaser: ["terran", "aviari", "psyrrh"] },
+      starwars: { TIE: ["terran"], Imperial: ["terran"], Stormtrooper: ["terran"], "Base Delta": ["terran"], Kuat: ["terran", "saurak"], Kaminoan: ["saurak"], Beskar: ["felari"], Bothan: ["lithari"], "Banking Clan": ["mekkan"], "X-wing": ["lithari"] },
+    };
+    for (const id of ["trek", "starwars"]) {
+      const base = themedPack(id);
+      for (const s of base.species) {
+        const pack = factionPack(base, s.id);
+        const own = pack.factions[s.id]!.hulls;
+        const foreign = new Set<string>();
+        for (const other of base.species) for (const [hull, name] of Object.entries(base.factions[other.id]!.hulls)) if (name !== own[hull]) foreign.add(name);
+        for (const hull of base.hulls) if (hull.name !== own[hull.id]) foreign.add(hull.name);
+        for (const name of [...foreign]) if (Object.values(own).some((mine) => mine.includes(name))) foreign.delete(name);
+        const texts = [...pack.techs, ...pack.components, ...pack.buildings, ...pack.researchSchools, ...(["combat", "mining", "depot"] as const).map((k) => pack.outposts[k])].flatMap((x) => [x.name, (x as { description?: string }).description ?? ""]);
+        for (const text of texts) {
+          for (const name of foreign) expect(text.includes(name), `${id} ${s.id}: "${text}" mentions ${name}`).toBe(false);
+          for (const [word, allowed] of Object.entries(owners[id]!)) {
+            if (!allowed.includes(s.id)) expect(text.includes(word), `${id} ${s.id}: "${text}" mentions ${word}`).toBe(false);
+          }
+        }
+      }
+    }
+  });
+
+  it("faction names change no rules", () => {
+    const base = themedPack("trek");
+    const strip = (p: ContentPack) => JSON.stringify([p.techs, p.components, p.buildings].map((list) => list.map((x) => ({ ...x, name: "", description: "" }))));
+    for (const s of base.species) expect(strip(factionPack(base, s.id))).toBe(strip(base));
+  });
+
   it("Star Trek and Star Wars factions draw every class as vector art", () => {
     for (const id of ["trek", "starwars"]) {
       const pack = themedPack(id);
@@ -149,4 +181,15 @@ describe("factions", () => {
     }
   });
 
+});
+
+describe("faction words in fixed text", () => {
+  it("names your own ship classes and parts", async () => {
+    const { say, useFactionWords } = await import("../src/web/words");
+    useFactionWords(classic);
+    expect(say("{transports} carry troops. Two {frigates}, {parts:bomb_bay}.")).toBe("Freighters carry troops. Two destroyers, Orbital Bomb Bays.");
+    const trek = themedPack("trek");
+    useFactionWords(factionPack(trek, "mekkan"), "mekkan");
+    expect(say("Two {frigates} and a {cruiser}.")).toBe("Two Borg Spheres and a Borg Diamond.");
+  });
 });

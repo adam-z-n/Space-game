@@ -204,7 +204,7 @@
       },
       "carrier_doctrine": {
         "name": "Fighter Wings",
-        "description": "Attack fighters and Peregrine squadrons."
+        "description": "Attack fighters and strike fighter squadrons."
       },
       "artificial_intelligence": {
         "name": "Positronics",
@@ -243,7 +243,7 @@
         "description": "Jamming and sensor ghosts to make your fleets hard to hit and hard to read."
       },
       "supply_chain": {
-        "name": "Starfleet Logistics",
+        "name": "Fleet Logistics",
         "description": "Supply ships, forward bases and mobile repair docks."
       },
       "mining": {
@@ -518,7 +518,7 @@
         "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Cruiser or larger."
       },
       "drone_bay": {
-        "name": "Peregrine Fighter Bay",
+        "name": "Strike Fighter Bay",
         "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Explorer or larger."
       },
       "point_defense": {
@@ -664,7 +664,7 @@
         "description": "+25% industry here."
       },
       "neural_institute": {
-        "name": "Daystrom Institute",
+        "name": "Science Institute",
         "description": "+25% research here."
       },
       "warp_gate": {
@@ -870,8 +870,8 @@
         "description": "Every hangar launches one more craft."
       },
       "strike_drones": {
-        "name": "Peregrine Fighters",
-        "description": "Unlocks the Peregrine Fighter Bay for explorers and larger."
+        "name": "Strike Fighters",
+        "description": "Unlocks the Strike Fighter Bay for explorers and larger."
       },
       "research_methods": {
         "name": "Research Methods",
@@ -883,7 +883,7 @@
       },
       "neural_networks": {
         "name": "Bio-Neural Gel Packs",
-        "description": "+15% research. Unlocks Daystrom Institutes."
+        "description": "+15% research. Unlocks Science Institutes."
       },
       "planetary_databanks": {
         "name": "Memory Alpha",
@@ -1274,7 +1274,7 @@
         "description": "+4 points for every naval command."
       },
       "officer_academy": {
-        "name": "Starfleet Academy",
+        "name": "Officer Academy",
         "description": "+1 officer for every naval command: one more fleet each."
       },
       "command_ship_analysis": {
@@ -1286,7 +1286,7 @@
         "description": "Fleets can change course in flight and take any order anywhere."
       },
       "fleet_admiralty": {
-        "name": "Starfleet Command",
+        "name": "Fleet Admiralty",
         "description": "+8 points for every naval command."
       },
       "combined_fleet_doctrine": {
@@ -1517,7 +1517,7 @@
     "guard": "# Escort",
     "siege": "Bombardment Ship Mk #",
     "blight": "Biogenic Ship Mk #",
-    "shade": "Bird-of-Prey Mk #",
+    "shade": "Cloaked Raider Mk #",
     "cracker": "Trilithium Ship Mk #"
   },
   "terms": {
@@ -2446,6 +2446,48 @@
             }
           ]
         }
+      },
+      "names": {
+        "techs": {
+          "strike_drones": {
+            "name": "Peregrine Fighters",
+            "description": "Unlocks the Peregrine Fighter Bay for explorers and larger."
+          },
+          "neural_networks": {
+            "name": "Bio-Neural Gel Packs",
+            "description": "+15% research. Unlocks Daystrom Institutes."
+          },
+          "officer_academy": {
+            "name": "Starfleet Academy",
+            "description": "+1 officer for every naval command: one more fleet each."
+          },
+          "fleet_admiralty": {
+            "name": "Starfleet Command",
+            "description": "+8 points for every naval command."
+          }
+        },
+        "components": {
+          "drone_bay": {
+            "name": "Peregrine Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Explorer or larger."
+          }
+        },
+        "buildings": {
+          "neural_institute": {
+            "name": "Daystrom Institute",
+            "description": "+25% research here."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Fighter Wings",
+            "description": "Attack fighters and Peregrine fighter squadrons."
+          },
+          "supply_chain": {
+            "name": "Starfleet Logistics",
+            "description": "Supply ships, forward bases and mobile repair docks."
+          }
+        }
       }
     },
     "saurak": {
@@ -2912,6 +2954,176 @@
             }
           ]
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Jem'Hadar Battle Cruisers",
+            "description": "Unlocks the Jem'Hadar Battle Cruiser hull."
+          },
+          "capital_ships": {
+            "name": "Jem'Hadar Battleships",
+            "description": "Unlocks the Jem'Hadar Battleship hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Dominion Dreadnoughts",
+            "description": "Unlocks the Dominion Dreadnought hull."
+          },
+          "microfabrication": {
+            "name": "Isolinear Microfabrication",
+            "description": "+1 slot on Jem'Hadar Battle Cruisers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Attack Fighters",
+            "description": "Unlocks the Attack Fighter Bay for Jem'Hadar Battle Cruisers and larger."
+          },
+          "strike_drones": {
+            "name": "Jem'Hadar Fighters",
+            "description": "Unlocks the Jem'Hadar Fighter Bay for Jem'Hadar Battleships and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Fleet Command Uplink for Jem'Hadar Battleships and Dominion Dreadnoughts."
+          },
+          "point_defense": {
+            "name": "Point-Defense Polarons",
+            "description": "Unlocks Point-Defense Polarons against missiles and fighters."
+          },
+          "heavy_lasers": {
+            "name": "Polaron Arrays",
+            "description": "Unlocks the Polaron Array."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Torpedoes for Jem'Hadar Battle Cruisers and larger."
+          },
+          "bioweapons": {
+            "name": "Biogenic Weapons",
+            "description": "Unlocks the Biogenic Weapon for Jem'Hadar Battle Cruisers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Weapons",
+            "description": "Unlocks the Trilithium Device: a Dominion Dreadnought weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "flak_batteries": {
+            "name": "Spread Polarons",
+            "description": "Unlocks the Spread Polarons: a short-range gun that doubles as point defense."
+          },
+          "singularity_charges": {
+            "name": "Isolytic Weapons",
+            "description": "Unlocks the Isolytic Burst for Jem'Hadar Battleships and larger: a hit strikes every ship in the target's fleet."
+          },
+          "particle_beams": {
+            "name": "Heavy Polarons",
+            "description": "Unlocks the Heavy Polaron Array."
+          },
+          "phase_cannons": {
+            "name": "Pulse Polarons",
+            "description": "Unlocks the Pulse Polaron Cannon. +10% weapon damage."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Polaron Lance",
+            "description": "Unlocks the Spinal Polaron Lance for Jem'Hadar Battleships and larger."
+          },
+          "planetary_defense": {
+            "name": "Planetary Defense",
+            "description": "+15% colony defenses. Unlocks Polaron Emplacements."
+          },
+          "powered_armor": {
+            "name": "Polaron Rifles",
+            "description": "+35% troop strength."
+          },
+          "officer_academy": {
+            "name": "Vorta Training",
+            "description": "+1 officer for every naval command: one more fleet each."
+          },
+          "fleet_admiralty": {
+            "name": "Vorta Command",
+            "description": "+8 points for every naval command."
+          }
+        },
+        "components": {
+          "laser": {
+            "name": "Polaron Bank",
+            "description": "3 damage, 75% accuracy, medium range."
+          },
+          "heavy_laser": {
+            "name": "Polaron Array",
+            "description": "6 damage, 75% accuracy, medium range."
+          },
+          "fighter_bay": {
+            "name": "Attack Fighter Bay",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Jem'Hadar Battle Cruiser or larger."
+          },
+          "drone_bay": {
+            "name": "Jem'Hadar Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Jem'Hadar Battleship or larger."
+          },
+          "point_defense": {
+            "name": "Point-Defense Polarons",
+            "description": "Each mount gives a 15% chance to shoot down every missile or fighter aimed at its fleet (up to 60%)."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Torpedoes",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Jem'Hadar Battle Cruiser or larger."
+          },
+          "plague_bomb": {
+            "name": "Biogenic Weapon",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a bomb bay does. A colony it wipes out leaves its planet blighted for 100 turns. Jem'Hadar Battle Cruiser or larger."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Device",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Dominion Dreadnoughts only."
+          },
+          "flak_battery": {
+            "name": "Spread Polarons",
+            "description": "2 damage, 70% accuracy, short range; also counts as 2 point defense mounts against missiles and fighters."
+          },
+          "singularity_charge": {
+            "name": "Isolytic Burst",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Jem'Hadar Battleship or larger."
+          },
+          "command_network": {
+            "name": "Fleet Command Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Jem'Hadar Battleship or larger."
+          },
+          "particle_beam": {
+            "name": "Heavy Polaron Array",
+            "description": "14 damage, 80% accuracy, medium range."
+          },
+          "phase_cannon": {
+            "name": "Pulse Polaron Cannon",
+            "description": "20 damage, 80% accuracy, medium range."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Polaron Lance",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Jem'Hadar Battleship or larger."
+          }
+        },
+        "buildings": {
+          "neural_institute": {
+            "name": "Founders' Archive",
+            "description": "+25% research here."
+          },
+          "ground_battery": {
+            "name": "Polaron Emplacement",
+            "description": "Surface guns: 20 hp, one 7-damage gun."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Fighter Wings",
+            "description": "Attack fighters and Jem'Hadar fighter squadrons."
+          },
+          "beams": {
+            "name": "Polarons",
+            "description": "Accurate medium-range energy weapons."
+          },
+          "kinetics": {
+            "name": "Disruptors",
+            "description": "Short-range, shield-piercing guns and the spinal polaron lance."
+          }
+        }
       }
     },
     "felari": {
@@ -3360,6 +3572,184 @@
               }
             }
           ]
+        }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Mogai Warbirds",
+            "description": "Unlocks the Mogai Warbird hull."
+          },
+          "capital_ships": {
+            "name": "D'deridex Warbirds",
+            "description": "Unlocks the D'deridex Warbird hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Scimitars",
+            "description": "Unlocks the Scimitar hull."
+          },
+          "microfabrication": {
+            "name": "Isolinear Microfabrication",
+            "description": "+1 slot on Mogai Warbirds and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Attack Fighters",
+            "description": "Unlocks the Attack Fighter Bay for Mogai Warbirds and larger."
+          },
+          "strike_drones": {
+            "name": "Strike Fighters",
+            "description": "Unlocks the Strike Fighter Bay for D'deridex Warbirds and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Fleet Command Uplink for D'deridex Warbirds and Scimitars."
+          },
+          "point_defense": {
+            "name": "Point-Defense Disruptors",
+            "description": "Unlocks Point-Defense Disruptors against missiles and fighters."
+          },
+          "heavy_lasers": {
+            "name": "Disruptor Arrays",
+            "description": "Unlocks the Disruptor Array."
+          },
+          "guided_torpedoes": {
+            "name": "Photon Torpedoes",
+            "description": "Unlocks the Plasma Torpedo."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Torpedoes for Mogai Warbirds and larger."
+          },
+          "bioweapons": {
+            "name": "Biogenic Weapons",
+            "description": "Unlocks the Biogenic Weapon for Mogai Warbirds and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Weapons",
+            "description": "Unlocks the Trilithium Device: a Scimitar weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "flak_batteries": {
+            "name": "Spread Disruptors",
+            "description": "Unlocks the Spread Disruptors: a short-range gun that doubles as point defense."
+          },
+          "singularity_charges": {
+            "name": "Isolytic Weapons",
+            "description": "Unlocks the Isolytic Burst for D'deridex Warbirds and larger: a hit strikes every ship in the target's fleet."
+          },
+          "particle_beams": {
+            "name": "Advanced Disruptors",
+            "description": "Unlocks the Advanced Disruptor Array."
+          },
+          "phase_cannons": {
+            "name": "Pulse Disruptors",
+            "description": "Unlocks the Pulse Disruptor Cannon. +10% weapon damage."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Disruptor Lance",
+            "description": "Unlocks the Spinal Disruptor Lance for D'deridex Warbirds and larger."
+          },
+          "planetary_defense": {
+            "name": "Planetary Defense",
+            "description": "+15% colony defenses. Unlocks Disruptor Emplacements."
+          },
+          "powered_armor": {
+            "name": "Disruptor Rifles",
+            "description": "+35% troop strength."
+          },
+          "officer_academy": {
+            "name": "Imperial Fleet Academy",
+            "description": "+1 officer for every naval command: one more fleet each."
+          },
+          "fleet_admiralty": {
+            "name": "Imperial Fleet Command",
+            "description": "+8 points for every naval command."
+          }
+        },
+        "components": {
+          "laser": {
+            "name": "Disruptor Bank",
+            "description": "3 damage, 75% accuracy, medium range."
+          },
+          "heavy_laser": {
+            "name": "Disruptor Array",
+            "description": "6 damage, 75% accuracy, medium range."
+          },
+          "torpedo": {
+            "name": "Plasma Torpedo",
+            "description": "12 damage, 50% accuracy, long range. Missile: point defense can shoot it down. 3 salvos, then it must rearm at a colony or depot."
+          },
+          "fighter_bay": {
+            "name": "Attack Fighter Bay",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Mogai Warbird or larger."
+          },
+          "drone_bay": {
+            "name": "Strike Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. D'deridex Warbird or larger."
+          },
+          "point_defense": {
+            "name": "Point-Defense Disruptors",
+            "description": "Each mount gives a 15% chance to shoot down every missile or fighter aimed at its fleet (up to 60%)."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Torpedoes",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Mogai Warbird or larger."
+          },
+          "plague_bomb": {
+            "name": "Biogenic Weapon",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a bomb bay does. A colony it wipes out leaves its planet blighted for 100 turns. Mogai Warbird or larger."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Device",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Scimitars only."
+          },
+          "flak_battery": {
+            "name": "Spread Disruptors",
+            "description": "2 damage, 70% accuracy, short range; also counts as 2 point defense mounts against missiles and fighters."
+          },
+          "singularity_charge": {
+            "name": "Isolytic Burst",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; D'deridex Warbird or larger."
+          },
+          "command_network": {
+            "name": "Fleet Command Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. D'deridex Warbird or larger."
+          },
+          "particle_beam": {
+            "name": "Advanced Disruptor Array",
+            "description": "14 damage, 80% accuracy, medium range."
+          },
+          "phase_cannon": {
+            "name": "Pulse Disruptor Cannon",
+            "description": "20 damage, 80% accuracy, medium range."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Disruptor Lance",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. D'deridex Warbird or larger."
+          }
+        },
+        "buildings": {
+          "neural_institute": {
+            "name": "Tal Shiar Institute",
+            "description": "+25% research here."
+          },
+          "ground_battery": {
+            "name": "Disruptor Emplacement",
+            "description": "Surface guns: 20 hp, one 7-damage gun."
+          }
+        },
+        "researchSchools": {
+          "beams": {
+            "name": "Disruptors",
+            "description": "Accurate medium-range energy weapons."
+          },
+          "missiles": {
+            "name": "Torpedoes",
+            "description": "Long-range plasma, quantum and transphasic torpedoes."
+          },
+          "kinetics": {
+            "name": "Disruptors",
+            "description": "Short-range, shield-piercing guns and the spinal disruptor lance."
+          }
         }
       }
     },
@@ -3817,6 +4207,176 @@
               }
             }
           ]
+        }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Galor Cruisers",
+            "description": "Unlocks the Galor Cruiser hull."
+          },
+          "capital_ships": {
+            "name": "Keldon Battleships",
+            "description": "Unlocks the Keldon Battleship hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Hutet Dreadnoughts",
+            "description": "Unlocks the Hutet Dreadnought hull."
+          },
+          "microfabrication": {
+            "name": "Isolinear Microfabrication",
+            "description": "+1 slot on Galor Cruisers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Attack Fighters",
+            "description": "Unlocks the Attack Fighter Bay for Galor Cruisers and larger."
+          },
+          "strike_drones": {
+            "name": "Hideki Fighters",
+            "description": "Unlocks the Hideki Fighter Bay for Keldon Battleships and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Fleet Command Uplink for Keldon Battleships and Hutet Dreadnoughts."
+          },
+          "point_defense": {
+            "name": "Point-Defense Disruptors",
+            "description": "Unlocks Point-Defense Disruptors against missiles and fighters."
+          },
+          "heavy_lasers": {
+            "name": "Disruptor Arrays",
+            "description": "Unlocks the Disruptor Array."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Torpedoes for Galor Cruisers and larger."
+          },
+          "bioweapons": {
+            "name": "Biogenic Weapons",
+            "description": "Unlocks the Biogenic Weapon for Galor Cruisers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Weapons",
+            "description": "Unlocks the Trilithium Device: a Hutet Dreadnought weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "flak_batteries": {
+            "name": "Spread Disruptors",
+            "description": "Unlocks the Spread Disruptors: a short-range gun that doubles as point defense."
+          },
+          "singularity_charges": {
+            "name": "Isolytic Weapons",
+            "description": "Unlocks the Isolytic Burst for Keldon Battleships and larger: a hit strikes every ship in the target's fleet."
+          },
+          "particle_beams": {
+            "name": "Spiral-Wave Disruptors",
+            "description": "Unlocks the Spiral-Wave Disruptor Array."
+          },
+          "phase_cannons": {
+            "name": "Pulse Disruptors",
+            "description": "Unlocks the Pulse Disruptor Cannon. +10% weapon damage."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Disruptor Lance",
+            "description": "Unlocks the Spinal Disruptor Lance for Keldon Battleships and larger."
+          },
+          "planetary_defense": {
+            "name": "Planetary Defense",
+            "description": "+15% colony defenses. Unlocks Disruptor Emplacements."
+          },
+          "powered_armor": {
+            "name": "Disruptor Rifles",
+            "description": "+35% troop strength."
+          },
+          "officer_academy": {
+            "name": "War College",
+            "description": "+1 officer for every naval command: one more fleet each."
+          },
+          "fleet_admiralty": {
+            "name": "Central Command",
+            "description": "+8 points for every naval command."
+          }
+        },
+        "components": {
+          "laser": {
+            "name": "Disruptor Bank",
+            "description": "3 damage, 75% accuracy, medium range."
+          },
+          "heavy_laser": {
+            "name": "Disruptor Array",
+            "description": "6 damage, 75% accuracy, medium range."
+          },
+          "fighter_bay": {
+            "name": "Attack Fighter Bay",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Galor Cruiser or larger."
+          },
+          "drone_bay": {
+            "name": "Hideki Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Keldon Battleship or larger."
+          },
+          "point_defense": {
+            "name": "Point-Defense Disruptors",
+            "description": "Each mount gives a 15% chance to shoot down every missile or fighter aimed at its fleet (up to 60%)."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Torpedoes",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Galor Cruiser or larger."
+          },
+          "plague_bomb": {
+            "name": "Biogenic Weapon",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a bomb bay does. A colony it wipes out leaves its planet blighted for 100 turns. Galor Cruiser or larger."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Device",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Hutet Dreadnoughts only."
+          },
+          "flak_battery": {
+            "name": "Spread Disruptors",
+            "description": "2 damage, 70% accuracy, short range; also counts as 2 point defense mounts against missiles and fighters."
+          },
+          "singularity_charge": {
+            "name": "Isolytic Burst",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Keldon Battleship or larger."
+          },
+          "command_network": {
+            "name": "Fleet Command Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Keldon Battleship or larger."
+          },
+          "particle_beam": {
+            "name": "Spiral-Wave Disruptor Array",
+            "description": "14 damage, 80% accuracy, medium range."
+          },
+          "phase_cannon": {
+            "name": "Pulse Disruptor Cannon",
+            "description": "20 damage, 80% accuracy, medium range."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Disruptor Lance",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Keldon Battleship or larger."
+          }
+        },
+        "buildings": {
+          "neural_institute": {
+            "name": "Obsidian Order Archive",
+            "description": "+25% research here."
+          },
+          "ground_battery": {
+            "name": "Disruptor Emplacement",
+            "description": "Surface guns: 20 hp, one 7-damage gun."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Fighter Wings",
+            "description": "Attack fighters and Hideki fighter squadrons."
+          },
+          "beams": {
+            "name": "Disruptors",
+            "description": "Accurate medium-range energy weapons."
+          },
+          "kinetics": {
+            "name": "Disruptors",
+            "description": "Short-range, shield-piercing guns and the spinal disruptor lance."
+          }
         }
       }
     },
@@ -4423,6 +4983,176 @@
             }
           ]
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "K't'inga Cruisers",
+            "description": "Unlocks the K't'inga Cruiser hull."
+          },
+          "capital_ships": {
+            "name": "Vor'cha Attack Cruisers",
+            "description": "Unlocks the Vor'cha Attack Cruiser hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Negh'Var Warships",
+            "description": "Unlocks the Negh'Var Warship hull."
+          },
+          "microfabrication": {
+            "name": "Isolinear Microfabrication",
+            "description": "+1 slot on K't'inga Cruisers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Attack Fighters",
+            "description": "Unlocks the Attack Fighter Bay for K't'inga Cruisers and larger."
+          },
+          "strike_drones": {
+            "name": "Raptor Fighters",
+            "description": "Unlocks the Raptor Fighter Bay for Vor'cha Attack Cruisers and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Fleet Command Uplink for Vor'cha Attack Cruisers and Negh'Var Warships."
+          },
+          "point_defense": {
+            "name": "Point-Defense Disruptors",
+            "description": "Unlocks Point-Defense Disruptors against missiles and fighters."
+          },
+          "heavy_lasers": {
+            "name": "Disruptor Arrays",
+            "description": "Unlocks the Disruptor Array."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Torpedoes for K't'inga Cruisers and larger."
+          },
+          "bioweapons": {
+            "name": "Biogenic Weapons",
+            "description": "Unlocks the Biogenic Weapon for K't'inga Cruisers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Weapons",
+            "description": "Unlocks the Trilithium Device: a Negh'Var Warship weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "flak_batteries": {
+            "name": "Spread Disruptors",
+            "description": "Unlocks the Spread Disruptors: a short-range gun that doubles as point defense."
+          },
+          "singularity_charges": {
+            "name": "Isolytic Weapons",
+            "description": "Unlocks the Isolytic Burst for Vor'cha Attack Cruisers and larger: a hit strikes every ship in the target's fleet."
+          },
+          "particle_beams": {
+            "name": "Advanced Disruptors",
+            "description": "Unlocks the Advanced Disruptor Array."
+          },
+          "phase_cannons": {
+            "name": "Pulse Disruptors",
+            "description": "Unlocks the Pulse Disruptor Cannon. +10% weapon damage."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Disruptor Lance",
+            "description": "Unlocks the Spinal Disruptor Lance for Vor'cha Attack Cruisers and larger."
+          },
+          "planetary_defense": {
+            "name": "Planetary Defense",
+            "description": "+15% colony defenses. Unlocks Disruptor Emplacements."
+          },
+          "powered_armor": {
+            "name": "Disruptor Rifles",
+            "description": "+35% troop strength."
+          },
+          "officer_academy": {
+            "name": "Warrior Academy",
+            "description": "+1 officer for every naval command: one more fleet each."
+          },
+          "fleet_admiralty": {
+            "name": "Klingon High Command",
+            "description": "+8 points for every naval command."
+          }
+        },
+        "components": {
+          "laser": {
+            "name": "Disruptor Bank",
+            "description": "3 damage, 75% accuracy, medium range."
+          },
+          "heavy_laser": {
+            "name": "Disruptor Array",
+            "description": "6 damage, 75% accuracy, medium range."
+          },
+          "fighter_bay": {
+            "name": "Attack Fighter Bay",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. K't'inga Cruiser or larger."
+          },
+          "drone_bay": {
+            "name": "Raptor Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Vor'cha Attack Cruiser or larger."
+          },
+          "point_defense": {
+            "name": "Point-Defense Disruptors",
+            "description": "Each mount gives a 15% chance to shoot down every missile or fighter aimed at its fleet (up to 60%)."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Torpedoes",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. K't'inga Cruiser or larger."
+          },
+          "plague_bomb": {
+            "name": "Biogenic Weapon",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a bomb bay does. A colony it wipes out leaves its planet blighted for 100 turns. K't'inga Cruiser or larger."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Device",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Negh'Var Warships only."
+          },
+          "flak_battery": {
+            "name": "Spread Disruptors",
+            "description": "2 damage, 70% accuracy, short range; also counts as 2 point defense mounts against missiles and fighters."
+          },
+          "singularity_charge": {
+            "name": "Isolytic Burst",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Vor'cha Attack Cruiser or larger."
+          },
+          "command_network": {
+            "name": "Fleet Command Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Vor'cha Attack Cruiser or larger."
+          },
+          "particle_beam": {
+            "name": "Advanced Disruptor Array",
+            "description": "14 damage, 80% accuracy, medium range."
+          },
+          "phase_cannon": {
+            "name": "Pulse Disruptor Cannon",
+            "description": "20 damage, 80% accuracy, medium range."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Disruptor Lance",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Vor'cha Attack Cruiser or larger."
+          }
+        },
+        "buildings": {
+          "neural_institute": {
+            "name": "Imperial Science Institute",
+            "description": "+25% research here."
+          },
+          "ground_battery": {
+            "name": "Disruptor Emplacement",
+            "description": "Surface guns: 20 hp, one 7-damage gun."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Fighter Wings",
+            "description": "Attack fighters and Raptor fighter squadrons."
+          },
+          "beams": {
+            "name": "Disruptors",
+            "description": "Accurate medium-range energy weapons."
+          },
+          "kinetics": {
+            "name": "Disruptors",
+            "description": "Short-range, shield-piercing guns and the spinal disruptor lance."
+          }
+        }
       }
     },
     "aviari": {
@@ -4803,6 +5533,106 @@
               }
             }
           ]
+        }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "D'Kora Marauders",
+            "description": "Unlocks the D'Kora Marauder hull."
+          },
+          "capital_ships": {
+            "name": "Marauder Flagships",
+            "description": "Unlocks the Marauder Flagship hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Nagus Flagships",
+            "description": "Unlocks the Nagus Flagship hull."
+          },
+          "microfabrication": {
+            "name": "Isolinear Microfabrication",
+            "description": "+1 slot on D'Kora Marauders and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Attack Fighters",
+            "description": "Unlocks the Attack Fighter Bay for D'Kora Marauders and larger."
+          },
+          "strike_drones": {
+            "name": "Strike Fighters",
+            "description": "Unlocks the Strike Fighter Bay for Marauder Flagships and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Fleet Command Uplink for Marauder Flagships and Nagus Flagships."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Torpedoes for D'Kora Marauders and larger."
+          },
+          "bioweapons": {
+            "name": "Biogenic Weapons",
+            "description": "Unlocks the Biogenic Weapon for D'Kora Marauders and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Weapons",
+            "description": "Unlocks the Trilithium Device: a Nagus Flagship weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "singularity_charges": {
+            "name": "Isolytic Weapons",
+            "description": "Unlocks the Isolytic Burst for Marauder Flagships and larger: a hit strikes every ship in the target's fleet."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Phaser Lance",
+            "description": "Unlocks the Spinal Phaser Lance for Marauder Flagships and larger."
+          },
+          "officer_academy": {
+            "name": "DaiMon Academy",
+            "description": "+1 officer for every naval command: one more fleet each."
+          },
+          "fleet_admiralty": {
+            "name": "Nagal Admiralty",
+            "description": "+8 points for every naval command."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "Attack Fighter Bay",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. D'Kora Marauder or larger."
+          },
+          "drone_bay": {
+            "name": "Strike Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Marauder Flagship or larger."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Torpedoes",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. D'Kora Marauder or larger."
+          },
+          "plague_bomb": {
+            "name": "Biogenic Weapon",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a bomb bay does. A colony it wipes out leaves its planet blighted for 100 turns. D'Kora Marauder or larger."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Device",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Nagus Flagships only."
+          },
+          "singularity_charge": {
+            "name": "Isolytic Burst",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Marauder Flagship or larger."
+          },
+          "command_network": {
+            "name": "Fleet Command Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Marauder Flagship or larger."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Phaser Lance",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Marauder Flagship or larger."
+          }
+        },
+        "buildings": {
+          "neural_institute": {
+            "name": "Ferengi Commerce Institute",
+            "description": "+25% research here."
+          }
         }
       }
     },
@@ -7722,6 +8552,176 @@
           ],
           "half": []
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Borg Diamonds",
+            "description": "Unlocks the Borg Diamond hull."
+          },
+          "capital_ships": {
+            "name": "Borg Cubes",
+            "description": "Unlocks the Borg Cube hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Borg Tactical Cubes",
+            "description": "Unlocks the Borg Tactical Cube hull."
+          },
+          "microfabrication": {
+            "name": "Isolinear Microfabrication",
+            "description": "+1 slot on Borg Diamonds and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Attack Fighters",
+            "description": "Unlocks the Attack Fighter Bay for Borg Diamonds and larger."
+          },
+          "strike_drones": {
+            "name": "Assimilation Drones",
+            "description": "Unlocks the Assimilation Drone Bay for Borg Cubes and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Fleet Command Uplink for Borg Cubes and Borg Tactical Cubes."
+          },
+          "point_defense": {
+            "name": "Point-Defense Cutting Beams",
+            "description": "Unlocks Point-Defense Cutting Beams against missiles and fighters."
+          },
+          "heavy_lasers": {
+            "name": "Cutting Beam Arrays",
+            "description": "Unlocks the Cutting Beam Array."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Torpedoes for Borg Diamonds and larger."
+          },
+          "bioweapons": {
+            "name": "Biogenic Weapons",
+            "description": "Unlocks the Biogenic Weapon for Borg Diamonds and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Weapons",
+            "description": "Unlocks the Trilithium Device: a Borg Tactical Cube weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "flak_batteries": {
+            "name": "Spread Cutting Beams",
+            "description": "Unlocks the Spread Cutting Beams: a short-range gun that doubles as point defense."
+          },
+          "singularity_charges": {
+            "name": "Isolytic Weapons",
+            "description": "Unlocks the Isolytic Burst for Borg Cubes and larger: a hit strikes every ship in the target's fleet."
+          },
+          "particle_beams": {
+            "name": "Heavy Cutting Beams",
+            "description": "Unlocks the Heavy Cutting Beam Array."
+          },
+          "phase_cannons": {
+            "name": "Pulse Cutting Beams",
+            "description": "Unlocks the Pulse Cutting Beam Cannon. +10% weapon damage."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Cutting Beam Lance",
+            "description": "Unlocks the Spinal Cutting Beam Lance for Borg Cubes and larger."
+          },
+          "planetary_defense": {
+            "name": "Planetary Defense",
+            "description": "+15% colony defenses. Unlocks Cutting Beam Emplacements."
+          },
+          "powered_armor": {
+            "name": "Cutting Beam Rifles",
+            "description": "+35% troop strength."
+          },
+          "officer_academy": {
+            "name": "Tactical Subroutines",
+            "description": "+1 officer for every naval command: one more fleet each."
+          },
+          "fleet_admiralty": {
+            "name": "Unimatrix Command",
+            "description": "+8 points for every naval command."
+          }
+        },
+        "components": {
+          "laser": {
+            "name": "Cutting Beam Bank",
+            "description": "3 damage, 75% accuracy, medium range."
+          },
+          "heavy_laser": {
+            "name": "Cutting Beam Array",
+            "description": "6 damage, 75% accuracy, medium range."
+          },
+          "fighter_bay": {
+            "name": "Attack Fighter Bay",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Borg Diamond or larger."
+          },
+          "drone_bay": {
+            "name": "Assimilation Drone Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Borg Cube or larger."
+          },
+          "point_defense": {
+            "name": "Point-Defense Cutting Beams",
+            "description": "Each mount gives a 15% chance to shoot down every missile or fighter aimed at its fleet (up to 60%)."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Torpedoes",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Borg Diamond or larger."
+          },
+          "plague_bomb": {
+            "name": "Biogenic Weapon",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a bomb bay does. A colony it wipes out leaves its planet blighted for 100 turns. Borg Diamond or larger."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Device",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Borg Tactical Cubes only."
+          },
+          "flak_battery": {
+            "name": "Spread Cutting Beams",
+            "description": "2 damage, 70% accuracy, short range; also counts as 2 point defense mounts against missiles and fighters."
+          },
+          "singularity_charge": {
+            "name": "Isolytic Burst",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Borg Cube or larger."
+          },
+          "command_network": {
+            "name": "Fleet Command Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Borg Cube or larger."
+          },
+          "particle_beam": {
+            "name": "Heavy Cutting Beam Array",
+            "description": "14 damage, 80% accuracy, medium range."
+          },
+          "phase_cannon": {
+            "name": "Pulse Cutting Beam Cannon",
+            "description": "20 damage, 80% accuracy, medium range."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Cutting Beam Lance",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Borg Cube or larger."
+          }
+        },
+        "buildings": {
+          "neural_institute": {
+            "name": "Assimilation Nexus",
+            "description": "+25% research here."
+          },
+          "ground_battery": {
+            "name": "Cutting Beam Emplacement",
+            "description": "Surface guns: 20 hp, one 7-damage gun."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Fighter Wings",
+            "description": "Attack fighters and drone squadrons."
+          },
+          "beams": {
+            "name": "Cutting Beams",
+            "description": "Accurate medium-range energy weapons."
+          },
+          "kinetics": {
+            "name": "Disruptors",
+            "description": "Short-range, shield-piercing guns and the spinal cutting beam lance."
+          }
+        }
       }
     },
     "psyrrh": {
@@ -8101,6 +9101,106 @@
           ],
           "half": []
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "D'Kyr Cruisers",
+            "description": "Unlocks the D'Kyr Cruiser hull."
+          },
+          "capital_ships": {
+            "name": "Vulcan Battle Cruisers",
+            "description": "Unlocks the Vulcan Battle Cruiser hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Vulcan Defense Cruisers",
+            "description": "Unlocks the Vulcan Defense Cruiser hull."
+          },
+          "microfabrication": {
+            "name": "Isolinear Microfabrication",
+            "description": "+1 slot on D'Kyr Cruisers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Attack Fighters",
+            "description": "Unlocks the Attack Fighter Bay for D'Kyr Cruisers and larger."
+          },
+          "strike_drones": {
+            "name": "Strike Fighters",
+            "description": "Unlocks the Strike Fighter Bay for Vulcan Battle Cruisers and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Fleet Command Uplink for Vulcan Battle Cruisers and Vulcan Defense Cruisers."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Torpedoes for D'Kyr Cruisers and larger."
+          },
+          "bioweapons": {
+            "name": "Biogenic Weapons",
+            "description": "Unlocks the Biogenic Weapon for D'Kyr Cruisers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Weapons",
+            "description": "Unlocks the Trilithium Device: a Vulcan Defense Cruiser weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "singularity_charges": {
+            "name": "Isolytic Weapons",
+            "description": "Unlocks the Isolytic Burst for Vulcan Battle Cruisers and larger: a hit strikes every ship in the target's fleet."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Phaser Lance",
+            "description": "Unlocks the Spinal Phaser Lance for Vulcan Battle Cruisers and larger."
+          },
+          "officer_academy": {
+            "name": "Vulcan Defense Academy",
+            "description": "+1 officer for every naval command: one more fleet each."
+          },
+          "fleet_admiralty": {
+            "name": "Vulcan High Command",
+            "description": "+8 points for every naval command."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "Attack Fighter Bay",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. D'Kyr Cruiser or larger."
+          },
+          "drone_bay": {
+            "name": "Strike Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Vulcan Battle Cruiser or larger."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Torpedoes",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. D'Kyr Cruiser or larger."
+          },
+          "plague_bomb": {
+            "name": "Biogenic Weapon",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a bomb bay does. A colony it wipes out leaves its planet blighted for 100 turns. D'Kyr Cruiser or larger."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Device",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Vulcan Defense Cruisers only."
+          },
+          "singularity_charge": {
+            "name": "Isolytic Burst",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Vulcan Battle Cruiser or larger."
+          },
+          "command_network": {
+            "name": "Fleet Command Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Vulcan Battle Cruiser or larger."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Phaser Lance",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Vulcan Battle Cruiser or larger."
+          }
+        },
+        "buildings": {
+          "neural_institute": {
+            "name": "Vulcan Science Academy",
+            "description": "+25% research here."
+          }
+        }
       }
     },
     "lithari": {
@@ -8355,6 +9455,172 @@
             }
           ],
           "half": []
+        }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Tholian Cruisers",
+            "description": "Unlocks the Tholian Cruiser hull."
+          },
+          "capital_ships": {
+            "name": "Tholian Tower Ships",
+            "description": "Unlocks the Tholian Tower Ship hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Tholian Dreadnoughts",
+            "description": "Unlocks the Tholian Dreadnought hull."
+          },
+          "microfabrication": {
+            "name": "Isolinear Microfabrication",
+            "description": "+1 slot on Tholian Cruisers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Attack Fighters",
+            "description": "Unlocks the Attack Fighter Bay for Tholian Cruisers and larger."
+          },
+          "strike_drones": {
+            "name": "Strike Fighters",
+            "description": "Unlocks the Strike Fighter Bay for Tholian Tower Ships and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Fleet Command Uplink for Tholian Tower Ships and Tholian Dreadnoughts."
+          },
+          "point_defense": {
+            "name": "Point-Defense Tholian Beams",
+            "description": "Unlocks Point-Defense Tholian Beams against missiles and fighters."
+          },
+          "heavy_lasers": {
+            "name": "Tholian Beam Arrays",
+            "description": "Unlocks the Tholian Beam Array."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Torpedoes for Tholian Cruisers and larger."
+          },
+          "bioweapons": {
+            "name": "Biogenic Weapons",
+            "description": "Unlocks the Biogenic Weapon for Tholian Cruisers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Weapons",
+            "description": "Unlocks the Trilithium Device: a Tholian Dreadnought weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "flak_batteries": {
+            "name": "Spread Tholian Beams",
+            "description": "Unlocks the Spread Tholian Beams: a short-range gun that doubles as point defense."
+          },
+          "singularity_charges": {
+            "name": "Isolytic Weapons",
+            "description": "Unlocks the Isolytic Burst for Tholian Tower Ships and larger: a hit strikes every ship in the target's fleet."
+          },
+          "particle_beams": {
+            "name": "Heavy Tholian Beams",
+            "description": "Unlocks the Heavy Tholian Beam Array."
+          },
+          "phase_cannons": {
+            "name": "Pulse Tholian Beams",
+            "description": "Unlocks the Pulse Tholian Beam Cannon. +10% weapon damage."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Tholian Beam Lance",
+            "description": "Unlocks the Spinal Tholian Beam Lance for Tholian Tower Ships and larger."
+          },
+          "planetary_defense": {
+            "name": "Planetary Defense",
+            "description": "+15% colony defenses. Unlocks Tholian Beam Emplacements."
+          },
+          "powered_armor": {
+            "name": "Tholian Beam Rifles",
+            "description": "+35% troop strength."
+          },
+          "officer_academy": {
+            "name": "Lattice Academy",
+            "description": "+1 officer for every naval command: one more fleet each."
+          },
+          "fleet_admiralty": {
+            "name": "Assembly Command",
+            "description": "+8 points for every naval command."
+          }
+        },
+        "components": {
+          "laser": {
+            "name": "Tholian Beam Bank",
+            "description": "3 damage, 75% accuracy, medium range."
+          },
+          "heavy_laser": {
+            "name": "Tholian Beam Array",
+            "description": "6 damage, 75% accuracy, medium range."
+          },
+          "fighter_bay": {
+            "name": "Attack Fighter Bay",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Tholian Cruiser or larger."
+          },
+          "drone_bay": {
+            "name": "Strike Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Tholian Tower Ship or larger."
+          },
+          "point_defense": {
+            "name": "Point-Defense Tholian Beams",
+            "description": "Each mount gives a 15% chance to shoot down every missile or fighter aimed at its fleet (up to 60%)."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Torpedoes",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Tholian Cruiser or larger."
+          },
+          "plague_bomb": {
+            "name": "Biogenic Weapon",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a bomb bay does. A colony it wipes out leaves its planet blighted for 100 turns. Tholian Cruiser or larger."
+          },
+          "planet_cracker": {
+            "name": "Trilithium Device",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Tholian Dreadnoughts only."
+          },
+          "flak_battery": {
+            "name": "Spread Tholian Beams",
+            "description": "2 damage, 70% accuracy, short range; also counts as 2 point defense mounts against missiles and fighters."
+          },
+          "singularity_charge": {
+            "name": "Isolytic Burst",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Tholian Tower Ship or larger."
+          },
+          "command_network": {
+            "name": "Fleet Command Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Tholian Tower Ship or larger."
+          },
+          "particle_beam": {
+            "name": "Heavy Tholian Beam Array",
+            "description": "14 damage, 80% accuracy, medium range."
+          },
+          "phase_cannon": {
+            "name": "Pulse Tholian Beam Cannon",
+            "description": "20 damage, 80% accuracy, medium range."
+          },
+          "spinal_mass_driver": {
+            "name": "Spinal Tholian Beam Lance",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Tholian Tower Ship or larger."
+          }
+        },
+        "buildings": {
+          "neural_institute": {
+            "name": "Crystal Archive",
+            "description": "+25% research here."
+          },
+          "ground_battery": {
+            "name": "Tholian Beam Emplacement",
+            "description": "Surface guns: 20 hp, one 7-damage gun."
+          }
+        },
+        "researchSchools": {
+          "beams": {
+            "name": "Tholian Beams",
+            "description": "Accurate medium-range energy weapons."
+          },
+          "kinetics": {
+            "name": "Disruptors",
+            "description": "Short-range, shield-piercing guns and the spinal Tholian beam lance."
+          }
         }
       }
     }

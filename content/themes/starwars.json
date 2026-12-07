@@ -192,7 +192,7 @@
       },
       "carrier_doctrine": {
         "name": "Starfighter Corps",
-        "description": "TIE wings and droid starfighters."
+        "description": "Starfighter wings and strike fighters."
       },
       "artificial_intelligence": {
         "name": "Droid Intelligence",
@@ -260,7 +260,7 @@
       },
       "armor": {
         "name": "Armor",
-        "description": "Beskar, ablative durasteel and self-repairing hulls."
+        "description": "Phrik, ablative durasteel and self-repairing hulls."
       },
       "shields_assault": {
         "name": "Shields & Assault",
@@ -502,11 +502,11 @@
         "description": "16 damage, 70% accuracy, short range. Pierces shields."
       },
       "fighter_bay": {
-        "name": "TIE Fighter Hangar",
+        "name": "Starfighter Hangar",
         "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Light cruiser or larger."
       },
       "drone_bay": {
-        "name": "Droid Starfighter Bay",
+        "name": "Strike Fighter Bay",
         "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Star Destroyer or larger."
       },
       "point_defense": {
@@ -534,7 +534,7 @@
         "description": "+1 maneuver: helps the fleet set the battle range, +3% evasion."
       },
       "crystalline_armor": {
-        "name": "Beskar Plating",
+        "name": "Phrik Plating",
         "description": "+32 hit points."
       },
       "deflector_v": {
@@ -738,7 +738,7 @@
         "description": "Colonize Toxic and Lava worlds (minimum habitability -15). +10% max population."
       },
       "cloning_centers": {
-        "name": "Kaminoan Cloning",
+        "name": "Cloning Vats",
         "description": "+50% population growth."
       },
       "gene_tailoring": {
@@ -822,7 +822,7 @@
         "description": "Unlocks the Starship Foundry."
       },
       "orbital_shipyards": {
-        "name": "Kuat Drive Yards",
+        "name": "Orbital Shipyards",
         "description": "Ships cost 20% less to build."
       },
       "reinforced_frames": {
@@ -850,16 +850,16 @@
         "description": "Every ship repairs 10% of its hull each turn, anywhere."
       },
       "fighter_squadrons": {
-        "name": "TIE Squadrons",
-        "description": "Unlocks the TIE Fighter Hangar for light cruisers and larger."
+        "name": "Starfighter Squadrons",
+        "description": "Unlocks the Starfighter Hangar for light cruisers and larger."
       },
       "flight_operations": {
         "name": "Flight Operations",
         "description": "Every hangar launches one more craft."
       },
       "strike_drones": {
-        "name": "Droid Starfighters",
-        "description": "Unlocks the Droid Starfighter Bay for Star Destroyers and larger."
+        "name": "Strike Fighters",
+        "description": "Unlocks the Strike Fighter Bay for Star Destroyers and larger."
       },
       "research_methods": {
         "name": "Research Methods",
@@ -1014,7 +1014,7 @@
         "description": "See cloaked fleets at full sensor range."
       },
       "spy_networks": {
-        "name": "Bothan Spies",
+        "name": "Spy Networks",
         "description": "+20% sabotage odds."
       },
       "galactic_survey": {
@@ -1078,7 +1078,7 @@
         "description": "Mining stations earn twice as much."
       },
       "interstellar_banking": {
-        "name": "Banking Clan",
+        "name": "Interstellar Banking",
         "description": "+15% credits."
       },
       "free_trade_zones": {
@@ -1106,7 +1106,7 @@
         "description": "Unlocks the Concussion Missile."
       },
       "orbital_bombardment": {
-        "name": "Base Delta Zero",
+        "name": "Orbital Bombardment",
         "description": "Unlocks the Bombardment Battery for light cruisers and larger."
       },
       "bioweapons": {
@@ -1210,7 +1210,7 @@
         "description": "Unlocks the Deflector Shield and Shield Generators."
       },
       "powered_armor": {
-        "name": "Stormtrooper Armor",
+        "name": "Trooper Armor",
         "description": "+35% troop strength."
       },
       "hardened_shields": {
@@ -1234,8 +1234,8 @@
         "description": "+30% colony defenses."
       },
       "crystalline_armor": {
-        "name": "Beskar Armor",
-        "description": "Unlocks Beskar Plating."
+        "name": "Phrik Armor",
+        "description": "Unlocks Phrik Plating."
       },
       "reactive_armor": {
         "name": "Ablative Durasteel",
@@ -1262,7 +1262,7 @@
         "description": "+4 points for every naval command."
       },
       "officer_academy": {
-        "name": "Imperial Academy",
+        "name": "Naval Academy",
         "description": "+1 officer for every naval command: one more fleet each."
       },
       "command_ship_analysis": {
@@ -1503,7 +1503,7 @@
     "siege": "Bombardment Cruiser Mk #",
     "blight": "Plague Ship Mk #",
     "shade": "Stealth Raider Mk #",
-    "cracker": "Death Star Mk #"
+    "cracker": "Planet Killer Mk #"
   },
   "terms": {
     "tagline": "A long time ago in a galaxy far, far away…"
@@ -2118,6 +2118,86 @@
             }
           ]
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Victory Star Destroyers",
+            "description": "Unlocks the Victory Star Destroyer hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Executor Super Star Destroyers",
+            "description": "Unlocks the Executor Super Star Destroyer hull."
+          },
+          "orbital_shipyards": {
+            "name": "Kuat Drive Yards",
+            "description": "Ships cost 20% less to build."
+          },
+          "microfabrication": {
+            "name": "Microfabrication",
+            "description": "+1 slot on Victory Star Destroyers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "TIE Fighter Squadrons",
+            "description": "Unlocks the TIE Fighter Hangar for Victory Star Destroyers and larger."
+          },
+          "strike_drones": {
+            "name": "TIE Interceptors",
+            "description": "Unlocks the TIE Interceptor Bay for Star Destroyers and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Command Ship Uplink for Star Destroyers and Executor Super Star Destroyers."
+          },
+          "orbital_bombardment": {
+            "name": "Base Delta Zero",
+            "description": "Unlocks the Bombardment Battery for Victory Star Destroyers and larger."
+          },
+          "bioweapons": {
+            "name": "Bioweapons",
+            "description": "Unlocks the Candorian Plague for Victory Star Destroyers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Unlocks the Superlaser: an Executor Super Star Destroyer weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "powered_armor": {
+            "name": "Stormtrooper Armor",
+            "description": "+35% troop strength."
+          },
+          "officer_academy": {
+            "name": "Imperial Academy",
+            "description": "+1 officer for every naval command: one more fleet each."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "TIE Fighter Hangar",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Victory Star Destroyer or larger."
+          },
+          "drone_bay": {
+            "name": "TIE Interceptor Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Star Destroyer or larger."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Battery",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Victory Star Destroyer or larger."
+          },
+          "plague_bomb": {
+            "name": "Candorian Plague",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a Bombardment Battery does. A colony it wipes out leaves its planet blighted for 100 turns. Victory Star Destroyer or larger."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Executor Super Star Destroyers only."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Starfighter Corps",
+            "description": "TIE Fighter wings and TIE Interceptors."
+          }
+        }
       }
     },
     "saurak": {
@@ -2593,6 +2673,114 @@
             }
           ]
         }
+      },
+      "names": {
+        "techs": {
+          "cloning_centers": {
+            "name": "Kaminoan Cloning",
+            "description": "+50% population growth."
+          },
+          "cruiser_hulls": {
+            "name": "Acclamators",
+            "description": "Unlocks the Acclamator hull."
+          },
+          "capital_ships": {
+            "name": "Venator Star Destroyers",
+            "description": "Unlocks the Venator Star Destroyer hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Mandator Dreadnoughts",
+            "description": "Unlocks the Mandator Dreadnought hull."
+          },
+          "orbital_shipyards": {
+            "name": "Kuat Drive Yards",
+            "description": "Ships cost 20% less to build."
+          },
+          "microfabrication": {
+            "name": "Microfabrication",
+            "description": "+1 slot on Acclamators and larger."
+          },
+          "fighter_squadrons": {
+            "name": "ARC-170 Squadrons",
+            "description": "Unlocks the ARC-170 Hangar for Acclamators and larger."
+          },
+          "strike_drones": {
+            "name": "V-wings",
+            "description": "Unlocks the V-wing Bay for Venator Star Destroyers and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Command Ship Uplink for Venator Star Destroyers and Mandator Dreadnoughts."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Battery for Acclamators and larger."
+          },
+          "bioweapons": {
+            "name": "Bioweapons",
+            "description": "Unlocks the Candorian Plague for Acclamators and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Unlocks the Superlaser: a Mandator Dreadnought weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "singularity_charges": {
+            "name": "Seismic Charges",
+            "description": "Unlocks the Seismic Charge for Venator Star Destroyers and larger: a hit strikes every ship in the target's fleet."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "Unlocks the Axial Turbolaser for Venator Star Destroyers and larger."
+          },
+          "powered_armor": {
+            "name": "Clone Trooper Armor",
+            "description": "+35% troop strength."
+          },
+          "officer_academy": {
+            "name": "Clone Officer Training",
+            "description": "+1 officer for every naval command: one more fleet each."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "ARC-170 Hangar",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Acclamator or larger."
+          },
+          "drone_bay": {
+            "name": "V-wing Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Venator Star Destroyer or larger."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Battery",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Acclamator or larger."
+          },
+          "plague_bomb": {
+            "name": "Candorian Plague",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a Bombardment Battery does. A colony it wipes out leaves its planet blighted for 100 turns. Acclamator or larger."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Mandator Dreadnoughts only."
+          },
+          "singularity_charge": {
+            "name": "Seismic Charge",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Venator Star Destroyer or larger."
+          },
+          "command_network": {
+            "name": "Command Ship Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Venator Star Destroyer or larger."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Venator Star Destroyer or larger."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Starfighter Corps",
+            "description": "ARC-170 wings and V-wings."
+          }
+        }
       }
     },
     "felari": {
@@ -3010,6 +3198,118 @@
               }
             }
           ]
+        }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Kandosii Dreadnaughts",
+            "description": "Unlocks the Kandosii Dreadnaught hull."
+          },
+          "capital_ships": {
+            "name": "Keldabe Battleships",
+            "description": "Unlocks the Keldabe Battleship hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Mandalorian Supercruisers",
+            "description": "Unlocks the Mandalorian Supercruiser hull."
+          },
+          "microfabrication": {
+            "name": "Microfabrication",
+            "description": "+1 slot on Kandosii Dreadnaughts and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Fang Fighter Squadrons",
+            "description": "Unlocks the Fang Fighter Hangar for Kandosii Dreadnaughts and larger."
+          },
+          "strike_drones": {
+            "name": "Kom'rk Fighters",
+            "description": "Unlocks the Kom'rk Fighter Bay for Keldabe Battleships and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Command Ship Uplink for Keldabe Battleships and Mandalorian Supercruisers."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Battery for Kandosii Dreadnaughts and larger."
+          },
+          "bioweapons": {
+            "name": "Bioweapons",
+            "description": "Unlocks the Candorian Plague for Kandosii Dreadnaughts and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Unlocks the Superlaser: a Mandalorian Supercruiser weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "singularity_charges": {
+            "name": "Seismic Charges",
+            "description": "Unlocks the Seismic Charge for Keldabe Battleships and larger: a hit strikes every ship in the target's fleet."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "Unlocks the Axial Turbolaser for Keldabe Battleships and larger."
+          },
+          "powered_armor": {
+            "name": "Beskar'gam",
+            "description": "+35% troop strength."
+          },
+          "crystalline_armor": {
+            "name": "Beskar Armor",
+            "description": "Unlocks Beskar Plating."
+          },
+          "officer_academy": {
+            "name": "Clan Training",
+            "description": "+1 officer for every naval command: one more fleet each."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "Fang Fighter Hangar",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Kandosii Dreadnaught or larger."
+          },
+          "drone_bay": {
+            "name": "Kom'rk Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Keldabe Battleship or larger."
+          },
+          "crystalline_armor": {
+            "name": "Beskar Plating",
+            "description": "+32 hit points."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Battery",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Kandosii Dreadnaught or larger."
+          },
+          "plague_bomb": {
+            "name": "Candorian Plague",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a Bombardment Battery does. A colony it wipes out leaves its planet blighted for 100 turns. Kandosii Dreadnaught or larger."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Mandalorian Supercruisers only."
+          },
+          "singularity_charge": {
+            "name": "Seismic Charge",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Keldabe Battleship or larger."
+          },
+          "command_network": {
+            "name": "Command Ship Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Keldabe Battleship or larger."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Keldabe Battleship or larger."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Starfighter Corps",
+            "description": "Fang Fighter wings and Kom'rk fighters."
+          },
+          "armor": {
+            "name": "Armor",
+            "description": "Beskar, ablative durasteel and self-repairing hulls."
+          }
         }
       }
     },
@@ -3566,6 +3866,102 @@
           ],
           "half": []
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Hive Cruisers",
+            "description": "Unlocks the Hive Cruiser hull."
+          },
+          "capital_ships": {
+            "name": "Hive Carriers",
+            "description": "Unlocks the Hive Carrier hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Droid Control Ships",
+            "description": "Unlocks the Droid Control Ship hull."
+          },
+          "microfabrication": {
+            "name": "Microfabrication",
+            "description": "+1 slot on Hive Cruisers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Nantex Squadrons",
+            "description": "Unlocks the Nantex Hangar for Hive Cruisers and larger."
+          },
+          "strike_drones": {
+            "name": "Strike Fighters",
+            "description": "Unlocks the Strike Fighter Bay for Hive Carriers and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Command Ship Uplink for Hive Carriers and Droid Control Ships."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Battery for Hive Cruisers and larger."
+          },
+          "bioweapons": {
+            "name": "Bioweapons",
+            "description": "Unlocks the Candorian Plague for Hive Cruisers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Unlocks the Superlaser: a Droid Control Ship weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "singularity_charges": {
+            "name": "Seismic Charges",
+            "description": "Unlocks the Seismic Charge for Hive Carriers and larger: a hit strikes every ship in the target's fleet."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "Unlocks the Axial Turbolaser for Hive Carriers and larger."
+          },
+          "officer_academy": {
+            "name": "Warrior Caste Training",
+            "description": "+1 officer for every naval command: one more fleet each."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "Nantex Hangar",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Hive Cruiser or larger."
+          },
+          "drone_bay": {
+            "name": "Strike Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Hive Carrier or larger."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Battery",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Hive Cruiser or larger."
+          },
+          "plague_bomb": {
+            "name": "Candorian Plague",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a Bombardment Battery does. A colony it wipes out leaves its planet blighted for 100 turns. Hive Cruiser or larger."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Droid Control Ships only."
+          },
+          "singularity_charge": {
+            "name": "Seismic Charge",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Hive Carrier or larger."
+          },
+          "command_network": {
+            "name": "Command Ship Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Hive Carrier or larger."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Hive Carrier or larger."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Starfighter Corps",
+            "description": "Nantex wings and strike fighters."
+          }
+        }
       }
     },
     "ursoni": {
@@ -4042,6 +4438,102 @@
             }
           ]
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Kashyyyk Cruisers",
+            "description": "Unlocks the Kashyyyk Cruiser hull."
+          },
+          "capital_ships": {
+            "name": "Wookiee Warships",
+            "description": "Unlocks the Wookiee Warship hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Wookiee Flagships",
+            "description": "Unlocks the Wookiee Flagship hull."
+          },
+          "microfabrication": {
+            "name": "Microfabrication",
+            "description": "+1 slot on Kashyyyk Cruisers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Wookiee Fighter Squadrons",
+            "description": "Unlocks the Wookiee Fighter Hangar for Kashyyyk Cruisers and larger."
+          },
+          "strike_drones": {
+            "name": "Strike Fighters",
+            "description": "Unlocks the Strike Fighter Bay for Wookiee Warships and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Command Ship Uplink for Wookiee Warships and Wookiee Flagships."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Battery for Kashyyyk Cruisers and larger."
+          },
+          "bioweapons": {
+            "name": "Bioweapons",
+            "description": "Unlocks the Candorian Plague for Kashyyyk Cruisers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Unlocks the Superlaser: a Wookiee Flagship weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "singularity_charges": {
+            "name": "Seismic Charges",
+            "description": "Unlocks the Seismic Charge for Wookiee Warships and larger: a hit strikes every ship in the target's fleet."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "Unlocks the Axial Turbolaser for Wookiee Warships and larger."
+          },
+          "officer_academy": {
+            "name": "Clan Warrior Training",
+            "description": "+1 officer for every naval command: one more fleet each."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "Wookiee Fighter Hangar",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Kashyyyk Cruiser or larger."
+          },
+          "drone_bay": {
+            "name": "Strike Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Wookiee Warship or larger."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Battery",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Kashyyyk Cruiser or larger."
+          },
+          "plague_bomb": {
+            "name": "Candorian Plague",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a Bombardment Battery does. A colony it wipes out leaves its planet blighted for 100 turns. Kashyyyk Cruiser or larger."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Wookiee Flagships only."
+          },
+          "singularity_charge": {
+            "name": "Seismic Charge",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Wookiee Warship or larger."
+          },
+          "command_network": {
+            "name": "Command Ship Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Wookiee Warship or larger."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Wookiee Warship or larger."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Starfighter Corps",
+            "description": "Wookiee Fighter wings and strike fighters."
+          }
+        }
       }
     },
     "aviari": {
@@ -4459,6 +4951,106 @@
               }
             }
           ]
+        }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Kaloth Battlecruisers",
+            "description": "Unlocks the Kaloth Battlecruiser hull."
+          },
+          "capital_ships": {
+            "name": "Hutt Dreadnaughts",
+            "description": "Unlocks the Hutt Dreadnaught hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Hutt Flagships",
+            "description": "Unlocks the Hutt Flagship hull."
+          },
+          "microfabrication": {
+            "name": "Microfabrication",
+            "description": "+1 slot on Kaloth Battlecruisers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Headhunter Squadrons",
+            "description": "Unlocks the Headhunter Hangar for Kaloth Battlecruisers and larger."
+          },
+          "strike_drones": {
+            "name": "Strike Fighters",
+            "description": "Unlocks the Strike Fighter Bay for Hutt Dreadnaughts and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Command Ship Uplink for Hutt Dreadnaughts and Hutt Flagships."
+          },
+          "spy_networks": {
+            "name": "Kajidic Informants",
+            "description": "+20% sabotage odds."
+          },
+          "interstellar_banking": {
+            "name": "Hutt Credit Houses",
+            "description": "+15% credits."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Battery for Kaloth Battlecruisers and larger."
+          },
+          "bioweapons": {
+            "name": "Bioweapons",
+            "description": "Unlocks the Candorian Plague for Kaloth Battlecruisers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Unlocks the Superlaser: a Hutt Flagship weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "singularity_charges": {
+            "name": "Seismic Charges",
+            "description": "Unlocks the Seismic Charge for Hutt Dreadnaughts and larger: a hit strikes every ship in the target's fleet."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "Unlocks the Axial Turbolaser for Hutt Dreadnaughts and larger."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "Headhunter Hangar",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Kaloth Battlecruiser or larger."
+          },
+          "drone_bay": {
+            "name": "Strike Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Hutt Dreadnaught or larger."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Battery",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Kaloth Battlecruiser or larger."
+          },
+          "plague_bomb": {
+            "name": "Candorian Plague",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a Bombardment Battery does. A colony it wipes out leaves its planet blighted for 100 turns. Kaloth Battlecruiser or larger."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Hutt Flagships only."
+          },
+          "singularity_charge": {
+            "name": "Seismic Charge",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Hutt Dreadnaught or larger."
+          },
+          "command_network": {
+            "name": "Command Ship Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Hutt Dreadnaught or larger."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Hutt Dreadnaught or larger."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Starfighter Corps",
+            "description": "Headhunter wings and strike fighters."
+          }
         }
       }
     },
@@ -4894,6 +5486,110 @@
           ],
           "half": []
         }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Recusant Destroyers",
+            "description": "Unlocks the Recusant Destroyer hull."
+          },
+          "capital_ships": {
+            "name": "Providence Carriers",
+            "description": "Unlocks the Providence Carrier hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Lucrehulk Battleships",
+            "description": "Unlocks the Lucrehulk Battleship hull."
+          },
+          "orbital_shipyards": {
+            "name": "Foundry Shipyards",
+            "description": "Ships cost 20% less to build."
+          },
+          "microfabrication": {
+            "name": "Microfabrication",
+            "description": "+1 slot on Recusant Destroyers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Vulture Droid Squadrons",
+            "description": "Unlocks the Vulture Droid Hangar for Recusant Destroyers and larger."
+          },
+          "strike_drones": {
+            "name": "Droid Tri-Fighters",
+            "description": "Unlocks the Droid Tri-Fighter Bay for Providence Carriers and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Command Ship Uplink for Providence Carriers and Lucrehulk Battleships."
+          },
+          "interstellar_banking": {
+            "name": "Banking Clan",
+            "description": "+15% credits."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Battery for Recusant Destroyers and larger."
+          },
+          "bioweapons": {
+            "name": "Bioweapons",
+            "description": "Unlocks the Candorian Plague for Recusant Destroyers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Unlocks the Superlaser: a Lucrehulk Battleship weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "singularity_charges": {
+            "name": "Seismic Charges",
+            "description": "Unlocks the Seismic Charge for Providence Carriers and larger: a hit strikes every ship in the target's fleet."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "Unlocks the Axial Turbolaser for Providence Carriers and larger."
+          },
+          "officer_academy": {
+            "name": "Tactical Droid Programming",
+            "description": "+1 officer for every naval command: one more fleet each."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "Vulture Droid Hangar",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Recusant Destroyer or larger."
+          },
+          "drone_bay": {
+            "name": "Droid Tri-Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Providence Carrier or larger."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Battery",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Recusant Destroyer or larger."
+          },
+          "plague_bomb": {
+            "name": "Candorian Plague",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a Bombardment Battery does. A colony it wipes out leaves its planet blighted for 100 turns. Recusant Destroyer or larger."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Lucrehulk Battleships only."
+          },
+          "singularity_charge": {
+            "name": "Seismic Charge",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Providence Carrier or larger."
+          },
+          "command_network": {
+            "name": "Command Ship Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Providence Carrier or larger."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Providence Carrier or larger."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Starfighter Corps",
+            "description": "Vulture Droid wings and droid tri-fighters."
+          }
+        }
       }
     },
     "psyrrh": {
@@ -5275,6 +5971,106 @@
               }
             }
           ]
+        }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "Chiss Cruisers",
+            "description": "Unlocks the Chiss Cruiser hull."
+          },
+          "capital_ships": {
+            "name": "Chiss Heavy Cruisers",
+            "description": "Unlocks the Chiss Heavy Cruiser hull."
+          },
+          "dreadnought_hulls": {
+            "name": "Chiss Star Destroyers",
+            "description": "Unlocks the Chiss Star Destroyer hull."
+          },
+          "microfabrication": {
+            "name": "Microfabrication",
+            "description": "+1 slot on Chiss Cruisers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "Clawcraft Squadrons",
+            "description": "Unlocks the Clawcraft Hangar for Chiss Cruisers and larger."
+          },
+          "strike_drones": {
+            "name": "Strike Fighters",
+            "description": "Unlocks the Strike Fighter Bay for Chiss Heavy Cruisers and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Command Ship Uplink for Chiss Heavy Cruisers and Chiss Star Destroyers."
+          },
+          "spy_networks": {
+            "name": "Expansionary Intelligence",
+            "description": "+20% sabotage odds."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Battery for Chiss Cruisers and larger."
+          },
+          "bioweapons": {
+            "name": "Bioweapons",
+            "description": "Unlocks the Candorian Plague for Chiss Cruisers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Unlocks the Superlaser: a Chiss Star Destroyer weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "singularity_charges": {
+            "name": "Seismic Charges",
+            "description": "Unlocks the Seismic Charge for Chiss Heavy Cruisers and larger: a hit strikes every ship in the target's fleet."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "Unlocks the Axial Turbolaser for Chiss Heavy Cruisers and larger."
+          },
+          "officer_academy": {
+            "name": "Taharim Academy",
+            "description": "+1 officer for every naval command: one more fleet each."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "Clawcraft Hangar",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. Chiss Cruiser or larger."
+          },
+          "drone_bay": {
+            "name": "Strike Fighter Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. Chiss Heavy Cruiser or larger."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Battery",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. Chiss Cruiser or larger."
+          },
+          "plague_bomb": {
+            "name": "Candorian Plague",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a Bombardment Battery does. A colony it wipes out leaves its planet blighted for 100 turns. Chiss Cruiser or larger."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; Chiss Star Destroyers only."
+          },
+          "singularity_charge": {
+            "name": "Seismic Charge",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; Chiss Heavy Cruiser or larger."
+          },
+          "command_network": {
+            "name": "Command Ship Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. Chiss Heavy Cruiser or larger."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. Chiss Heavy Cruiser or larger."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Starfighter Corps",
+            "description": "Clawcraft wings and strike fighters."
+          }
         }
       }
     },
@@ -6721,6 +7517,110 @@
               }
             }
           ]
+        }
+      },
+      "names": {
+        "techs": {
+          "cruiser_hulls": {
+            "name": "MC75 Cruisers",
+            "description": "Unlocks the MC75 Cruiser hull."
+          },
+          "capital_ships": {
+            "name": "MC80 Star Cruisers",
+            "description": "Unlocks the MC80 Star Cruiser hull."
+          },
+          "dreadnought_hulls": {
+            "name": "MC85 Star Cruisers",
+            "description": "Unlocks the MC85 Star Cruiser hull."
+          },
+          "orbital_shipyards": {
+            "name": "Mon Cala Shipyards",
+            "description": "Ships cost 20% less to build."
+          },
+          "microfabrication": {
+            "name": "Microfabrication",
+            "description": "+1 slot on MC75 Cruisers and larger."
+          },
+          "fighter_squadrons": {
+            "name": "X-wing Squadrons",
+            "description": "Unlocks the X-wing Hangar for MC75 Cruisers and larger."
+          },
+          "strike_drones": {
+            "name": "B-wings",
+            "description": "Unlocks the B-wing Bay for MC80 Star Cruisers and larger."
+          },
+          "fleet_command": {
+            "name": "Fleet Command",
+            "description": "Unlocks the Command Ship Uplink for MC80 Star Cruisers and MC85 Star Cruisers."
+          },
+          "spy_networks": {
+            "name": "Bothan Spies",
+            "description": "+20% sabotage odds."
+          },
+          "orbital_bombardment": {
+            "name": "Orbital Bombardment",
+            "description": "Unlocks the Bombardment Battery for MC75 Cruisers and larger."
+          },
+          "bioweapons": {
+            "name": "Bioweapons",
+            "description": "Unlocks the Candorian Plague for MC75 Cruisers and larger: bombardment that kills three times as many people, and leaves a planet it empties blighted for 100 turns."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Unlocks the Superlaser: a MC85 Star Cruiser weapon taking 6 slots that destroys a colony outright once its orbital defenses are down."
+          },
+          "singularity_charges": {
+            "name": "Seismic Charges",
+            "description": "Unlocks the Seismic Charge for MC80 Star Cruisers and larger: a hit strikes every ship in the target's fleet."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "Unlocks the Axial Turbolaser for MC80 Star Cruisers and larger."
+          },
+          "officer_academy": {
+            "name": "Alliance Officer Corps",
+            "description": "+1 officer for every naval command: one more fleet each."
+          }
+        },
+        "components": {
+          "fighter_bay": {
+            "name": "X-wing Hangar",
+            "description": "Launches 3 fighters: 4 damage, 80% accuracy each, any range. They hunt support ships and slip past screens; point defense shoots them down. MC75 Cruiser or larger."
+          },
+          "drone_bay": {
+            "name": "B-wing Bay",
+            "description": "Launches 4 drones: 6 damage, 85% accuracy each, any range. Like fighters. MC80 Star Cruiser or larger."
+          },
+          "bomb_bay": {
+            "name": "Bombardment Battery",
+            "description": "Bombards a colony whose orbital defenses are down: 10 damage a turn to population, garrison and buildings. MC75 Cruiser or larger."
+          },
+          "plague_bomb": {
+            "name": "Candorian Plague",
+            "description": "Bombards a colony whose orbital defenses are down, killing three times the people a Bombardment Battery does. A colony it wipes out leaves its planet blighted for 100 turns. MC75 Cruiser or larger."
+          },
+          "planet_cracker": {
+            "name": "Superlaser",
+            "description": "Destroys a colony outright once its orbital defenses are down. Takes 6 slots; MC85 Star Cruisers only."
+          },
+          "singularity_charge": {
+            "name": "Seismic Charge",
+            "description": "10 damage, 60% accuracy, medium range, to every ship in the target's fleet. 2 salvos, then it must rearm. Takes 2 slots; MC80 Star Cruiser or larger."
+          },
+          "command_network": {
+            "name": "Command Ship Uplink",
+            "description": "While this ship survives in a fleet formed under a naval command, every ship in the fleet gets +10% accuracy and +5% evasion, and the fleet maneuvers as one (+1 maneuver). As the flagship it adds 6 points to its command. MC80 Star Cruiser or larger."
+          },
+          "spinal_mass_driver": {
+            "name": "Axial Turbolaser",
+            "description": "One 45-damage shot, 70% accuracy, medium range, pierces shields. MC80 Star Cruiser or larger."
+          }
+        },
+        "researchSchools": {
+          "carrier_doctrine": {
+            "name": "Starfighter Corps",
+            "description": "X-wing wings and B-wings."
+          }
         }
       }
     }
