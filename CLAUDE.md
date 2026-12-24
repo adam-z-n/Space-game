@@ -84,6 +84,9 @@ state, all changes through commands); the rules data lives in `content/default/p
   uses `{frigates}`, `{part:bomb_bay}` placeholders via `say()` (`useFactionWords`). Faction `voice` (turn-report
   lines by event, `VOICE_EVENTS` in `schema.ts`, used by `voiced()` in `describeEvent`) and `neighbours` (star names
   given around each capital by `nameNeighbours` in `setup.ts`; names only). Theme files hold these in `TAILOR`.
+- **Home Screen icon (in 1.8.0):** `public/icons/` (pixel battle group from the Classic sprites) and
+  `public/manifest.webmanifest`, linked from `index.html` (Vite rewrites the paths to relative ones). Regenerate with
+  `python3 scripts/icons/make_icon.py` and `node scripts/icons/render.cjs`.
 - **Next ideas** (`docs/ROADMAP.md`): diplomacy, espionage, trade, pass-and-play multiplayer; combat terrain,
   ambush, admirals, boarding.
 

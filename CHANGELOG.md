@@ -61,6 +61,10 @@
     `scripts/themes/build.py` from `scripts/themes/<id>.py`.
   - These two themes use the real franchise names and are for the web version only; they stay out of any
     app-store build.
+- **Home Screen icon.** Adding the game to an iPhone or Android Home Screen now shows a pixel battleship and two
+  frigate escorts (the Classic ship sprites) instead of a page screenshot, with the name "Space 4X". A web app
+  manifest (`public/manifest.webmanifest`) gives Android its icons, including a maskable one. The icon is generated:
+  `python3 scripts/icons/make_icon.py`, then `node scripts/icons/render.cjs` for the PNGs in `public/icons/`.
 
 ## 1.7.0
 
